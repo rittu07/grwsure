@@ -66,13 +66,13 @@ export default function About() {
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
         <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
-          About HappyMinds IN
+          About HappyMinds
         </span>
         <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
-          Our Story, Mission, & Team
+          Our Story, Mission, & Vision
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
-          Learn how our parenting company Grwsure built HappyMinds to make confidence and creative expression accessible to every school child.
+          Learn how HappyMinds is transforming English language learning through creativity, confidence, and communication.
         </p>
       </motion.section>
 
@@ -86,12 +86,16 @@ export default function About() {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
           >
-            <h3 className="text-2xl font-bold text-slate-900">Grwsure</h3>
+            <h3 className="text-2xl font-bold text-slate-900">HappyMinds</h3>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-              HappyMinds IN is a specialized student development initiative founded and sponsored by **Grwsure**, a registered non-governmental organization (NGO) dedicated to educational welfare and community advancement in Southern Tamil Nadu (Trust Reg Book IV 195/2018).
+              HappyMinds is an educational initiative by Grwsure, created with a simple belief: every child deserves the confidence to communicate, think creatively, and express themselves without fear. Through engaging English language programs, we help schools nurture lifelong learners equipped for the future.
+            </p>
+            <h3 className="text-2xl font-bold text-slate-900 pt-2">About Grwsure</h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
+              Grwsure is an education-focused organization committed to developing innovative learning solutions for schools. Through research-driven programs, curriculum development, teacher support, and student engagement initiatives, Grwsure works to make quality education more practical, interactive, and meaningful.
             </p>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-              Recognizing that standard rote-learning syllabus methods often leave students with communication barriers and stage anxiety, the trust launched HappyMinds. Our goal is to transform classrooms into interactive labs where children learn by doing—building speech fluency, logical confidence, reading stamina, and positive emotional skills.
+              Recognizing that many students understand English but hesitate to communicate confidently, Grwsure launched HappyMinds to transform English learning into an enjoyable and immersive classroom experience. By combining storytelling, public speaking, creative writing, collaborative activities, and performance-based learning, HappyMinds helps students build confidence, communication skills, creativity, and a lifelong love for learning.
             </p>
           </motion.div>
           <motion.div 
@@ -110,7 +114,7 @@ export default function About() {
                 <div>
                   <h4 className="font-bold text-slate-950 text-sm md:text-base leading-none">Our Mission</h4>
                   <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                    To cultivate 21st-century soft skills—fluency, creative thinking, collaborative leadership, and reading habits—in students through structured activity-based modules.
+                    To empower every student with the confidence to communicate effectively, think critically, and express themselves creatively through engaging, activity-based English language education.
                   </p>
                 </div>
               </div>
@@ -123,7 +127,7 @@ export default function About() {
                 <div>
                   <h4 className="font-bold text-slate-950 text-sm md:text-base leading-none">Our Vision</h4>
                   <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                    To build a progressive school ecosystem across South India where youth are empowered, resilient, and ready to lead future societies with emotional intelligence.
+                    To become a trusted educational partner for schools by creating confident communicators, independent learners, and future-ready students through innovative and impactful learning experiences.
                   </p>
                 </div>
               </div>

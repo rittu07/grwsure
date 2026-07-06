@@ -32,7 +32,7 @@ export default function ProgramsClient({ programs }: { programs: Program[] }) {
   const [activeFilter, setActiveFilter] = useState("all");
 
   const getCategory = (slug: string) => {
-    if (["chatcircle", "story-carpet", "reading-club", "theatre-communication"].includes(slug)) {
+    if (["chatcircle", "story-carpet", "reading-club", "theatre-communication", "creative-writing-studio", "public-speaking-academy"].includes(slug)) {
       return "student";
     }
     if (["student-workshops", "teacher-workshops", "parent-workshops"].includes(slug)) {

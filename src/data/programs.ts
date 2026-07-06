@@ -17,12 +17,12 @@ export const programsData: Program[] = [
   {
     slug: "chatcircle",
     title: "HappyMinds ChatCircle",
-    shortDescription: "Activity-based interactive communication sessions to build fluent speaking and active listening habits.",
+    shortDescription: "An interactive communication program where students develop speaking confidence, active listening, vocabulary, critical thinking, and discussion skills through structured classroom conversations.",
     longDescription: "HappyMinds ChatCircle is our flagship student dialogue initiative designed specifically for students in grades 4 to 8. Through peer-to-peer sharing circles, impromptu speaking games, and critical listening exercises, we strip away the fear of public speaking and replace it with natural, confident self-expression. ChatCircle is not about grammar drills; it is an active lab where students share thoughts, question assumptions, and present ideas with poise.",
     grades: "Grades 4 - 8",
-    duration: "45 Minutes per Session",
+    duration: "45 Minutes / Session",
     frequency: "Weekly",
-    methodology: "Activity-Based Peer Sharing Circles",
+    methodology: "Activity-Based Peer Learning",
     features: [
       "No-judgment peer speaking circles that lower speaking anxiety.",
       "Impromptu speech exercises (JAM - Just A Minute) to improve quick-thinking.",
@@ -30,10 +30,10 @@ export const programsData: Program[] = [
       "Group debates on school-friendly topics to cultivate logical structuring of thoughts."
     ],
     outcomes: [
-      "Elimination of stage fear when speaking in front of peers and teachers.",
-      "Improved vocabulary and sentence structure in spoken English and regional languages.",
-      "Ability to formulate and structure opinions logically within seconds.",
-      "Greater empathy and understanding by listening to diverse peer viewpoints."
+      "Speaking Confidence",
+      "Active Listening",
+      "Vocabulary Growth",
+      "Critical Thinking"
     ],
     modules: [
       { title: "Module 1: Breaking the Ice", desc: "Interactive name games and fun introduction templates that make every student comfortable speaking." },
@@ -49,12 +49,12 @@ export const programsData: Program[] = [
   {
     slug: "story-carpet",
     title: "Story Carpet",
-    shortDescription: "Public speaking and storytelling programs to unlock imagination and structural presentation skills.",
+    shortDescription: "A theatre-inspired storytelling program that develops imagination, public speaking, creative thinking, expressive reading, and stage confidence through stories and role-play.",
     longDescription: "Story Carpet is a creative expression platform where stories come alive. We teach students that storytelling is a powerful tool for persuasion, leadership, and emotional connection. Through body language coaching, voice modulation workshops, and narrative structuring, children learn how to command a stage and keep their audience hanging on every word. From classic folklore to personal narrative building, Story Carpet builds powerful communicators.",
     grades: "Grades 1 - 8",
-    duration: "60 Minutes per Session",
+    duration: "60 Minutes",
     frequency: "Weekly or Bi-weekly",
-    methodology: "Interactive Drama-Based Narrative Framework",
+    methodology: "Storytelling & Theatre Activities",
     features: [
       "Vocal projection and pitch variation training for dynamic speaking.",
       "Body language and facial expression coaching to enhance narrative impact.",
@@ -62,10 +62,10 @@ export const programsData: Program[] = [
       "Regular mini-storytelling festivals hosted within the school."
     ],
     outcomes: [
-      "Stronger voice modulation and public presence.",
-      "Enhanced imagination and structured creative writing abilities.",
-      "Increased empathy through putting themselves in the shoes of different characters.",
-      "Deep understanding of how to connect with an audience emotionally."
+      "Public Speaking",
+      "Creative Expression",
+      "Reading Fluency",
+      "Stage Confidence"
     ],
     modules: [
       { title: "Module 1: The Expressive Voice", desc: "Learning how pitch, pace, and volume change the mood of a story." },
@@ -81,7 +81,7 @@ export const programsData: Program[] = [
   {
     slug: "reading-club",
     title: "Reading Club",
-    shortDescription: "Cultivating lifelong reading habits, expanding vocabulary, and fostering deep critical thinking.",
+    shortDescription: "A guided reading program that strengthens reading fluency, comprehension, vocabulary, and the habit of independent reading through engaging books and discussions.",
     longDescription: "In an age of digital screens and fast-paced video scrolls, the HappyMinds Reading Club provides a quiet sanctuary of deep focus. Our curriculum introduces children to high-quality literature, poetry, and informative articles. We go beyond basic decoding to teach active reading strategies: making predictions, reading between the lines, questioning author intent, and building robust vocabularies. We aim to transform passive decoders into passionate, lifelong readers.",
     grades: "Grades 3 - 8",
     duration: "60 Minutes per Session",
@@ -94,10 +94,10 @@ export const programsData: Program[] = [
       "Fun literary quizzes, character roleplay, and book review drafting."
     ],
     outcomes: [
-      "Development of a genuine love for reading books independently.",
-      "Drastic improvement in reading comprehension and vocabulary scores.",
-      "Advanced critical thinking and analysis skills (reading between the lines).",
-      "Extended attention spans and improved mental focus."
+      "Reading Fluency",
+      "Comprehension",
+      "Vocabulary",
+      "Reading Habit"
     ],
     modules: [
       { title: "Module 1: Deep Diving into Text", desc: "Active prediction, visualization, and connection strategies during reading." },
@@ -111,14 +111,46 @@ export const programsData: Program[] = [
     ]
   },
   {
+    slug: "creative-writing-studio",
+    title: "Creative Writing Studio",
+    shortDescription: "Students learn to express their ideas confidently through stories, essays, journals, poetry, speeches, and creative writing challenges.",
+    longDescription: "Creative Writing Studio is designed to inspire kids to put pen to paper and express themselves. Our sessions cover key elements of writing like character building, setting, narrative pacing, and figurative language. By creating a warm, supportive space, we encourage students to experiment with different genres—from fantasy and science fiction to poetry and personal essays. Students will build a portfolio of their own work and learn to review their peers' writing constructively.",
+    grades: "Grades 4 - 8",
+    duration: "60 Minutes",
+    frequency: "Weekly",
+    methodology: "Creative Writing Workshops & Prompt-Based Activities",
+    features: [
+      "Guided brainstorming and storyboarding using visual story maps.",
+      "Genre-specific writing prompts designed to stretch imagination.",
+      "Peer feedback loops that teach constructive criticism and editing.",
+      "Regular publication of student stories in our newsletter."
+    ],
+    outcomes: [
+      "Grammar",
+      "Writing Skills",
+      "Creativity",
+      "Expression"
+    ],
+    modules: [
+      { title: "Module 1: Character & Setting", desc: "Creating vivid characters with clear motivations and describing rich settings." },
+      { title: "Module 2: The Narrative Arc", desc: "Understanding how to construct suspense, build a climax, and write satisfying endings." },
+      { title: "Module 3: Poetry & Word Play", desc: "Exploring rhythm, rhyme, metaphor, and sensory details in verse." },
+      { title: "Module 4: Editing & Polishing", desc: "Learning proofreading, punctuation accuracy, and restructuring for clarity." }
+    ],
+    faqs: [
+      { q: "What if my child struggles with spelling or grammar?", a: "Spelling and grammar are support skills; our primary focus is on voice, imagination, and structural confidence. We work on technical accuracy alongside creative exercises." },
+      { q: "Do they write by hand or type?", a: "We encourage hand-written journaling in our custom notebooks to build fine motor skills and focus, but students can type up final drafts." }
+    ]
+  },
+  {
     slug: "theatre-communication",
-    title: "Theatre & Confidence Building",
-    shortDescription: "Using drama, roleplay, and stage presence to build self-confidence and emotional intelligence.",
-    longDescription: "Theatre Communication uses the transformative power of drama to unlock student potential. Through improvisational theater, voice modulation exercises, character study, and physical expression, children overcome self-consciousness. Theatre allows students to safely explore different emotions, step out of their comfort zones, and understand team collaboration in a dynamic setting. This program culminates in school-wide student-led stage performances.",
+    title: "Theatre Classroom",
+    shortDescription: "Drama, movement, music, and role-play transform learning into an engaging experience while developing communication, teamwork, leadership, and confidence.",
+    longDescription: "Theatre Classroom uses the transformative power of drama to unlock student potential. Through improvisational theater, voice modulation exercises, character study, and physical expression, children overcome self-consciousness. Theatre allows students to safely explore different emotions, step out of their comfort zones, and understand team collaboration in a dynamic setting. This program culminates in school-wide student-led stage performances.",
     grades: "Grades 3 - 9",
     duration: "90 Minutes per Session",
     frequency: "Weekly",
-    methodology: "Experiential Theatre and Improvisational Acting Exercises",
+    methodology: "Drama, Movement, Music & Role-play",
     features: [
       "Improv games that foster quick reaction times and mental agility.",
       "Script readings and emotional expression labs focusing on facial control.",
@@ -126,10 +158,10 @@ export const programsData: Program[] = [
       "Full script writing and staging of short, values-based plays."
     ],
     outcomes: [
-      "Unshakable self-confidence and physical comfort on stage.",
-      "Enhanced empathy and emotional vocabulary through character work.",
-      "Superior team-collaboration skills and project management experience.",
-      "Excellent vocal projection, articulation, and clarity."
+      "Communication",
+      "Leadership",
+      "Teamwork",
+      "Confidence"
     ],
     modules: [
       { title: "Module 1: The Expressive Body", desc: "Understanding non-verbal communication, mime, and building stage presence." },
@@ -140,6 +172,38 @@ export const programsData: Program[] = [
     faqs: [
       { q: "Is this only for extroverted kids who like to act?", a: "Actually, introverted or shy children benefit the most. In a theater character role, they find the freedom to speak and act without the weight of personal self-doubt." },
       { q: "Does this disrupt academics?", a: "No. The weekly session can be run as a co-curricular block, replacing traditional arts or sports periods once a week, and has been shown to improve academic focus." }
+    ]
+  },
+  {
+    slug: "public-speaking-academy",
+    title: "Public Speaking Academy",
+    shortDescription: "Students learn speech delivery, presentation techniques, debates, anchoring, storytelling, and body language to become confident speakers.",
+    longDescription: "Public Speaking Academy is designed to turn students into leaders. Our structured curriculum focuses on the classical arts of rhetoric and modern presentation design. Students practice different types of speaking: persuasive, informative, humorous, and impromptu. We teach them how to use microphones, control body posture, handle stage fright, structure slide presentations, and anchor public assemblies confidently.",
+    grades: "Grades 5 - 10",
+    duration: "60 Minutes",
+    frequency: "Weekly",
+    methodology: "Public Speaking & Presentation Training",
+    features: [
+      "Speech writing using rhetorical devices like the rule of three and metaphors.",
+      "Vocal training focusing on articulation, speed control, and pausing.",
+      "Stage movement and eye-contact drills to command attention.",
+      "Live anchoring opportunities at school-level assemblies and events."
+    ],
+    outcomes: [
+      "Public Speaking",
+      "Presentation Skills",
+      "Leadership",
+      "Confidence"
+    ],
+    modules: [
+      { title: "Module 1: Speeches that Stick", desc: "Drafting introduction templates, creating hooks, and using rhetorical devices." },
+      { title: "Module 2: Vocal Projection & Pacing", desc: "Controlling articulation, rate of speech, and utilizing strategic silence." },
+      { title: "Module 3: Dynamic Delivery", desc: "Mastering eye contact, posture, hand gestures, and handling physical stage fright." },
+      { title: "Module 4: Debate & Argumentation", desc: "Learning argumentation formats, refutation, and logical fallacies." }
+    ],
+    faqs: [
+      { q: "How is this different from ChatCircle?", a: "ChatCircle is about peer dialogue and conversational confidence. Public Speaking Academy focuses on formal presentations, declamation, debating, and commanding a larger audience." },
+      { q: "Are students expected to write their own speeches?", a: "Yes, our trainers guide them through the process of writing, editing, and memorizing their own speeches." }
     ]
   },
   {

@@ -14,16 +14,16 @@ const impactStats = [
 
 const milestones = [
   {
-    title: "1. Baseline Confidence Audits",
-    desc: "Before launching ChatCircle, we audit public speaking comfort. Across schools, 72% of students report high stage anxiety. Within 12 weeks, our endline audits show that anxiety levels drop to less than 15%."
+    title: "1. Baseline Assessment",
+    desc: "Every student completes an initial assessment to identify their current English communication level. This enables us to create a structured learning pathway and accurately measure progress over time."
   },
   {
-    title: "2. Active Literacy Uptake",
-    desc: "In our Reading Club trials, students are introduced to vocabulary log journals. Participating students show a 40% increase in vocabulary retention and read an average of 4 additional books per semester."
+    title: "2. Continuous Progress Tracking",
+    desc: "Students are evaluated regularly through classroom observations, speaking activities, reading tasks, creative assignments, presentations, and participation records. Schools receive periodic progress updates throughout the program."
   },
   {
-    title: "3. Pedagogical Teacher Transformation",
-    desc: "Our Teacher Workshops have certified over 120 educators in experiential learning. 92% of surveyed teachers report utilizing Socratic questioning and collaborative group blocks in standard STEM classrooms."
+    title: "3. Comprehensive Impact Report",
+    desc: "At the end of the program, partner schools receive a detailed impact report highlighting improvements in communication, confidence, literacy, creativity, and overall student engagement, along with recommendations for continued development."
   }
 ];
 
@@ -34,13 +34,13 @@ export default function Impact() {
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
         <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
-          Milestones & Stats
+          IMPACT & ASSESSMENT
         </span>
         <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
-          Our Student Impact
+          How We Measure Student Growth
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
-          Explore the tangible qualitative and quantitative metrics showing how HappyMinds builds student confidence and transforms school classrooms.
+          At HappyMinds, we believe meaningful learning goes beyond examinations. Our continuous assessment framework helps schools track every student’s progress in communication, creativity, confidence, and classroom participation throughout the academic year.
         </p>
       </section>
 
@@ -65,22 +65,30 @@ export default function Impact() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 space-y-5">
-            <h3 className="text-2xl font-bold text-slate-900">How We Measure Growth</h3>
+            <h3 className="text-2xl font-bold text-slate-900">Five Key Assessment Areas</h3>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-              At HappyMinds IN, we believe that impact is not measured by exams. Instead, we compile diagnostic progress reports tracking:
+              We assess students across five key areas:
             </p>
             <ul className="space-y-3 text-xs md:text-sm text-slate-600">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 size={16} className="text-primary shrink-0 mt-0.5" />
-                <span>**Vocal confidence & volume:** Auditing speaking project ranges during baseline JAM assemblies.</span>
+                <span><strong>Communication Skills</strong> – Speaking confidence, pronunciation, vocabulary, and fluency.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 size={16} className="text-primary shrink-0 mt-0.5" />
-                <span>**Vocabulary acquisition:** Number of new contextual words tracked and used correctly in speech.</span>
+                <span><strong>Reading & Literacy</strong> – Reading habits, comprehension, expression, and vocabulary growth.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 size={16} className="text-primary shrink-0 mt-0.5" />
-                <span>**Group dynamics & respect:** Tracking collaborative cooperation scales during Socratic seminars.</span>
+                <span><strong>Writing Skills</strong> – Grammar, creative writing, sentence construction, and written communication.</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <CheckCircle2 size={16} className="text-primary shrink-0 mt-0.5" />
+                <span><strong>Presentation & Performance</strong> – Public speaking, storytelling, theatre activities, and stage confidence.</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <CheckCircle2 size={16} className="text-primary shrink-0 mt-0.5" />
+                <span><strong>Collaboration & Leadership</strong> – Teamwork, critical thinking, problem-solving, and classroom participation.</span>
               </li>
             </ul>
           </div>

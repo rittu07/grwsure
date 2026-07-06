@@ -7,43 +7,46 @@ interface TestimonialItem {
   quote: string;
   author: string;
   role: string;
-  organization: string;
+  organization?: string;
   rating: number;
   image?: string;
 }
 
 const testimonials: TestimonialItem[] = [
   {
-    quote: "HappyMinds ChatCircle has completely transformed our morning assemblies. Students who used to hide in the back are now eagerly raising their hands to speak in public.",
-    author: "Dr. Sr. Celina Mary",
+    quote: "HappyMinds has brought remarkable energy into our English classrooms. Students who were once hesitant to speak are now actively participating in discussions, storytelling, and presentations. The structured approach has made a visible difference in both confidence and communication.",
+    author: "Dr. S. Sri Vidya",
     role: "Principal",
-    organization: "St. Joseph's Higher Secondary School, Kanyakumari",
     rating: 5,
     image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&h=120&q=80"
   },
   {
-    quote: "The Story Carpet pedagogy is exceptional. As an educator, I appreciate how seamlessly they integrate vocal modulation and body language exercises without stressing the kids.",
-    author: "Mr. R. Bijoy Bose",
-    role: "Senior English Teacher",
-    organization: "Matriculation Academy, Kuzhithurai",
+    quote: "The lesson plans are engaging, practical, and easy to implement. The Explore–Practice–Create–Perform methodology keeps every student involved, making language learning enjoyable while improving vocabulary, grammar, and speaking skills.",
+    author: "Mr. R. David Samuel",
+    role: "English Teacher",
     rating: 5,
     image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&h=120&q=80"
   },
   {
-    quote: "My daughter’s reading habits shifted dramatically after joining the Reading Club. She now maintains a vocabulary journal and is excited to share books at home.",
-    author: "Mrs. Anitha Kumar",
-    role: "Parent of Grade 5 Student",
-    organization: "Parent Representative, Kanyakumari",
+    quote: "Within a few months, I noticed my child speaking English more confidently at home. The creative activities and public speaking opportunities have improved not only communication skills but also self-confidence.",
+    author: "Mrs. Anitha Joseph",
+    role: "Parent of Grade 6 Student",
     rating: 5,
     image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=120&h=120&q=80"
   },
   {
-    quote: "The teacher training module on NEP 2020 experiential learning gave our staff practical classroom management templates that we implemented the very next day.",
-    author: "Mr. M. Sathyadas",
-    role: "Correspondent",
-    organization: "V.N.S. Memorial Trust Schools, Tamil Nadu",
+    quote: "HappyMinds is more than an English program—it is a complete communication and personality development initiative. The team’s professionalism, regular assessments, and detailed progress reports have been highly appreciated by our school management.",
+    author: "Mr. Joseph Mathew",
+    role: "School Correspondent",
     rating: 5,
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&h=120&q=80"
+  },
+  {
+    quote: "The program integrates seamlessly with our school schedule while maintaining high academic standards. Students eagerly look forward to every session, and the measurable improvement in communication skills has exceeded our expectations.",
+    author: "Mrs. Priya Nair",
+    role: "Academic Coordinator",
+    rating: 5,
+    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&h=120&q=80"
   }
 ];
 
@@ -98,7 +101,12 @@ export default function Testimonials() {
                 {testimonials[currentIndex].author}
               </div>
               <div className="text-xs text-slate-500 font-medium mt-1 leading-normal">
-                {testimonials[currentIndex].role}, <span className="text-primary font-semibold">{testimonials[currentIndex].organization}</span>
+                {testimonials[currentIndex].role}
+                {testimonials[currentIndex].organization && (
+                  <>
+                    , <span className="text-primary font-semibold">{testimonials[currentIndex].organization}</span>
+                  </>
+                )}
               </div>
             </div>
           </div>

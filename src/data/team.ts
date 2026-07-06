@@ -36,24 +36,38 @@ export const teamMembers: TeamMember[] = [
     image: "/happyminds/Anton Joveiar Raj J.jpeg"
   },
   {
-    name: "M.S. Ashlin",
-    role: "Carnatic Vocal & Zumba Trainer",
-    specialty: "Vocal Music & Zumba Fitness",
-    bio: "Ashlin is a trained Carnatic Vocal teacher and certified Zumba dance instructor. She integrates musical rhythm, vocal expression, and active movement to build physical coordination, breath control, and confidence in children.",
+    name: "Ashlin",
+    role: "Performing Arts Trainer",
+    specialty: "Zumba, Carnatic Music & Theatre-Based Learning",
+    bio: "A specialist in Zumba, Carnatic music, and creative movement, she conducts activity-based sessions that promote confidence, rhythm, expression, teamwork, and stage presence. Her theatre-based classroom approach makes learning energetic, engaging, and enjoyable for students.",
     image: "/happyminds/M.S.Ashlin.jpeg"
   },
   {
-    name: "Vargeesh K M",
-    role: "Resource Trainer",
-    specialty: "Soft Skills & Student Development",
-    bio: "Vargeesh is an energetic resource trainer specializing in student development workshops and activity-based leadership programs. He focuses on fostering communication, team collaboration, and self-confidence in school circles.",
+    name: "Varghese",
+    role: "Senior Associate",
+    specialty: "Teacher Training & Academic Development",
+    bio: "Varghese leads teacher training, academic planning, and institutional development initiatives. He works closely with school management and educators to ensure effective program implementation, classroom excellence, and continuous professional development.",
     image: "/happyminds/Vargeesh K M.jpeg"
   },
   {
-    name: "Mr. Bosco Thomas Kalloli",
-    role: "Resource Trainer",
-    specialty: "Psychology & Student Development",
-    bio: "Bosco is a dedicated resource trainer specializing in student psychology and soft skills workshops. He integrates active learning methodologies to build self-esteem, resilience, and emotional intelligence in young learners.",
+    name: "Bosco",
+    role: "Language Trainer",
+    specialty: "Pronunciation, Vocabulary & Proofreading",
+    bio: "Bosco specializes in English pronunciation, vocabulary development, and language accuracy. He helps students build clear communication skills through phonics, pronunciation practice, vocabulary enrichment, and proofreading techniques that strengthen both spoken and written English.",
     image: "/happyminds/Mr. Bosco Thomas Kalloli.jpeg"
+  },
+  {
+    name: "Jinson",
+    role: "Vedic Maths & Aptitude Trainer",
+    specialty: "Vedic Mathematics & Logical Reasoning",
+    bio: "Jinson specializes in Vedic Mathematics, logical reasoning, and aptitude development. His sessions help students improve mental calculation, analytical thinking, problem-solving abilities, and mathematical confidence through practical and engaging techniques.",
+    image: "/happyminds/jinson.png"
+  },
+  {
+    name: "Rittu Ronald",
+    role: "AI & Digital Solutions Specialist",
+    specialty: "Technology & Digital Solutions",
+    bio: "Ritu leads the technology and digital innovation initiatives for HappyMinds. His expertise includes AI-powered solutions, software development, website and mobile application development, digital platforms, social media management, and creative design, ensuring technology effectively supports learning and organizational growth.",
+    image: "/happyminds/rittu.png"
   }
 ];

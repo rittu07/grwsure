@@ -463,7 +463,7 @@ export default function Home() {
               Program Implementation Process
             </h3>
             <p className="text-xs text-slate-400">
-              Four steps to seamlessly integrating HappyMinds into your school curriculum.
+              A structured implementation model designed to ensure smooth execution, active student participation, and measurable learning outcomes.
             </p>
           </div>
 
@@ -479,7 +479,7 @@ export default function Home() {
               <div className="text-5xl font-extrabold text-primary/30 font-mono">01</div>
               <h4 className="text-base font-bold text-white">School Consultation</h4>
               <p className="text-xs text-slate-400 leading-relaxed">
-                We meet with school correspondents and principals to discuss class schedules, timing blocks, and curriculum constraints.
+                We begin by understanding your school’s vision, academic goals, timetable, and student requirements. Together, we identify the most suitable implementation strategy.
               </p>
             </motion.div>
             
@@ -488,7 +488,7 @@ export default function Home() {
               <div className="text-5xl font-extrabold text-secondary/30 font-mono">02</div>
               <h4 className="text-base font-bold text-white">Program Planning</h4>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Our trainers custom-tailor cohort splits, prepare age-appropriate reading packs, and design specific student materials.
+                Our academic team prepares a customized implementation plan, including class schedules, learning resources, teacher coordination, and assessment timelines.
               </p>
             </motion.div>
 
@@ -497,7 +497,7 @@ export default function Home() {
               <div className="text-5xl font-extrabold text-accent/30 font-mono">03</div>
               <h4 className="text-base font-bold text-white">Student Engagement</h4>
               <p className="text-xs text-slate-400 leading-relaxed">
-                We conduct weekly activity-based sessions in schools using mimes, peer circles, storytelling stages, and improv games.
+                Through interactive classroom sessions, creative activities, storytelling, public speaking, and collaborative learning, students actively develop their English communication and essential life skills.
               </p>
             </motion.div>
 
@@ -506,7 +506,7 @@ export default function Home() {
               <div className="text-5xl font-extrabold text-white/10 font-mono">04</div>
               <h4 className="text-base font-bold text-white">Impact Assessment</h4>
               <p className="text-xs text-slate-400 leading-relaxed">
-                We provide schools with detailed term-wise confidence charts, vocabulary records, and student certifications.
+                We measure student progress through continuous assessments, performance reports, vocabulary tracking, participation records, and comprehensive feedback shared with the school.
               </p>
             </motion.div>
           </motion.div>
