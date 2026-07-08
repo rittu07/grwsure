@@ -30,6 +30,7 @@ export default function ProposalModal({ isOpen, onClose, defaultProgram = "" }: 
     if (isOpen) {
       document.body.style.overflow = "hidden";
       if (defaultProgram) {
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         setFormData((prev) => ({ ...prev, programInterest: defaultProgram }));
       }
     } else {
@@ -89,9 +90,10 @@ export default function ProposalModal({ isOpen, onClose, defaultProgram = "" }: 
         programInterest: "",
         message: ""
       });
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setSubmitError(err.message || "Something went wrong. Please try again.");
+      const errMsg = err instanceof Error ? err.message : "Something went wrong. Please try again.";
+      setSubmitError(errMsg);
     } finally {
       setIsSubmitting(false);
     }

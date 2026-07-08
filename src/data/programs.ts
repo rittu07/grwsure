@@ -50,11 +50,11 @@ export const programsData: Program[] = [
     slug: "story-carpet",
     title: "Story Carpet",
     shortDescription: "A theatre-inspired storytelling program that develops imagination, public speaking, creative thinking, expressive reading, and stage confidence through stories and role-play.",
-    longDescription: "Story Carpet is a creative expression platform where stories come alive. We teach students that storytelling is a powerful tool for persuasion, leadership, and emotional connection. Through body language coaching, voice modulation workshops, and narrative structuring, children learn how to command a stage and keep their audience hanging on every word. From classic folklore to personal narrative building, Story Carpet builds powerful communicators.",
-    grades: "Grades 1 - 8",
-    duration: "60 Minutes",
-    frequency: "Weekly or Bi-weekly",
-    methodology: "Storytelling & Theatre Activities",
+    longDescription: "Story Carpet is HappyMinds’ signature storytelling and theatre-based learning program designed to develop confident, expressive, and creative communicators. Through stories, voice modulation, body language, role-play, and interactive performance activities, students strengthen their communication skills while building confidence and imagination.\n\nAs part of the HappyMinds curriculum, every student participates in Story Carpet sessions to develop storytelling, presentation, and expressive speaking skills. During the lead-up to school events, annual day celebrations, and competitions, selected students receive advanced performance coaching through intensive workshops conducted by our resource persons. These sessions prepare them to deliver impactful stage performances with confidence and creativity.",
+    grades: "Grades 1–8",
+    duration: "60 Minutes per Session",
+    frequency: "Weekly or Bi-Weekly",
+    methodology: "Storytelling • Theatre-Based Learning • Performance Coaching",
     features: [
       "Vocal projection and pitch variation training for dynamic speaking.",
       "Body language and facial expression coaching to enhance narrative impact.",
@@ -62,28 +62,30 @@ export const programsData: Program[] = [
       "Regular mini-storytelling festivals hosted within the school."
     ],
     outcomes: [
-      "Public Speaking",
-      "Creative Expression",
-      "Reading Fluency",
-      "Stage Confidence"
+      "Build confidence in storytelling and public speaking.",
+      "Improve voice modulation, pronunciation, and expressive communication.",
+      "Develop body language, stage presence, and audience engagement.",
+      "Strengthen creativity, imagination, and narrative skills.",
+      "Prepare selected students for annual day performances, storytelling competitions, and school events.",
+      "Foster collaboration, leadership, and self-expression through performance-based learning."
     ],
     modules: [
-      { title: "Module 1: The Expressive Voice", desc: "Learning how pitch, pace, and volume change the mood of a story." },
-      { title: "Module 2: Physical Theatre & Gestures", desc: "Using body posture, hand gestures, and expressions to paint visual scenes." },
-      { title: "Module 3: Crafting the Plot", desc: "Structuring stories with a clear beginning, conflict, climax, and resolution." },
-      { title: "Module 4: The Grand Presentation", desc: "Performing stories live with feedback from peers and professional trainers." }
+      { title: "Module 1: Foundations of Storytelling", desc: "Students discover the basics of storytelling, including voice clarity, pronunciation, expression, listening skills, and audience engagement through interactive activities." },
+      { title: "Module 2: Expression & Performance", desc: "Students develop voice modulation, facial expressions, body language, gestures, movement, and stage presence through theatre-based learning and role-play." },
+      { title: "Module 3: Story Creation & Creative Expression", desc: "Students learn to understand stories, organize ideas, create original narratives, and present them with confidence using imagination and creative thinking." },
+      { title: "Module 4: Performance & Showcase", desc: "Students apply their learning through storytelling presentations, classroom performances, and showcase events. Selected students receive advanced coaching for school functions, competitions, and annual day performances." }
     ],
     faqs: [
-      { q: "Does Story Carpet help with school subjects?", a: "Yes. Storytelling structures are highly applicable to English composition, historical analysis, and presentation-based assignments in science and social studies." },
-      { q: "Are props required for the storytelling sessions?", a: "While we sometimes use basic visual aids, our focus is on training the student's voice and body to be the primary storytelling medium." }
+      { q: "Does Story Carpet support academic learning?", a: "Yes. Story Carpet strengthens communication, reading comprehension, vocabulary, creative thinking, and presentation skills through storytelling and theatre-based learning. These skills help students become more confident learners across all subjects." },
+      { q: "How are students selected for advanced performance coaching?", a: "Every student participates in Story Carpet as part of the HappyMinds curriculum. Before school events, competitions, and annual day celebrations, interested and promising students are selected for advanced coaching in storytelling, stage presence, voice modulation, and performance techniques by our resource persons." }
     ]
   },
   {
     slug: "reading-club",
     title: "Reading Club",
     shortDescription: "A guided reading program that strengthens reading fluency, comprehension, vocabulary, and the habit of independent reading through engaging books and discussions.",
-    longDescription: "In an age of digital screens and fast-paced video scrolls, the HappyMinds Reading Club provides a quiet sanctuary of deep focus. Our curriculum introduces children to high-quality literature, poetry, and informative articles. We go beyond basic decoding to teach active reading strategies: making predictions, reading between the lines, questioning author intent, and building robust vocabularies. We aim to transform passive decoders into passionate, lifelong readers.",
-    grades: "Grades 3 - 8",
+    longDescription: "In today’s digital world, developing a consistent reading habit is essential for academic success and lifelong learning. The HappyMinds Reading Club encourages students to become thoughtful, confident, and independent readers through guided reading experiences.\n\nStudents explore age-appropriate fiction, non-fiction, biographies, poems, short stories, and informative texts while learning effective reading strategies such as vocabulary building, comprehension, critical thinking, discussion, and reflective reading. Interactive activities, group discussions, and reading journals help students connect with what they read and express their ideas with confidence.\n\nOur goal is not simply to improve reading ability but to nurture curiosity, a love for books, and lifelong learning habits.",
+    grades: "Grades 3–8",
     duration: "60 Minutes per Session",
     frequency: "Weekly",
     methodology: "Guided Reading Circles & Analytical Book Discussions",
@@ -100,22 +102,22 @@ export const programsData: Program[] = [
       "Reading Habit"
     ],
     modules: [
-      { title: "Module 1: Deep Diving into Text", desc: "Active prediction, visualization, and connection strategies during reading." },
-      { title: "Module 2: The Vocabulary Vault", desc: "Using contextual clues to decipher unknown words and adopting them in writing." },
-      { title: "Module 3: Socratic Dialogue", desc: "Engaging in respectful debates about character motivations and moral dilemmas." },
-      { title: "Module 4: Creative Book Reviews", desc: "Designing alternative book covers, writing letters to authors, and structuring written reviews." }
+      { title: "Module 1: Building Reading Habits", desc: "Develop reading confidence, fluency, vocabulary, and daily reading routines through engaging texts." },
+      { title: "Module 2: Understanding the Text", desc: "Strengthen comprehension, inference, summarising, questioning, and critical thinking skills." },
+      { title: "Module 3: Reading, Reflection & Discussion", desc: "Encourage students to analyse stories, share opinions, participate in book discussions, and maintain reading journals." },
+      { title: "Module 4: Reading Beyond the Classroom", desc: "Apply reading through creative responses, book reviews, presentations, reading challenges, and literary activities that cultivate lifelong readers." }
     ],
     faqs: [
-      { q: "Do schools need to buy all the books for students?", a: "We provide digital reading packets, printable handouts, and library integration guidelines to ensure that the program runs cost-effectively for all students." },
-      { q: "What if a student reads very slowly?", a: "Our trainers group students by reading levels, using differentiated instruction to support slow readers while keeping advanced readers engaged." }
+      { q: "Does Reading Club improve academic performance?", a: "Yes. Regular reading strengthens vocabulary, comprehension, writing, communication, and critical thinking, supporting learning across all academic subjects." },
+      { q: "What reading materials are used?", a: "Students read carefully selected age-appropriate books, stories, poems, articles, and informational texts from a variety of genres, aligned with their reading level and learning objectives." }
     ]
   },
   {
     slug: "creative-writing-studio",
     title: "Creative Writing Studio",
     shortDescription: "Students learn to express their ideas confidently through stories, essays, journals, poetry, speeches, and creative writing challenges.",
-    longDescription: "Creative Writing Studio is designed to inspire kids to put pen to paper and express themselves. Our sessions cover key elements of writing like character building, setting, narrative pacing, and figurative language. By creating a warm, supportive space, we encourage students to experiment with different genres—from fantasy and science fiction to poetry and personal essays. Students will build a portfolio of their own work and learn to review their peers' writing constructively.",
-    grades: "Grades 4 - 8",
+    longDescription: "The HappyMinds Creative Writing Studio helps students transform their ideas into meaningful writing through guided practice, creativity, and real-world expression. Students learn to write with clarity, imagination, and confidence while strengthening their language and communication skills.\n\nThrough stories, journals, articles, descriptive writing, poetry, dialogues, speeches, and creative projects, students explore different writing styles and develop their own unique voice. They also learn planning, drafting, editing, proofreading, and peer review as part of the writing process.\n\nSelected student works may be featured in the HappyMinds Student Magazine and other school literary publications, giving young writers an authentic platform to showcase their creativity.",
+    grades: "Grades 4–8",
     duration: "60 Minutes",
     frequency: "Weekly",
     methodology: "Creative Writing Workshops & Prompt-Based Activities",
@@ -132,22 +134,22 @@ export const programsData: Program[] = [
       "Expression"
     ],
     modules: [
-      { title: "Module 1: Character & Setting", desc: "Creating vivid characters with clear motivations and describing rich settings." },
-      { title: "Module 2: The Narrative Arc", desc: "Understanding how to construct suspense, build a climax, and write satisfying endings." },
-      { title: "Module 3: Poetry & Word Play", desc: "Exploring rhythm, rhyme, metaphor, and sensory details in verse." },
-      { title: "Module 4: Editing & Polishing", desc: "Learning proofreading, punctuation accuracy, and restructuring for clarity." }
+      { title: "Module 1: Building Strong Writers", desc: "Develop vocabulary, sentence construction, paragraph writing, and creative thinking through engaging writing activities." },
+      { title: "Module 2: Exploring Different Writing Forms", desc: "Learn narrative writing, descriptive writing, poetry, dialogue, journal writing, letters, speeches, and article writing." },
+      { title: "Module 3: Editing & Publishing", desc: "Strengthen drafting, proofreading, editing, and constructive peer feedback while improving writing quality." },
+      { title: "Module 4: Showcase & Student Publication", desc: "Create a personal writing portfolio and contribute selected works to school newsletters, literary events, or the HappyMinds Student Magazine." }
     ],
     faqs: [
-      { q: "What if my child struggles with spelling or grammar?", a: "Spelling and grammar are support skills; our primary focus is on voice, imagination, and structural confidence. We work on technical accuracy alongside creative exercises." },
-      { q: "Do they write by hand or type?", a: "We encourage hand-written journaling in our custom notebooks to build fine motor skills and focus, but students can type up final drafts." }
+      { q: "Does Creative Writing Studio improve academic writing?", a: "Yes. The program strengthens vocabulary, grammar, organization, creativity, and written communication, helping students perform better in academic and creative writing tasks." },
+      { q: "Will students have opportunities to publish their work?", a: "Yes. Students build a personal writing portfolio, and selected pieces may be featured in the HappyMinds Student Magazine, school newsletters, literary events, and writing showcases." }
     ]
   },
   {
     slug: "theatre-communication",
     title: "Theatre Classroom",
     shortDescription: "Drama, movement, music, and role-play transform learning into an engaging experience while developing communication, teamwork, leadership, and confidence.",
-    longDescription: "Theatre Classroom uses the transformative power of drama to unlock student potential. Through improvisational theater, voice modulation exercises, character study, and physical expression, children overcome self-consciousness. Theatre allows students to safely explore different emotions, step out of their comfort zones, and understand team collaboration in a dynamic setting. This program culminates in school-wide student-led stage performances.",
-    grades: "Grades 3 - 9",
+    longDescription: "The HappyMinds Theatre Classroom is a theatre-based learning program that develops communication, confidence, creativity, and collaboration through drama. Students participate in role-play, improvisation, character building, voice training, movement, and stage activities that make learning engaging and meaningful.\n\nRather than training professional actors, the program uses theatre as an educational tool to strengthen self-expression, leadership, teamwork, emotional awareness, and public speaking. Throughout the program, students rehearse and perform scripted or original productions, applying their learning in authentic stage experiences.\n\nSelected students receive advanced coaching for school productions, annual day performances, theatre festivals, and inter-school events.",
+    grades: "Grades 3–9",
     duration: "90 Minutes per Session",
     frequency: "Weekly",
     methodology: "Drama, Movement, Music & Role-play",
@@ -164,22 +166,21 @@ export const programsData: Program[] = [
       "Confidence"
     ],
     modules: [
-      { title: "Module 1: The Expressive Body", desc: "Understanding non-verbal communication, mime, and building stage presence." },
-      { title: "Module 2: The Art of Improvisation", desc: "Thinking on your feet with 'Yes, and...' rules, building resilience to mistakes." },
-      { title: "Module 3: Character Chemistry", desc: "Analyzing characters, understanding motivations, and staging script dialogues." },
-      { title: "Module 4: Curtain Call", desc: "Rehearsing, organizing backstage tasks, and performing a play for the community." }
+      { title: "Module 1: Theatre Foundations", desc: "Students explore voice projection, body language, facial expressions, stage confidence, and theatre games." },
+      { title: "Module 2: Character & Improvisation", desc: "Develop character creation, improvisation, dialogue delivery, teamwork, and emotional expression through interactive drama activities." },
+      { title: "Module 3: Rehearsal & Production", desc: "Students rehearse scripts, understand stage movement, blocking, timing, and collaborative performance techniques." },
+      { title: "Module 4: Live Performance", desc: "Students showcase their learning through classroom presentations, school productions, annual day performances, theatre festivals, and selected inter-school events." }
     ],
     faqs: [
-      { q: "Is this only for extroverted kids who like to act?", a: "Actually, introverted or shy children benefit the most. In a theater character role, they find the freedom to speak and act without the weight of personal self-doubt." },
-      { q: "Does this disrupt academics?", a: "No. The weekly session can be run as a co-curricular block, replacing traditional arts or sports periods once a week, and has been shown to improve academic focus." }
+      { q: "Is theatre experience required to join?", a: "No. The program is designed for all students, regardless of prior experience. Activities are adapted to help every learner participate with confidence." }
     ]
   },
   {
     slug: "public-speaking-academy",
-    title: "Public Speaking Academy",
+    title: "Public Speaking",
     shortDescription: "Students learn speech delivery, presentation techniques, debates, anchoring, storytelling, and body language to become confident speakers.",
-    longDescription: "Public Speaking Academy is designed to turn students into leaders. Our structured curriculum focuses on the classical arts of rhetoric and modern presentation design. Students practice different types of speaking: persuasive, informative, humorous, and impromptu. We teach them how to use microphones, control body posture, handle stage fright, structure slide presentations, and anchor public assemblies confidently.",
-    grades: "Grades 5 - 10",
+    longDescription: "The HappyMinds Public Speaking program equips students with the confidence and communication skills needed to express their ideas effectively in academic, social, and leadership settings. Through structured activities, interactive presentations, debates, group discussions, speeches, and impromptu speaking exercises, students learn to communicate with clarity, confidence, and purpose.\n\nThe program develops voice projection, pronunciation, body language, audience engagement, presentation skills, and critical thinking while helping students overcome stage fear. Students also gain practical experience by speaking during school assemblies, classroom presentations, competitions, and leadership events.",
+    grades: "Grades 5–10",
     duration: "60 Minutes",
     frequency: "Weekly",
     methodology: "Public Speaking & Presentation Training",
@@ -196,110 +197,124 @@ export const programsData: Program[] = [
       "Confidence"
     ],
     modules: [
-      { title: "Module 1: Speeches that Stick", desc: "Drafting introduction templates, creating hooks, and using rhetorical devices." },
-      { title: "Module 2: Vocal Projection & Pacing", desc: "Controlling articulation, rate of speech, and utilizing strategic silence." },
-      { title: "Module 3: Dynamic Delivery", desc: "Mastering eye contact, posture, hand gestures, and handling physical stage fright." },
-      { title: "Module 4: Debate & Argumentation", desc: "Learning argumentation formats, refutation, and logical fallacies." }
+      { title: "Module 1: Foundations of Public Speaking", desc: "Develop confidence, voice clarity, pronunciation, posture, and effective communication techniques." },
+      { title: "Module 2: Speech Development", desc: "Learn to organize ideas, structure speeches, and deliver informative, persuasive, inspirational, and impromptu presentations." },
+      { title: "Module 3: Presentation & Leadership Skills", desc: "Strengthen audience engagement, visual presentation, questioning techniques, debate, group discussion, and leadership communication." },
+      { title: "Module 4: Stage Performance & Showcase", desc: "Apply learning through classroom presentations, school assemblies, competitions, leadership forums, and public speaking showcases." }
     ],
     faqs: [
-      { q: "How is this different from ChatCircle?", a: "ChatCircle is about peer dialogue and conversational confidence. Public Speaking Academy focuses on formal presentations, declamation, debating, and commanding a larger audience." },
-      { q: "Are students expected to write their own speeches?", a: "Yes, our trainers guide them through the process of writing, editing, and memorizing their own speeches." }
+      { q: "Is the program suitable for shy students?", a: "Yes. The program is designed to help students gradually build confidence through supportive activities, guided practice, and regular speaking opportunities." },
+      { q: "What opportunities do students receive to practice?", a: "Students regularly participate in speeches, debates, presentations, group discussions, school assemblies, competitions, and leadership events, allowing them to apply their learning in real-life situations." }
     ]
   },
   {
     slug: "student-workshops",
     title: "Student Workshops",
     shortDescription: "Intensive training bootcamps focused on leadership, goal setting, and digital age emotional well-being.",
-    longDescription: "Our Student Workshops are high-energy, high-impact experiential learning bootcamps. Topics range from public speaking mastery and leadership paradigms to time management and emotional intelligence. Designed to break routine classroom monotony, these workshops use game theory, case studies, and cooperative challenges to instill 21st-century skills. They serve as excellent catalysts for student councils, clubs, and high-potential cohorts.",
-    grades: "Grades 6 - 12",
-    duration: "Half-day / Full-day Bootcamps",
-    frequency: "Term-basis or Special Occasion",
+    longDescription: "The HappyMinds Student Workshops are interactive, activity-based learning experiences designed to inspire, motivate, and equip students with essential life and leadership skills. Conducted as half-day or full-day sessions, these workshops combine discussions, games, role-plays, team challenges, and reflective activities to create meaningful learning experiences beyond the classroom.\n\nEach workshop focuses on developing communication, leadership, emotional well-being, critical thinking, teamwork, and responsible decision-making, helping students become confident learners and responsible future leaders.",
+    grades: "Grades 6–12",
+    duration: "Half-Day or Full-Day Workshop",
+    frequency: "Term-wise or Special School Events",
     methodology: "Case Studies, Leadership Games, and Practical Simulating Activities",
     features: [
-      "Interactive simulations testing leadership under simulated pressure.",
-      "Interactive sessions on managing academic stress and peer pressure.",
-      "Goal setting sheets and daily execution plans for exam preparation.",
-      "Critical thinking and design-thinking sprints to solve school-level problems."
+      "Interactive games and experiential learning activities.",
+      "Leadership, communication, and teamwork challenges.",
+      "Public speaking and confidence-building sessions.",
+      "Emotional well-being, stress management, and resilience activities.",
+      "Goal setting, study skills, and personal development exercises.",
+      "Critical thinking, creativity, and collaborative problem-solving tasks."
     ],
     outcomes: [
-      "Ignited enthusiasm for personal goal-setting and self-discipline.",
-      "Equipped with tools to handle anxiety, digital distractions, and screen addiction.",
-      "Practical leadership frameworks used by student body leaders.",
-      "Enhanced group problem-solving capabilities."
+      "Greater self-confidence and communication skills.",
+      "Improved leadership, teamwork, and decision-making abilities.",
+      "Better emotional awareness and stress management strategies.",
+      "Stronger goal-setting and personal responsibility.",
+      "Enhanced critical thinking and creative problem-solving skills.",
+      "Increased motivation for academic and personal growth."
     ],
     modules: [
-      { title: "Workshop A: Lead Like a Champion", desc: "Self-awareness, emotional intelligence, delegation, and feedback in student leadership." },
-      { title: "Workshop B: Master of Time", desc: "Defeating procrastination, the Pomodoro technique, calendar management, and focus." },
-      { title: "Workshop C: Public Speaking Masterclass", desc: "Overcoming stage fright, microphone technique, and structuring keynote talks." },
-      { title: "Workshop D: Mindful Minds", desc: "Coping with exam stress, positive self-talk, and building healthy emotional outlets." }
+      { title: "Workshop A: Leadership & Team Building", desc: "Develop leadership qualities, collaboration, communication, and responsible decision-making through engaging activities." },
+      { title: "Workshop B: Goal Setting & Study Skills", desc: "Learn effective time management, study techniques, productivity habits, and strategies for achieving academic goals." },
+      { title: "Workshop C: Public Speaking & Confidence", desc: "Build confidence through speeches, presentations, group discussions, storytelling, and stage activities." },
+      { title: "Workshop D: Emotional Well-being & Life Skills", desc: "Develop emotional intelligence, resilience, stress management, positive thinking, and healthy interpersonal relationships." }
     ],
     faqs: [
-      { q: "Can these workshops be customized for our student council?", a: "Yes. We frequently design custom leadership induction workshops for newly elected school prefects and student council members." },
-      { q: "What materials do you provide?", a: "Every participant receives a workbook, planning templates, and access to our online resource repository." }
+      { q: "Can schools choose workshop topics?", a: "Yes. Workshops can be customized to meet the needs of different age groups, academic levels, school events, and student development goals." },
+      { q: "Are the workshops activity-based?", a: "Yes. Every workshop includes interactive games, discussions, role-plays, team challenges, reflection activities, and practical learning experiences to ensure active student participation." }
     ]
   },
   {
     slug: "teacher-workshops",
     title: "Teacher Workshops",
     shortDescription: "Professional development empowering teachers with modern, activity-based pedagogy.",
-    longDescription: "A school's culture is shaped by its educators. HappyMinds Teacher Workshops provide professional development that transforms classrooms. We move teachers away from lecture-heavy instruction towards active, enquiry-based pedagogy. Teachers learn how to weave critical thinking, storytelling, and collaborative work into daily math, science, and history classes. We also provide actionable strategies for classroom management and teacher wellness.",
-    grades: "Educators & School Staff",
-    duration: "Full Day (6 Hours)",
-    frequency: "Quarterly / Semester-basis",
+    longDescription: "The HappyMinds Teacher Workshops are designed to empower educators with innovative teaching strategies, classroom engagement techniques, and student-centered learning practices. Through interactive sessions, teachers explore practical approaches to communication, activity-based learning, classroom management, assessment, and student well-being.\n\nOur workshops encourage educators to create inclusive, engaging, and inspiring classrooms where every student has the opportunity to learn, participate, and succeed.",
+    grades: "Educators, Coordinators & School Staff",
+    duration: "Full-Day Workshop (6 Hours)",
+    frequency: "Quarterly or Semester-Based",
     methodology: "Hands-on Classroom Simulation and Pedagogical Workshops",
     features: [
-      "Demonstration of active learning strategies that fit the standard curriculum.",
-      "Training in student engagement metrics and formative assessment design.",
-      "Non-verbal classroom management techniques that build respect over fear.",
-      "Teacher mental-health modules to prevent burnout and spark passion."
+      "Activity-based teaching methodologies.",
+      "Classroom engagement and student participation strategies.",
+      "Storytelling and creative learning techniques.",
+      "Communication and presentation skills for educators.",
+      "Classroom management and positive discipline practices.",
+      "Student assessment, feedback, and reflective teaching.",
+      "Teacher well-being and professional growth.",
+      "Collaborative learning and best classroom practices."
     ],
     outcomes: [
-      "Higher student participation and engagement in regular subject classes.",
-      "Ability to create multi-sensory lesson plans that reach all learning styles.",
-      "Reduced behavioral disruption in classrooms without relying on punishment.",
-      "Re-energized teacher motivation and cooperative teacher culture."
+      "Greater confidence in delivering engaging lessons.",
+      "Improved classroom management and student participation.",
+      "Enhanced communication and facilitation skills.",
+      "Practical strategies for activity-based and experiential learning.",
+      "Stronger teacher-student relationships.",
+      "A more positive and collaborative classroom environment."
     ],
     modules: [
-      { title: "Module 1: The Active Classroom", desc: "Moving from chalk-and-talk to student-led research and peer-tutoring templates." },
-      { title: "Module 2: Socratic questioning", desc: "How to draft high-order questions that stimulate analytical discussion in STEM and Arts." },
-      { title: "Module 3: Constructive Class Management", desc: "Setting boundaries, dealing with difficult behavior, and maintaining emotional calm." },
-      { title: "Module 4: Teacher Wellness", desc: "Vocal health, time efficiency strategies, stress management, and maintaining joy in teaching." }
+      { title: "Workshop A: Engaging Classroom Practices", desc: "Creating active, student-centered learning experiences through interactive teaching strategies." },
+      { title: "Workshop B: Communication & Classroom Management", desc: "Building positive classroom relationships, effective communication, and practical classroom management techniques." },
+      { title: "Workshop C: Creative Teaching Strategies", desc: "Using storytelling, collaborative learning, critical thinking, and creative activities across different subjects." },
+      { title: "Workshop D: Teacher Well-being & Professional Growth", desc: "Developing resilience, reflective teaching practices, continuous professional learning, and work-life balance." }
     ],
     faqs: [
-      { q: "Are these workshops aligned with CBSE / ICSE / State Board standards?", a: "Yes, our active learning strategies are board-agnostic and help teachers meet the experiential learning requirements mandated by the National Education Policy (NEP 2020)." },
-      { q: "Do teachers receive certificates?", a: "Yes, all participating teachers receive a professional development certificate from Grwsure." }
+      { q: "Can the workshop be customized for our school’s needs?", a: "Yes. The content can be tailored to suit your school’s curriculum, teaching priorities, and professional development goals." },
+      { q: "Will teachers receive a certificate?", a: "Yes. Participants receive a HappyMinds Certificate of Participation upon successful completion of the workshop." }
     ]
   },
   {
     slug: "parent-workshops",
     title: "Parent Workshops",
     shortDescription: "Guidance on positive parenting, managing screen time, and supporting student growth.",
-    longDescription: "Learning doesn't stop at the school gate. Our Parent Workshops build a collaborative bridge between the home and the classroom. We address modern parental anxieties: screen addiction, positive discipline, communication gaps, and academic stress management. We equip parents with practical techniques to foster active reading, confidence, and emotional security in their children, creating a supportive growth environment at home.",
+    longDescription: "The HappyMinds Parent Workshops help parents become active partners in their child’s learning and overall development. These interactive sessions provide practical guidance on creating a positive home environment that supports communication, emotional well-being, learning, and healthy habits.\n\nOur workshops address the everyday challenges faced by families, including screen time management, positive parenting, study habits, confidence building, emotional resilience, and effective parent-child communication. Through practical strategies and real-life discussions, parents gain the confidence to support their children’s academic and personal growth.",
     grades: "Parents & Guardians",
-    duration: "3 Hours (Half-day)",
-    frequency: "Term-basis",
+    duration: "3 Hours (Half-Day)",
+    frequency: "Term-Based",
     methodology: "Interactive Q&A Panel, Scenario Analysis, and Actionable Checklists",
     features: [
-      "Real-world scenario analyses (e.g., how to respond to academic failure or tantrums).",
-      "Actionable techniques for setting digital limits and managing smartphone use.",
-      "Positive discipline methods that replace yelling with natural consequences.",
-      "Reading-at-home frameworks that support school literacy programs."
+      "Positive parenting and effective communication strategies.",
+      "Supporting children’s emotional well-being and resilience.",
+      "Healthy screen-time and digital wellness practices.",
+      "Creating productive study habits and learning routines at home.",
+      "Building confidence, responsibility, and independence in children.",
+      "Strengthening collaboration between parents and the school."
     ],
     outcomes: [
-      "Reduced parenting anxiety and greater confidence in resolving family conflicts.",
-      "Stronger parent-child bond and more open communication channels.",
-      "Healthy boundaries regarding smartphone usage and screen time.",
-      "Effective home routines that support classroom academic success."
+      "Better parent-child communication and stronger relationships.",
+      "Practical strategies for supporting learning at home.",
+      "Increased awareness of children’s emotional and developmental needs.",
+      "Healthier approaches to screen use and digital balance.",
+      "Greater confidence in guiding children’s academic and personal growth.",
+      "Stronger partnership between home and school."
     ],
     modules: [
-      { title: "Module 1: The Screen-Time Struggle", desc: "Setting digital contracts, introducing 'tech-free zones', and modeling good screen habits." },
-      { title: "Module 2: Words That Work", desc: "Changing communication styles: replacing constant criticism with encouraging feedback." },
-      { title: "Module 3: Supporting Academics Without Stress", desc: "Differentiating healthy motivation from toxic academic pressure, especially during board exams." },
-      { title: "Module 4: Interactive Parenting Forum", desc: "An open Q&A session address specific behavioral challenges with child psychologists." }
+      { title: "Workshop A: Positive Parenting", desc: "Understanding children’s emotional, social, and academic development through positive parenting practices." },
+      { title: "Workshop B: Digital Wellness & Healthy Habits", desc: "Managing screen time, promoting responsible technology use, and creating balanced daily routines." },
+      { title: "Workshop C: Supporting Learning at Home", desc: "Building reading habits, study routines, motivation, and effective parent-child learning strategies." },
+      { title: "Workshop D: Raising Confident & Resilient Children", desc: "Developing confidence, emotional resilience, communication, and life skills that prepare children for future success." }
     ],
     faqs: [
-      { q: "Can these workshops be conducted online?", a: "Yes, we offer both in-person weekend sessions at the school campus and interactive online webinars." },
-      { q: "What age range of children does this cover?", a: "We have two tracks: one focused on early childhood and pre-teen growth (ages 5-11) and another specialized in teenage parenting issues (ages 12-17)." }
+      { q: "Why should parents attend these workshops?", a: "The workshops provide practical guidance that helps parents support their children’s learning, emotional well-being, and overall development while strengthening the partnership between home and school." },
+      { q: "Can the sessions be customized for our school’s parent community?", a: "Yes. Workshop topics can be tailored to address the specific needs and priorities of your school’s parents and guardians." }
     ]
   },
   {
@@ -338,22 +353,29 @@ export const programsData: Program[] = [
     slug: "inter-school-competition",
     title: "Inter-School Competitions",
     shortDescription: "Coordinating dynamic arts, drama, public speaking, and reading festivals that celebrate talent.",
-    longDescription: "HappyMinds Inter-School Competitions are designed to celebrate talent, build confidence, and connect school communities. Instead of highly high-stress cutthroat rivalries, our festivals focus on creative growth and peer learning. We host structured competitions in public speaking, acting, storytelling, and singing, providing a highly professional and positive stage environment where every participant feels valued and encouraged.",
-    grades: "Grades 1 - 12",
-    duration: "Annual Festivals / Sprints",
-    frequency: "Annual",
+    longDescription: "The HappyMinds Inter-School Competitions provide students with a meaningful platform to showcase their talents, build confidence, and learn through healthy competition. Designed to encourage creativity, collaboration, and personal growth, these events bring together students from different schools in a positive and inspiring environment.\n\nCompetitions are conducted in areas such as public speaking, storytelling, theatre, creative writing, reading, debate, music, and other literary and cultural events, giving students opportunities to demonstrate their skills while learning from their peers. Every event is organised with a focus on participation, encouragement, and excellence, ensuring that each student enjoys a rewarding learning experience.",
+    grades: "Grades 3–12",
+    duration: "One-Day or Multi-Day Event",
+    frequency: "Annual or Special Event",
     methodology: "Multidisciplinary Talent Showcases & Rubric-based Professional Judging",
     features: [
-      "Categories in public speaking, storytelling, spelling bee, and drama.",
-      "A scoring rubric that judges progress and expression, not just memorization.",
-      "Interactive workshop sessions hosted for participants between rounds.",
-      "Collaborative group categories that encourage teamwork across different grade groups."
+      "Public Speaking",
+      "Storytelling",
+      "Creative Writing",
+      "Reading Challenge",
+      "Theatre & Dramatic Performance",
+      "Debate & Group Discussion",
+      "Poetry Recitation",
+      "Music & Creative Expression",
+      "Quiz & Literary Events"
     ],
     outcomes: [
-      "Unforgettable performance opportunities that build lifetime memories.",
-      "Healthy relationship building and interaction with peers from different schools.",
-      "Recognition of creative skills beyond standard academic parameters.",
-      "Encouragement of cooperative arts and performance cultures in schools."
+      "Build confidence through public performance.",
+      "Develop communication and presentation skills.",
+      "Encourage creativity and critical thinking.",
+      "Promote teamwork, leadership, and sportsmanship.",
+      "Foster friendships and collaboration across schools.",
+      "Inspire students to pursue excellence through positive competition."
     ],
     modules: [
       { title: "Category A: The Speaking Stars", desc: "Declamation, impromptus, and persuasive speaking competitions judged on content, projection, and poise." },
@@ -362,8 +384,8 @@ export const programsData: Program[] = [
       { title: "Category D: Literacy Decathlon", desc: "Speed reading comprehension, vocabulary challenges, and creative writing contests." }
     ],
     faqs: [
-      { q: "How are schools registered?", a: "Principals and coordinators register school contingents directly through our online events registration system." },
-      { q: "Who are the judges?", a: "We invite prominent authors, soft skills trainers, theatre professionals, and senior educators to form a fair, independent jury panel." }
+      { q: "Who can participate in the competitions?", a: "Students from partner schools and invited institutions can participate in individual and team events based on the competition guidelines." },
+      { q: "Are certificates and awards provided?", a: "Yes. All participants receive certificates, and outstanding performers are recognised with awards, trophies, and special achievements based on the event categories." }
     ]
   }
 ];

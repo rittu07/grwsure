@@ -233,6 +233,51 @@ export default function About() {
         </motion.div>
       </section>
 
+      {/* Project Experience Block */}
+      <section className="bg-slate-50 py-16 w-full text-left">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mb-12 space-y-2">
+            <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
+              Key Collaborations
+            </span>
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-poppins">Project Experience</h3>
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              HappyMinds has contributed to educational video documentation projects in collaboration with **AS Power Solution**, supporting the development of learning resources for government institutions.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm flex gap-5 items-start">
+              <div className="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <BookOpen size={24} />
+              </div>
+              <div className="space-y-2">
+                <h4 className="text-base font-bold text-slate-900 font-poppins">Tiruchirappalli City Corporation</h4>
+                <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                  Educational video documentation project for student learning. Developed high-quality visual resources to assist municipal schools and students in their educational path.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm flex gap-5 items-start">
+              <div className="w-12 h-12 rounded-2xl bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+                <Compass size={24} />
+              </div>
+              <div className="space-y-2">
+                <h4 className="text-base font-bold text-slate-900 font-poppins">Chennai Metro Water – Kilpauk Water Treatment Plant</h4>
+                <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                  Educational video documentation project showcasing water treatment processes and infrastructure, serving as an interactive learning guide for student educational visits.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-8 bg-primary/5 rounded-2xl p-6 border border-primary/10 text-slate-700 text-xs sm:text-sm leading-relaxed">
+            💡 **Collaboration Impact:** Through our collaboration with **AS Power Solution**, the HappyMinds team was involved in developing educational video documentation projects for Chennai City Corporation and Chennai Metro Water (Kilpauk Water Treatment Plant), creating learning resources for student educational visits.
+          </div>
+        </div>
+      </section>
+
       {/* Universal CTA */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <CTABanner />

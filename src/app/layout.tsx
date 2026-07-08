@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     siteName: "HappyMinds IN",
     images: [
       {
-        url: "/happyminds/logo.jpeg",
+        url: "/logo.jpeg",
         width: 1200,
         height: 630,
         alt: "HappyMinds IN Logo",
@@ -76,7 +76,7 @@ const orgSchema = {
   "alternateName": "HappyMinds Student Development Initiative",
   "description": "HappyMinds IN empowers students through communication, creativity, leadership, reading clubs, storytelling, workshops, and school enrichment programs.",
   "url": "https://grwsure.in/happyminds/",
-  "logo": "https://grwsure.in/happyminds/logo.jpeg",
+  "logo": "https://grwsure.in/logo.jpeg",
   "parentOrganization": {
     "@type": "NGO",
     "name": "Grwsure",

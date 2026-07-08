@@ -37,6 +37,7 @@ export default function Navbar() {
 
   // Close mobile menu when page changes
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsOpen(false);
   }, [pathname]);
 
@@ -122,7 +123,7 @@ export default function Navbar() {
         >
           <div className="mt-12">
             <div className="flex items-center pb-6 border-b border-slate-100">
-              <img src="/happyminds/logo.jpeg" className="h-12 w-auto object-contain rounded-lg" alt="HappyMinds IN" />
+              <img src="/logo.jpeg" className="h-12 w-auto object-contain rounded-lg" alt="HappyMinds IN" />
             </div>
 
             <nav className="flex flex-col gap-1 mt-6">

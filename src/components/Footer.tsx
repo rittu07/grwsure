@@ -35,7 +35,7 @@ export default function Footer() {
           {/* Column 1: Organization Intro */}
           <div className="space-y-4">
             <div className="flex items-center">
-              <img src="/happyminds/logo.jpeg" className="h-14 w-auto object-contain rounded-xl bg-white p-1.5" alt="HappyMinds IN" />
+              <img src="/logo.jpeg" className="h-14 w-auto object-contain rounded-xl bg-white p-1.5" alt="HappyMinds IN" />
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
               An initiative of Grwsure focusing on building communication, critical thinking, creative expression, and student leadership through activity-based learning.

@@ -14,6 +14,7 @@ export default function Counter({ target, duration = 1500, suffix = "" }: Counte
   const [hasStarted, setHasStarted] = useState(false);
 
   useEffect(() => {
+    // eslint-disable-next-line prefer-const
     let fallbackTimer: NodeJS.Timeout;
 
     const observer = new IntersectionObserver(

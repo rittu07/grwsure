@@ -68,7 +68,7 @@ export default async function Page({ params }: RouteProps) {
       "name": "HappyMinds IN",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://grwsure.in/happyminds/logo.jpeg"
+        "url": "https://grwsure.in/logo.jpeg"
       }
     }
   };

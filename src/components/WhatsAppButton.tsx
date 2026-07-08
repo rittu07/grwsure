@@ -17,7 +17,7 @@ export default function WhatsAppButton() {
 
   const handleClick = () => {
     const message = encodeURIComponent(
-      "Hello HappyMinds IN! I'm interested in bringing your student development programs to my school. I'd like to get more details."
+      "Hello HappyMinds! We would like to explore a partnership with your team for our school. Please share details about your programs, curriculum, and implementation model."
     );
     window.open(`https://wa.me/916380111799?text=${message}`, "_blank");
   };

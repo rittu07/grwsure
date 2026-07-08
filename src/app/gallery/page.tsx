@@ -14,58 +14,106 @@ interface MediaItem {
 
 const mediaItems: MediaItem[] = [
   {
-    src: "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=800&q=80",
-    type: "image",
-    title: "Students presenting in a public speaking circle",
-    category: "Photos"
-  },
-  {
-    src: "https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=80",
-    type: "image",
-    title: "Active reading session in the classroom library",
-    category: "Photos"
-  },
-  {
-    src: "https://assets.mixkit.co/videos/preview/mixkit-children-in-a-classroom-studying-with-a-tablet-42686-large.mp4",
+    src: "/gallery/WhatsApp Video 2026-07-07 at 12.05.15.mp4",
     type: "video",
-    title: "Interactive group challenges bootcamp video",
+    title: "Reading session and interactive library circle",
     category: "Videos"
   },
   {
-    src: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80",
-    type: "image",
-    title: "Collaborative building game during leadership workshops",
-    category: "Student Projects"
-  },
-  {
-    src: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80",
-    type: "image",
-    title: "Teacher training seminar on NEP 2020 active pedagogy",
-    category: "Event Highlights"
-  },
-  {
-    src: "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=80",
-    type: "image",
-    title: "Early childhood storytelling circles",
-    category: "Photos"
-  },
-  {
-    src: "https://assets.mixkit.co/videos/preview/mixkit-classroom-of-students-raising-their-hands-to-answer-42683-large.mp4",
+    src: "/gallery/WhatsApp Video 2026-07-07 at 12.09.54.mp4",
     type: "video",
-    title: "ChatCircle speaking session in action",
+    title: "Student public speaking showcase and presentations",
     category: "Videos"
   },
   {
-    src: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
+    src: "/gallery/WhatsApp Video 2026-07-07 at 12.40.46.mp4",
+    type: "video",
+    title: "Chennai Metro Water - Kilpauk Water Treatment Plant educational video",
+    category: "Videos"
+  },
+  {
+    src: "/gallery/1.jpg",
     type: "image",
-    title: "Annual Inter-School Speech Festival awards ceremony",
+    title: "Interactive storytelling session with student volunteers",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/2.jpg",
+    type: "image",
+    title: "Classroom presentation coaching and peer dialogue",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/3.jpg",
+    type: "image",
+    title: "Group collaboration challenges in the school auditorium",
     category: "Event Highlights"
   },
   {
-    src: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80",
+    src: "/gallery/4.jpg",
     type: "image",
-    title: "Teacher feedback journals and workshop deliverables",
+    title: "Confidence building exercises and public speaking exercises",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/5.jpg",
+    type: "image",
+    title: "Experiential learning and active group discussions",
     category: "Student Projects"
+  },
+  {
+    src: "/gallery/6.jpg",
+    type: "image",
+    title: "Tiruchirappalli City Corporation - Educational video documentation project shooting",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/7.jpg",
+    type: "image",
+    title: "Voice-over recording session for educational learning resources",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/8.jpg",
+    type: "image",
+    title: "Creative expression and communication workshops",
+    category: "Student Projects"
+  },
+  {
+    src: "/gallery/9.jpg",
+    type: "image",
+    title: "Auditorium speech performance by student leaders",
+    category: "Event Highlights"
+  },
+  {
+    src: "/gallery/10.jpg",
+    type: "image",
+    title: "Supportive peer review feedback circles",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/11.jpg",
+    type: "image",
+    title: "Active role-play and body language exercises",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/12.jpg",
+    type: "image",
+    title: "Kilpauk Water Treatment Plant - Site walkthrough and survey",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/13.jpg",
+    type: "image",
+    title: "School community event showcase",
+    category: "Event Highlights"
+  },
+  {
+    src: "/gallery/WhatsApp Image 2026-07-07 at 12.34.27.jpeg",
+    type: "image",
+    title: "HappyMinds speaking activities and certification ceremony",
+    category: "Event Highlights"
   }
 ];
 

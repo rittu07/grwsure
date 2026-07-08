@@ -8,21 +8,31 @@ import { submitToWeb3Forms } from "@/utils/forms";
 const packages = [
   {
     title: "Basic Curriculum Package",
-    desc: "We provide your school staff with curriculum syllabus books, student activity workbooks, and terminal evaluation certifications.",
+    desc: "Everything your school needs to successfully implement the HappyMinds program in the classroom.",
     features: [
-      "Access to ChatCircle and Story Carpet workbooks.",
-      "Professional development teacher handbook.",
-      "Official Grwsure student certifications."
+      "Grade-Specific Student Workbooks (Grades 4–8), developed according to the HappyMinds curriculum framework.",
+      "Teacher’s Implementation Guide with detailed lesson plans, teaching strategies, classroom activities, and facilitation tips.",
+      "Curriculum Blueprint outlining learning objectives, monthly themes, and expected outcomes.",
+      "Student Assessment & Progress Tracking tools.",
+      "Activity Resources for classroom engagement and performance-based learning.",
+      "Official HappyMinds Student Certificates upon successful completion of the program.",
+      "Implementation Support from the HappyMinds academic team."
     ]
   },
   {
     title: "Standard Active Integration",
-    desc: "HappyMinds certified trainers conduct direct weekly 45-minute sessions in your campus, integrating into the timetable.",
+    desc: "A fully supported implementation model where certified HappyMinds trainers deliver engaging classroom sessions while partnering with your school throughout the academic year.",
     features: [
-      "Certified trainers conduct ChatCircle and Reading Clubs.",
-      "Diagnostic baseline and endline student confidence audits.",
-      "Access to all workbook print packs.",
-      "Annual Inter-School competition entry."
+      "Weekly 45-minute classroom sessions conducted by certified HappyMinds trainers.",
+      "Direct implementation of the HappyMinds curriculum within your school’s timetable.",
+      "Delivery of ChatCircle, Story Carpet, Reading Club, and other HappyMinds learning modules.",
+      "Grade-specific student workbooks for every learner.",
+      "Teacher implementation guides and curriculum resources.",
+      "Baseline, continuous, and endline student assessments to measure communication, confidence, and language development.",
+      "Progress reports with regular feedback for the school.",
+      "Official HappyMinds Certificates for participating students.",
+      "Eligibility to participate in HappyMinds Inter-School Competitions, Literary Festivals, and Showcase Events.",
+      "Ongoing academic and implementation support from the HappyMinds team."
     ],
     isPopular: true
   },
@@ -112,9 +122,10 @@ export default function Partnership() {
         studentCount: "",
         message: ""
       });
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setSubmitError(err.message || "Failed to submit request. Please try again later.");
+      const errMsg = err instanceof Error ? err.message : "Failed to submit request. Please try again later.";
+      setSubmitError(errMsg);
     } finally {
       setIsSubmitting(false);
     }
@@ -148,7 +159,7 @@ export default function Partnership() {
           Bring HappyMinds to Your School
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
-          Partner with Southern Tamil Nadu's leading student development initiative. Build confident speakers, active readers, and Socratic classrooms.
+          Partner with Southern Tamil Nadu&rsquo;s leading student development initiative. Build confident speakers, active readers, and Socratic classrooms.
         </p>
       </section>
 

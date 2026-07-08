@@ -84,30 +84,21 @@ export default function Testimonials() {
 
           {/* Testimonial Quote */}
           <blockquote className="text-sm md:text-base lg:text-lg font-medium text-slate-800 italic leading-relaxed max-w-2xl min-h-[100px] flex items-center justify-center">
-            "{testimonials[currentIndex].quote}"
+            &ldquo;{testimonials[currentIndex].quote}&rdquo;
           </blockquote>
 
           {/* Profile Details */}
-          <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
-            {testimonials[currentIndex].image && (
-              <img
-                src={testimonials[currentIndex].image}
-                alt={testimonials[currentIndex].author}
-                className="w-14 h-14 rounded-full object-cover border-2 border-primary/20 shadow-md"
-              />
-            )}
-            <div className="text-left">
-              <div className="font-extrabold text-slate-900 text-sm md:text-base leading-none">
-                {testimonials[currentIndex].author}
-              </div>
-              <div className="text-xs text-slate-500 font-medium mt-1 leading-normal">
-                {testimonials[currentIndex].role}
-                {testimonials[currentIndex].organization && (
-                  <>
-                    , <span className="text-primary font-semibold">{testimonials[currentIndex].organization}</span>
-                  </>
-                )}
-              </div>
+          <div className="mt-6 text-center">
+            <div className="font-extrabold text-slate-900 text-sm md:text-base leading-none">
+              {testimonials[currentIndex].author}
+            </div>
+            <div className="text-xs text-slate-500 font-medium mt-2 leading-normal">
+              {testimonials[currentIndex].role}
+              {testimonials[currentIndex].organization && (
+                <>
+                  , <span className="text-primary font-semibold">{testimonials[currentIndex].organization}</span>
+                </>
+              )}
             </div>
           </div>
         </div>

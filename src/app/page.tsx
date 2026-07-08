@@ -103,7 +103,7 @@ export default function Home() {
             {/* Big Logo in Hero Section */}
             <div className="bg-white p-4 rounded-3xl border border-white/20 shadow-2xl inline-block mb-2 text-left">
               <img 
-                src="/happyminds/logo.jpeg" 
+                src="/logo.jpeg" 
                 alt="HappyMinds IN Logo" 
                 className="h-28 sm:h-36 md:h-44 w-auto object-contain rounded-2xl"
               />

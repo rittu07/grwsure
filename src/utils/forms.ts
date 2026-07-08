@@ -2,6 +2,7 @@
  * Submits form data to Web3Forms API.
  * Web3Forms will forward the submission to the email associated with the access key.
  */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function submitToWeb3Forms(data: Record<string, any>, formSubject: string) {
   // Use public access key from environment variables or fallback placeholder
   const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;

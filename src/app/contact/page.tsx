@@ -59,9 +59,10 @@ export default function Contact() {
         subject: "",
         message: ""
       });
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setSubmitError(err.message || "Failed to send message. Please try again later.");
+      const errMsg = err instanceof Error ? err.message : "Failed to send message. Please try again later.";
+      setSubmitError(errMsg);
     } finally {
       setIsSubmitting(false);
     }

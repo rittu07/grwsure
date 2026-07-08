@@ -121,7 +121,7 @@ export default function Resources() {
         <div className="bg-slate-900 rounded-3xl p-8 md:p-12 text-white text-center space-y-6 max-w-4xl mx-auto relative overflow-hidden border border-white/10">
           <h3 className="text-xl md:text-2xl font-bold font-poppins">Looking for a Customized Proposal?</h3>
           <p className="text-xs text-slate-400 max-w-xl mx-auto leading-relaxed">
-            Every school has specific needs. We design bespoke co-curricular modules that fit your precise class hours, student counts, and budgets. Let's schedule a call to build your proposal.
+            Every school has specific needs. We design bespoke co-curricular modules that fit your precise class hours, student counts, and budgets. Let&rsquo;s schedule a call to build your proposal.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <button
