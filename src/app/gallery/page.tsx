@@ -34,49 +34,49 @@ const mediaItems: MediaItem[] = [
   {
     src: "/gallery/1.jpg",
     type: "image",
-    title: "Interactive storytelling session with student volunteers",
+    title: "Encouraging students to express their thoughts with confidence",
     category: "Photos"
   },
   {
     src: "/gallery/2.jpg",
     type: "image",
-    title: "Classroom presentation coaching and peer dialogue",
+    title: "Encouraging young storytellers to share their imagination with confidence.",
     category: "Photos"
   },
   {
     src: "/gallery/3.jpg",
     type: "image",
-    title: "Group collaboration challenges in the school auditorium",
+    title: "Strengthening classrooms through teacher learning and collaboration.",
     category: "Event Highlights"
   },
   {
     src: "/gallery/4.jpg",
     type: "image",
-    title: "Confidence building exercises and public speaking exercises",
+    title: "Students learning by creating, exploring, and presenting their ideas.",
     category: "Photos"
   },
   {
     src: "/gallery/5.jpg",
     type: "image",
-    title: "Experiential learning and active group discussions",
+    title: "From imagination to innovation: Students showcasing their creations.",
     category: "Student Projects"
   },
   {
     src: "/gallery/6.jpg",
     type: "image",
-    title: "Tiruchirappalli City Corporation - Educational video documentation project shooting",
+    title: "Our team on the ground, capturing stories of learning and transformation.",
     category: "Photos"
   },
   {
     src: "/gallery/7.jpg",
     type: "image",
-    title: "Voice-over recording session for educational learning resources",
+    title: "Capturing stories through voice to enhance video documentation.",
     category: "Photos"
   },
   {
     src: "/gallery/8.jpg",
     type: "image",
-    title: "Creative expression and communication workshops",
+    title: "Connecting with field workers to understand real-world challenges and experiences.",
     category: "Student Projects"
   },
   {
@@ -88,19 +88,19 @@ const mediaItems: MediaItem[] = [
   {
     src: "/gallery/10.jpg",
     type: "image",
-    title: "Supportive peer review feedback circles",
+    title: "Creating meaningful learning experiences through hands-on classroom activities.",
     category: "Photos"
   },
   {
     src: "/gallery/11.jpg",
     type: "image",
-    title: "Active role-play and body language exercises",
+    title: "Beyond textbooks: Students learning through engaging classroom activities.",
     category: "Photos"
   },
   {
     src: "/gallery/12.jpg",
     type: "image",
-    title: "Kilpauk Water Treatment Plant - Site walkthrough and survey",
+    title: "Field study visit to Kilpauk Water Treatment Plant for practical insights and documentation.",
     category: "Photos"
   },
   {
@@ -110,9 +110,27 @@ const mediaItems: MediaItem[] = [
     category: "Event Highlights"
   },
   {
-    src: "/gallery/WhatsApp Image 2026-07-07 at 12.34.27.jpeg",
+    src: "/gallery/14.jpeg",
     type: "image",
-    title: "HappyMinds speaking activities and certification ceremony",
+    title: "Our mentor Dr. Surendran inspiring educators through his presence at the Teachers' Day celebration.",
+    category: "Event Highlights"
+  },
+  {
+    src: "/gallery/15.jpeg",
+    type: "image",
+    title: "Our Happyminds Theatre Troupe bringing Shakespeare's timeless stories to life on stage.",
+    category: "Event Highlights"
+  },
+  {
+    src: "/gallery/16.jpeg",
+    type: "image",
+    title: "Our Senior Mentor Mrs. Beula Judith guiding parents through an insightful orientation session.",
+    category: "Photos"
+  },
+  {
+    src: "/gallery/17.jpeg",
+    type: "image",
+    title: "Our mentor Dr. Surendran honouring teachers with appreciation and recognition on Teachers' Day.",
     category: "Event Highlights"
   }
 ];

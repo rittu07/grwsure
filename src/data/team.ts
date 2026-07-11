@@ -9,9 +9,9 @@ export interface TeamMember {
 export const teamMembers: TeamMember[] = [
   {
     name: "Reshmic Christo C D",
-    role: "Project Head",
-    specialty: "Soft Skills Trainer",
-    bio: "Reshmic heads the HappyMinds IN student development initiative. With years of experience in activity-based soft skills training, he leads curriculum design and conducts workshops for students, parents, and teachers across schools in Tamil Nadu.",
+    role: "Founder, GRWSURE",
+    specialty: "Visionary behind HappyMinds",
+    bio: "Reshmic is the Founder of GRWSURE and the visionary behind HappyMinds, an experiential student development program that empowers learners through communication, creativity, leadership, and life skills. He leads curriculum innovation, educational research, and program development, partnering with schools to create engaging, activity-based learning experiences for students and professional development opportunities for educators.",
     image: "/reshmic.jpeg"
   },
   {
@@ -30,9 +30,9 @@ export const teamMembers: TeamMember[] = [
   },
   {
     name: "Anton Joveiar Raj J.",
-    role: "Chief Editor",
-    specialty: "Editorial & Content Strategy",
-    bio: "Anton serves as the Chief Editor, overseeing curriculum documentation, newsletter curation, and publication quality. He ensures our educational modules and written resources align with the highest standards of clarity and engagement.",
+    role: "Creative Content",
+    specialty: "Storytelling Specialist",
+    bio: "Anton is an expert in creative content development, editorial design, and children’s publications. He leads the development of the HappyMinds Magazine, creating engaging content that inspires young readers. He also conducts storytelling and creative writing sessions, helping students strengthen their imagination, communication, and writing skills through interactive and activity-based learning experiences.",
     image: "/Anton Joveiar Raj J.jpeg"
   },
   {

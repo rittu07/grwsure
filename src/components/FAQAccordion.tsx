@@ -17,7 +17,7 @@ interface FAQAccordionProps {
 export default function FAQAccordion({ 
   items, 
   title = "Frequently Asked Questions", 
-  subtitle = "Have questions about our programs, implementation, or trust? Find answers here." 
+  subtitle = "Have questions about our programs, implementation process, or partnership model? Find answers here." 
 }: FAQAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
@@ -88,7 +88,7 @@ export default function FAQAccordion({
                   isOpen ? "max-h-80 border-t border-slate-100" : "max-h-0"
                 }`}
               >
-                <p className="px-5 py-4 text-xs md:text-sm text-slate-600 leading-relaxed">
+                <p className="px-5 py-4 text-xs md:text-sm text-slate-600 leading-relaxed whitespace-pre-line">
                   {item.answer}
                 </p>
               </div>

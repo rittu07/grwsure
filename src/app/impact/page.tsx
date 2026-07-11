@@ -2,14 +2,22 @@
 
 import React from "react";
 import Counter from "@/components/Counter";
-import { CheckCircle2, TrendingUp, Users, HeartHandshake, Award } from "lucide-react";
+import { CheckCircle2, TrendingUp, Users, HeartHandshake, Award, Star } from "lucide-react";
 import CTABanner from "@/components/CTABanner";
 
-const impactStats = [
+interface ImpactStat {
+  value: number;
+  suffix: string;
+  label: string;
+  desc: string;
+  isRating?: boolean;
+}
+
+const impactStats: ImpactStat[] = [
   { value: 1000, suffix: "+", label: "Students Impacted", desc: "Across Southern Tamil Nadu school districts." },
   { value: 50, suffix: "+", label: "Workshops Conducted", desc: "Interactive student skill bootcamps." },
   { value: 10, suffix: "+", label: "Development Programs", desc: "Custom structured weekly courses." },
-  { value: 100, suffix: "%", label: "Student Engagement", desc: "Activity-based, inclusive participation." }
+  { value: 4.5, suffix: "/5", label: "Average School Rating", desc: "Highly rated by school heads and parents.", isRating: true }
 ];
 
 const milestones = [
@@ -50,8 +58,16 @@ export default function Impact() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {impactStats.map((stat, idx) => (
               <div key={idx} className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm text-center space-y-2">
-                <div className="text-3xl md:text-4xl font-extrabold text-primary font-poppins">
-                  <Counter target={stat.value} suffix={stat.suffix} />
+                <div className="text-3xl md:text-4xl font-extrabold text-primary font-poppins flex items-center justify-center gap-1">
+                  {stat.isRating ? (
+                    <>
+                      <span>4.5</span>
+                      <span className="text-xs text-slate-400 font-normal">{stat.suffix}</span>
+                      <Star className="fill-accent stroke-accent text-accent inline-block" size={20} />
+                    </>
+                  ) : (
+                    <Counter target={stat.value} suffix={stat.suffix} />
+                  )}
                 </div>
                 <h4 className="font-bold text-slate-900 text-sm md:text-base leading-none">{stat.label}</h4>
                 <p className="text-xs text-slate-400 leading-normal">{stat.desc}</p>
@@ -108,13 +124,16 @@ export default function Impact() {
       <section className="bg-slate-900 text-white py-16 w-full">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-7 space-y-4">
+            <div className="lg:col-span-7 space-y-4 text-left">
               <span className="text-xs font-bold text-primary-light uppercase tracking-wider bg-primary/20 border border-primary/30 px-3.5 py-1 rounded-full">
                 Trust Milestones
               </span>
-              <h3 className="text-2xl md:text-3xl font-bold font-poppins">Supported by Grwsure</h3>
+              <h3 className="text-2xl md:text-3xl font-bold font-poppins text-white">Supported by Grwsure</h3>
               <p className="text-xs md:text-sm text-slate-300 leading-relaxed">
-                As a registered educational trust, our community-first structure ensures that 100% of sponsorship funds go directly to providing learning workbooks, storybooks, and speech kits for underprivileged student cohorts. We collaborate with government, government-aided, and matriculation institutions across Tamil Nadu.
+                As an initiative focused on accessible education and student development, HappyMinds works towards creating meaningful learning opportunities for students through activity-based programs, learning resources, and skill development initiatives.
+              </p>
+              <p className="text-xs md:text-sm text-slate-300 leading-relaxed">
+                Through our collaborations with schools, educational institutions, and community partners, we aim to support students with communication skills, creative learning experiences, and confidence-building opportunities.
               </p>
             </div>
             
@@ -122,7 +141,7 @@ export default function Impact() {
               <div className="p-5 bg-white/5 rounded-2xl border border-white/10 text-center space-y-1">
                 <HeartHandshake className="text-primary-light mx-auto" size={24} />
                 <div className="text-lg font-bold font-mono">100%</div>
-                <div className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Non-Profit Funded</div>
+                <div className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Community-Focused Initiative</div>
               </div>
               <div className="p-5 bg-white/5 rounded-2xl border border-white/10 text-center space-y-1">
                 <Users className="text-secondary-light mx-auto" size={24} />

@@ -18,7 +18,8 @@ import {
   Image,
   Calendar,
   Newspaper,
-  Phone
+  Phone,
+  Star
 } from "lucide-react";
 import Counter from "@/components/Counter";
 import Testimonials from "@/components/Testimonials";
@@ -40,34 +41,26 @@ const staggerContainer: Variants = {
   }
 };
 
-const partnerSchools = [
-  { name: "St. Joseph's Higher Secondary School", location: "Kanyakumari" },
-  { name: "Matriculation Academy", location: "Kuzhithurai" },
-  { name: "V.N.S. Memorial Trust Schools", location: "Tamil Nadu" },
-  { name: "Saint Mary's School", location: "Nagercoil" },
-  { name: "Kanyakumari Public School", location: "Kanyakumari" }
-];
-
 const homeFAQs = [
   {
-    question: "What is HappyMinds IN?",
-    answer: "HappyMinds IN is a student development initiative by Grwsure. We focus on building key life skills—communication, creativity, critical thinking, and leadership—through activity-based classroom programs rather than traditional tests or rote lecturing."
+    question: "What is HappyMinds?",
+    answer: "HappyMinds is a student development initiative by Grwsure Consulting and Education Private Limited. We focus on developing essential 21st-century skills such as communication, creativity, critical thinking, confidence, and leadership through activity-based learning programs designed for schools.\n\nOur programs move beyond traditional learning methods by encouraging students to explore, practice, create, and perform through interactive classroom experiences."
   },
   {
     question: "How do your programs fit into the school academic timetable?",
-    answer: "Our core programs, such as HappyMinds ChatCircle, are designed as 45-minute modular periods. We work with administrators to fit these sessions into the school's weekly co-curricular (CCA) or language laboratory slots, ensuring zero disruption to board syllabus schedules."
+    answer: "HappyMinds programs are designed to integrate seamlessly into the existing school timetable. Sessions can be scheduled weekly or based on the school’s academic calendar, ensuring that student development activities complement regular classroom learning."
   },
   {
     question: "Is the curriculum aligned with the National Education Policy (NEP 2020)?",
-    answer: "Yes, entirely. NEP 2020 strongly advocates for experiential learning and formative assessment of soft skills. HappyMinds programs act as a plug-and-play solution for schools to meet these new guidelines."
+    answer: "Yes. HappyMinds supports the vision of NEP 2020 by promoting experiential learning, skill development, creativity, communication, collaboration, and holistic student development through structured activities and practical learning experiences."
   },
   {
     question: "How do you measure student impact?",
-    answer: "We conduct baseline and endline evaluations of student communication confidence, vocabulary range, and group participation. Schools receive detailed term-wise impact assessment reports containing qualitative metrics."
+    answer: "Student progress is monitored through continuous observation, classroom participation, skill-based activities, performance tasks, learning portfolios, and periodic assessments. Schools receive insights into student growth in communication, confidence, creativity, and overall participation."
   },
   {
     question: "How can our school schedule a proposal or consultation?",
-    answer: "Simply click 'Request School Proposal' anywhere on our website, fill out the quick contact form, and our Project Head will coordinate an online or physical meeting to present our syllabus and customized package plans."
+    answer: "Schools can connect with the HappyMinds team through our website contact form, WhatsApp, or email. Our team will understand your school’s requirements, discuss suitable program options, and provide a customised implementation proposal."
   }
 ];
 
@@ -173,10 +166,12 @@ export default function Home() {
               <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Development Programs</p>
             </div>
             <div className="p-4 pt-8 lg:pt-4 space-y-1">
-              <div className="text-2xl md:text-4xl font-extrabold text-slate-900 font-poppins">
-                <Counter target={100} suffix="%" />
+              <div className="text-2xl md:text-4xl font-extrabold text-slate-900 font-poppins flex items-center justify-center gap-1">
+                <span>4.5</span>
+                <span className="text-xs text-slate-400 font-normal">/5</span>
+                <Star className="fill-accent stroke-accent text-accent inline-block" size={20} />
               </div>
-              <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Student Engagement</p>
+              <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Average School Rating</p>
             </div>
           </div>
         </motion.div>
@@ -252,7 +247,7 @@ export default function Home() {
               Core Competencies We Develop
             </h3>
             <p className="text-xs md:text-sm text-slate-500">
-              Traditional education trains memory. We train the critical skills that actually build leaders.
+              Beyond academic knowledge, we focus on the essential skills that help students become confident communicators, creative thinkers, and responsible leaders.
             </p>
           </div>
 
@@ -274,7 +269,7 @@ export default function Home() {
               </div>
               <h4 className="font-bold text-slate-900 text-sm md:text-base">Communication Skills</h4>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Building public speaking capabilities, structured debates, vocal projection, and elimination of stage fear.
+                Developing public speaking, structured expression, effective listening, vocal confidence, and the ability to overcome stage fear.
               </p>
             </motion.div>
             {/* Card 2 */}
@@ -288,7 +283,7 @@ export default function Home() {
               </div>
               <h4 className="font-bold text-slate-900 text-sm md:text-base">Creative Thinking</h4>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Inspiring imagination through structured storytelling, acting improvisation, and design-thinking exercises.
+                Encouraging imagination and innovation through storytelling, theatre activities, improvisation, and design-thinking practices.
               </p>
             </motion.div>
             {/* Card 3 */}
@@ -302,7 +297,7 @@ export default function Home() {
               </div>
               <h4 className="font-bold text-slate-900 text-sm md:text-base">Leadership Development</h4>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Teaching decision-making, team negotiation, active listening, and responsibilities via group roleplay.
+                Building decision-making abilities, teamwork, negotiation skills, accountability, and leadership qualities through experiential learning.
               </p>
             </motion.div>
             {/* Card 4 */}
@@ -316,7 +311,7 @@ export default function Home() {
               </div>
               <h4 className="font-bold text-slate-900 text-sm md:text-base">Reading Habits</h4>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Cultivating independent reading, vocabulary collection, Socratic discussions, and textual analysis.
+                Creating a culture of reading through independent learning, vocabulary development, discussions, and critical understanding of texts.
               </p>
             </motion.div>
             {/* Card 5 */}
@@ -330,7 +325,7 @@ export default function Home() {
               </div>
               <h4 className="font-bold text-slate-900 text-sm md:text-base">Parent Engagement</h4>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Facilitating workshops on positive parenting, managing screen time, and fostering growth mindsets at home.
+                Supporting parents through workshops on positive parenting, digital wellness, emotional support, and creating growth-oriented learning environments at home.
               </p>
             </motion.div>
             {/* Card 6 */}
@@ -344,7 +339,7 @@ export default function Home() {
               </div>
               <h4 className="font-bold text-slate-900 text-sm md:text-base">Teacher Development</h4>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Empowering staff with classroom activities, formative assessment structures, and active learning models.
+                Strengthening educators with interactive classroom strategies, activity-based teaching methods, formative assessment approaches, and student engagement practices.
               </p>
             </motion.div>
           </motion.div>
@@ -513,20 +508,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 7. PARTNER SCHOOLS LOGOS */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-4">
-        <div className="text-center mb-8">
-          <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Trusted by Schools Across Tamil Nadu</p>
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 items-center justify-items-center">
-          {partnerSchools.map((school, i) => (
-            <div key={i} className="p-4 rounded-xl border border-slate-100 bg-slate-50 text-center w-full max-w-[180px] hover:bg-slate-100 transition-colors">
-              <div className="text-[10px] font-bold text-slate-900 leading-snug">{school.name}</div>
-              <div className="text-[9px] text-slate-400 mt-1">{school.location}</div>
-            </div>
-          ))}
-        </div>
-      </section>
+
 
       {/* 8. TESTIMONIALS SECTION */}
       <section className="bg-white py-6 w-full">

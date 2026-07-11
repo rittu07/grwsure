@@ -24,32 +24,32 @@ const staggerContainer: Variants = {
 const coreValues = [
   {
     title: "Creativity",
-    desc: "Unlocking imagination as a path to learning and problem-solving.",
+    desc: "Encouraging imagination, innovation, and original thinking to approach challenges with confidence.",
     icon: Lightbulb
   },
   {
     title: "Communication",
-    desc: "Enabling clear, logical, and confident self-expression.",
+    desc: "Building the ability to express ideas clearly, logically, and confidently through effective speaking and listening.",
     icon: MessageSquare
   },
   {
     title: "Empathy",
-    desc: "Fostering respect, active listening, and peer-to-peer appreciation.",
+    desc: "Developing respect, emotional awareness, and appreciation for diverse perspectives.",
     icon: Heart
   },
   {
     title: "Leadership",
-    desc: "Developing self-regulation, accountability, and group coordination.",
+    desc: "Strengthening self-discipline, responsibility, decision-making, and the ability to inspire others.",
     icon: Crown
   },
   {
     title: "Collaboration",
-    desc: "Encouraging group problem-solving and collective growth.",
+    desc: "Promoting teamwork, mutual support, and collective problem-solving for shared success.",
     icon: Users
   },
   {
     title: "Lifelong Learning",
-    desc: "Inspiring curiosity, reading focus, and continuous self-improvement.",
+    desc: "Cultivating curiosity, reading habits, and a mindset of continuous growth and self-improvement.",
     icon: BookOpen
   }
 ];
@@ -145,7 +145,7 @@ export default function About() {
             </span>
             <h3 className="text-2xl font-bold text-slate-900 font-poppins">Core Values</h3>
             <p className="text-xs text-slate-500">
-              The foundational ideas that direct our pedagogy and student workshops.
+              The foundational principles that guide our pedagogy, curriculum, and student development initiatives.
             </p>
           </div>
 
@@ -242,7 +242,7 @@ export default function About() {
             </span>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-poppins">Project Experience</h3>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              HappyMinds has contributed to educational video documentation projects in collaboration with **AS Power Solution**, supporting the development of learning resources for government institutions.
+              HappyMinds has contributed to educational video documentation projects in collaboration with <strong>AS Power Solution</strong>, supporting the development of learning resources for government institutions.
             </p>
           </div>
 
@@ -273,7 +273,7 @@ export default function About() {
           </div>
 
           <div className="mt-8 bg-primary/5 rounded-2xl p-6 border border-primary/10 text-slate-700 text-xs sm:text-sm leading-relaxed">
-            💡 **Collaboration Impact:** Through our collaboration with **AS Power Solution**, the HappyMinds team was involved in developing educational video documentation projects for Chennai City Corporation and Chennai Metro Water (Kilpauk Water Treatment Plant), creating learning resources for student educational visits.
+            💡 <strong>Collaboration Impact:</strong> Through our collaboration with <strong>AS Power Solution</strong>, the HappyMinds team was involved in developing educational video documentation projects for Chennai City Corporation and Chennai Metro Water (Kilpauk Water Treatment Plant), creating learning resources for student educational visits.
           </div>
         </div>
       </section>

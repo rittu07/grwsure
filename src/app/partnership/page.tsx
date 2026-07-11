@@ -5,61 +5,133 @@ import { Send, Download, CheckCircle2, ShieldCheck, Loader2, Calendar, FileText 
 import FAQAccordion from "@/components/FAQAccordion";
 import { submitToWeb3Forms } from "@/utils/forms";
 
-const packages = [
+interface PackageFeature {
+  text: string;
+  subItems?: string[];
+}
+
+interface PackageFeatureGroup {
+  groupName?: string;
+  features: PackageFeature[];
+}
+
+interface Package {
+  title: string;
+  desc: string;
+  featureGroups: PackageFeatureGroup[];
+  recommendedFor: string;
+  isPopular?: boolean;
+}
+
+const packages: Package[] = [
   {
     title: "Basic Curriculum Package",
-    desc: "Everything your school needs to successfully implement the HappyMinds program in the classroom.",
-    features: [
-      "Grade-Specific Student Workbooks (Grades 4–8), developed according to the HappyMinds curriculum framework.",
-      "Teacher’s Implementation Guide with detailed lesson plans, teaching strategies, classroom activities, and facilitation tips.",
-      "Curriculum Blueprint outlining learning objectives, monthly themes, and expected outcomes.",
-      "Student Assessment & Progress Tracking tools.",
-      "Activity Resources for classroom engagement and performance-based learning.",
-      "Official HappyMinds Student Certificates upon successful completion of the program.",
-      "Implementation Support from the HappyMinds academic team."
-    ]
+    desc: "A complete curriculum resource package to help schools implement the HappyMinds framework effectively.",
+    featureGroups: [
+      {
+        features: [
+          { text: "Grade-specific HappyMinds Student Workbooks developed according to our curriculum framework." },
+          { text: "Teacher Implementation Guide with lesson plans, classroom activities, teaching strategies, and facilitation support." },
+          { text: "Curriculum Blueprint outlining learning objectives, monthly themes, and expected learning outcomes." },
+          { text: "Student Assessment & Progress Tracking Tools to monitor skill development." },
+          { text: "Activity Resources for interactive and experiential classroom learning." },
+          { text: "Official HappyMinds Student Certificates upon successful completion." },
+          { text: "Academic support and guidance from the HappyMinds team." }
+        ]
+      }
+    ],
+    recommendedFor: "Schools with internal faculty support who wish to implement the HappyMinds curriculum independently."
   },
   {
     title: "Standard Active Integration",
-    desc: "A fully supported implementation model where certified HappyMinds trainers deliver engaging classroom sessions while partnering with your school throughout the academic year.",
-    features: [
-      "Weekly 45-minute classroom sessions conducted by certified HappyMinds trainers.",
-      "Direct implementation of the HappyMinds curriculum within your school’s timetable.",
-      "Delivery of ChatCircle, Story Carpet, Reading Club, and other HappyMinds learning modules.",
-      "Grade-specific student workbooks for every learner.",
-      "Teacher implementation guides and curriculum resources.",
-      "Baseline, continuous, and endline student assessments to measure communication, confidence, and language development.",
-      "Progress reports with regular feedback for the school.",
-      "Official HappyMinds Certificates for participating students.",
-      "Eligibility to participate in HappyMinds Inter-School Competitions, Literary Festivals, and Showcase Events.",
-      "Ongoing academic and implementation support from the HappyMinds team."
+    desc: "A complete school partnership model where HappyMinds trainers directly deliver sessions and support implementation throughout the academic year.",
+    featureGroups: [
+      {
+        features: [
+          { text: "Weekly 45-minute classroom sessions conducted by trained HappyMinds educators." },
+          { text: "Integration of the HappyMinds curriculum into the school timetable." },
+          { text: "Delivery of modules such as ChatCircle, Story Carpet, Reading Club, Creative Writing Studio, Theatre Classroom, and other learning programs." },
+          { text: "Grade-specific student workbooks for every learner." },
+          { text: "Teacher guides and supporting curriculum resources." },
+          { text: "Baseline, continuous, and endline assessments to track communication, confidence, and language development." },
+          { text: "Student progress reports with feedback for schools." },
+          { text: "Official HappyMinds Certificates for participating students." },
+          { text: "Opportunity to participate in HappyMinds Inter-School Competitions, Literary Festivals, and Showcase Events." },
+          { text: "Continuous academic coordination and implementation support." }
+        ]
+      }
     ],
+    recommendedFor: "Schools looking for guided implementation with expert trainers.",
     isPopular: true
   },
   {
     title: "Comprehensive Enrichment Suite",
-    desc: "The complete package including weekly student circles, termly parent parenting webinars, teacher pedagogy workshops, and space designs.",
-    features: [
-      "Full Weekly Student circles (ChatCircle, Theatre, Story Carpet).",
-      "Termly Parent webinars on smartphone limits & exam stress.",
-      "Quarterly Socratic Teacher training workshops.",
-      "Full Campus spatial accessibility & design consultancies."
-    ]
+    desc: "A complete holistic development partnership combining student programs, teacher development, parent engagement, and campus learning support.",
+    featureGroups: [
+      {
+        groupName: "Student Development",
+        features: [
+          {
+            text: "Weekly student learning circles including:",
+            subItems: [
+              "ChatCircle",
+              "Story Carpet",
+              "Reading Club",
+              "Theatre Classroom",
+              "Creative Expression Activities"
+            ]
+          }
+        ]
+      },
+      {
+        groupName: "Parent Engagement",
+        features: [
+          {
+            text: "Term-based parent sessions on:",
+            subItems: [
+              "Digital wellness and smartphone habits",
+              "Exam stress management",
+              "Positive parenting and communication"
+            ]
+          }
+        ]
+      },
+      {
+        groupName: "Teacher Development",
+        features: [
+          {
+            text: "Quarterly teacher development workshops focusing on:",
+            subItems: [
+              "Activity-based teaching methods",
+              "Classroom engagement strategies",
+              "Experiential learning practices"
+            ]
+          }
+        ]
+      },
+      {
+        groupName: "School Support",
+        features: [
+          { text: "Learning environment consultation and educational space improvement suggestions." }
+        ]
+      }
+    ],
+    recommendedFor: "Schools seeking a complete student, teacher, and parent development ecosystem."
   }
 ];
 
 const partnershipFAQs = [
   {
     question: "How do you coordinate with our school teachers?",
-    answer: "Our trainers operate independently, bringing all session resources. We coordinate with school language teachers to align our speech focus with their English and Tamil vocabulary goals."
+    answer: "HappyMinds works collaboratively with school educators to ensure smooth implementation. Our trainers provide the required learning resources, session plans, and activity materials while coordinating with teachers to align the program with the school’s learning objectives and student needs."
   },
   {
     question: "What is the cost of implementing HappyMinds?",
-    answer: "Implementation costs depend on student count and package choices. We offer highly cost-effective per-student resource pricing for schools to make sure these soft skills programs are highly accessible."
+    answer: "The program cost depends on factors such as the number of grades, student strength, selected modules, implementation model, and duration of the partnership. We provide a customised proposal based on each school’s requirements."
   },
   {
     question: "Do you provide physical study materials?",
-    answer: "Yes. Every student enrolled receives a physical Activity Circle booklet and Socratic reading packets designed by our curriculum project heads."
+    answer: "Yes. Based on the selected partnership package, HappyMinds provides structured learning resources such as student workbooks, teacher implementation guides, activity materials, and other supporting resources required for effective classroom implementation."
   }
 ];
 
@@ -198,9 +270,11 @@ export default function Partnership() {
       {/* Custom Packages */}
       <section className="bg-slate-50 py-16 w-full">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-12 space-y-2">
+          <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
             <h3 className="text-xl md:text-2xl font-bold text-slate-900 font-poppins">Integration Packages</h3>
-            <p className="text-xs text-slate-500">Bespoke syllabus setups tailored for your campus capacity.</p>
+            <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
+              Flexible implementation models designed to match your school’s learning goals, resources, and student development needs.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -223,14 +297,39 @@ export default function Partnership() {
                   <h4 className="text-base font-extrabold text-slate-900 leading-none">{pkg.title}</h4>
                   <p className="text-xs text-slate-500 leading-relaxed">{pkg.desc}</p>
                   
-                  <ul className="space-y-2 pt-4 border-t border-slate-50 text-xs text-slate-600">
-                    {pkg.features.map((feat, fidx) => (
-                      <li key={fidx} className="flex items-start gap-2">
-                        <CheckCircle2 size={14} className="text-primary shrink-0 mt-0.5" />
-                        <span>{feat}</span>
-                      </li>
+                  <div className="space-y-4 pt-4 border-t border-slate-50">
+                    {pkg.featureGroups.map((group, gidx) => (
+                      <div key={gidx} className="space-y-2">
+                        {group.groupName && (
+                          <h5 className="text-[11px] font-extrabold text-primary uppercase tracking-wider mt-2">
+                            {group.groupName}
+                          </h5>
+                        )}
+                        <ul className="space-y-2 text-xs text-slate-600">
+                          {group.features.map((feat, fidx) => (
+                            <li key={fidx} className="space-y-1">
+                              <div className="flex items-start gap-2">
+                                <CheckCircle2 size={14} className="text-primary shrink-0 mt-0.5" />
+                                <span>{feat.text}</span>
+                              </div>
+                              {feat.subItems && (
+                                <ul className="pl-6 space-y-1 list-disc text-[11px] text-slate-500">
+                                  {feat.subItems.map((sub, sidx) => (
+                                    <li key={sidx}>{sub}</li>
+                                  ))}
+                                </ul>
+                              )}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     ))}
-                  </ul>
+                  </div>
+                </div>
+
+                <div className="mt-6 pt-4 border-t border-slate-100/80 bg-slate-50/50 -mx-6 -mb-6 p-6 rounded-b-3xl">
+                  <div className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1">Recommended for:</div>
+                  <p className="text-xs text-slate-600 font-medium leading-relaxed">{pkg.recommendedFor}</p>
                 </div>
               </div>
             ))}
@@ -415,8 +514,8 @@ export default function Partnership() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FAQAccordion 
             items={partnershipFAQs} 
-            title="Partnership - FAQ" 
-            subtitle="Implementation structures, billing terms, and administrative support."
+            title="Partnership FAQs" 
+            subtitle="Implementation structure, partnership process, and administrative support."
           />
         </div>
       </section>
