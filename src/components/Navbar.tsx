@@ -12,7 +12,6 @@ const navLinks = [
   { name: "Impact", path: "/impact" },
   { name: "Programs", path: "/programs" },
   { name: "Partnership", path: "/partnership" },
-  { name: "Gallery", path: "/gallery" },
   { name: "Events", path: "/events" },
   { name: "Blog", path: "/blog" },
   { name: "Contact", path: "/contact" }

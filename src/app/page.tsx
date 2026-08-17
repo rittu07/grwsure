@@ -553,12 +553,12 @@ export default function Home() {
             Explore More of HappyMinds
           </h3>
           <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
-            Navigate to our specialized sections to learn more about our partnerships, events, school galleries, educational articles, and contact details.
+            Navigate to our specialized sections to learn more about our partnerships, events, educational articles, and contact details.
           </p>
         </div>
 
         <motion.div 
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
@@ -578,25 +578,6 @@ export default function Home() {
               </div>
               <div className="text-xs font-bold text-primary pt-4 flex items-center gap-1 group/btn mt-auto">
                 <span>View Packages</span>
-                <ArrowRight size={12} className="group-hover/btn:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-          </motion.div>
-
-          {/* Card 2: Gallery */}
-          <motion.div variants={fadeInUp} whileHover={{ y: -5 }} className="h-full">
-            <Link href="/gallery" className="group bg-white p-6 rounded-3xl border border-slate-100 hover:border-secondary/20 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-full text-left">
-              <div className="space-y-4">
-                <div className="w-10 h-10 rounded-2xl bg-secondary/10 text-secondary flex items-center justify-center group-hover:bg-secondary group-hover:text-white transition-colors duration-300">
-                  <Image size={20} />
-                </div>
-                <div className="space-y-1">
-                  <h4 className="font-extrabold text-slate-950 text-sm sm:text-base group-hover:text-secondary transition-colors">Media Gallery</h4>
-                  <p className="text-xs text-slate-505 leading-relaxed">Browse photos of classroom circles, student debates, and storytelling sessions.</p>
-                </div>
-              </div>
-              <div className="text-xs font-bold text-secondary pt-4 flex items-center gap-1 group/btn mt-auto">
-                <span>Browse Photos</span>
                 <ArrowRight size={12} className="group-hover/btn:translate-x-1 transition-transform" />
               </div>
             </Link>

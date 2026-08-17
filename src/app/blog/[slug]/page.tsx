@@ -133,10 +133,17 @@ export default async function Page({ params }: RouteProps) {
           }
 
           // Check for bullet lists
-          if (p.includes("\n* ") || p.includes("\n1. ")) {
-            const listItems = p.split("\n");
-            const heading = listItems[0];
-            const items = listItems.slice(1);
+          if (p.startsWith("* ") || p.startsWith("1. ") || p.includes("\n* ") || p.includes("\n1. ")) {
+            const listItems = p.split("\n").filter((line) => line.trim().length > 0);
+            let heading: string | null = null;
+            let items: string[] = [];
+
+            if (listItems.length > 0 && !listItems[0].startsWith("* ") && !/^\d+\.\s/.test(listItems[0])) {
+              heading = listItems[0];
+              items = listItems.slice(1);
+            } else {
+              items = listItems;
+            }
 
             return (
               <div key={idx} className="space-y-3">
@@ -149,8 +156,9 @@ export default async function Page({ params }: RouteProps) {
                     if (parts.length > 2) {
                       return (
                         <li key={iidx}>
-                          <strong>{parts[1]}</strong>
-                          {parts.slice(2).join("")}
+                          {parts.map((part, pIdx) =>
+                            pIdx % 2 === 1 ? <strong key={pIdx}>{part}</strong> : part
+                          )}
                         </li>
                       );
                     }

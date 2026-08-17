@@ -83,96 +83,113 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
         </p>
       </section>
 
-      {/* Upcoming Events */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div className="text-left mb-8 space-y-1">
-          <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Upcoming Events</h3>
-          <p className="text-xs text-slate-400">Register participants online to secure entry passes.</p>
-        </div>
-
-        {upcomingEvents.length === 0 ? (
-          <p className="text-xs text-slate-500 bg-slate-50 border border-slate-100 rounded-3xl p-6 text-center">No upcoming events scheduled currently.</p>
-        ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {upcomingEvents.map((event) => (
-              <div 
-                key={event.id} 
-                className="bg-white rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all p-6 flex flex-col justify-between"
-              >
-                <div className="space-y-4">
-                  <span className="text-[9px] font-bold text-primary uppercase bg-primary/10 px-2 py-0.5 rounded inline-block">
-                    {event.category}
-                  </span>
-                  <h4 className="text-base font-extrabold text-slate-950 leading-snug">{event.title}</h4>
-                  <p className="text-xs text-slate-500 leading-relaxed">{event.description}</p>
-                  
-                  {/* Meta details */}
-                  <div className="space-y-2 pt-4 border-t border-slate-50 text-[11px] text-slate-500">
-                    <div className="flex items-center gap-2">
-                      <Calendar size={14} className="text-slate-400" />
-                      <span>{event.date}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Clock size={14} className="text-slate-400" />
-                      <span>{event.time}</span>
-                    </div>
-                    <div className="flex items-start gap-2">
-                      <MapPin size={14} className="text-slate-400 shrink-0 mt-0.5" />
-                      <span className="leading-snug">{event.venue}</span>
-                    </div>
-                  </div>
-                </div>
-
-                <button
-                  onClick={() => handleRegisterClick(event)}
-                  className="w-full mt-6 py-3 bg-slate-900 hover:bg-slate-950 text-white rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1 focus:outline-none"
-                >
-                  <span>Register Online</span>
-                  <ArrowRight size={13} />
-                </button>
-              </div>
-            ))}
-          </div>
-        )}
-      </section>
-
-      {/* Past Events */}
-      <section className="bg-slate-50 py-16 w-full">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-left mb-10 space-y-1">
-            <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Past Gatherings</h3>
-            <p className="text-xs text-slate-500">Successful programs completed across Southern districts.</p>
-          </div>
-
-          {pastEvents.length === 0 ? (
-            <p className="text-xs text-slate-400 bg-white border border-slate-100 rounded-3xl p-6 text-center">No completed events listed yet.</p>
-          ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {pastEvents.map((event) => (
-                <div 
-                  key={event.id} 
-                  className="bg-white rounded-3xl border border-slate-100 shadow-sm p-6 flex flex-col sm:flex-row gap-5 items-start"
-                >
-                  <div className="w-12 h-12 bg-slate-50 rounded-2xl border border-slate-100 text-slate-400 flex items-center justify-center shrink-0">
-                    <Calendar size={20} />
-                  </div>
-                  <div className="space-y-3 flex-grow text-left">
-                    <div className="space-y-1">
-                      <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">{event.category} • Completed</span>
-                      <h4 className="text-sm md:text-base font-bold text-slate-950 leading-snug">{event.title}</h4>
-                      <p className="text-xs text-slate-500 leading-relaxed">{event.description}</p>
-                    </div>
-                    <div className="flex flex-wrap gap-x-4 gap-y-1 pt-2 text-[10px] text-slate-400">
-                      <span className="flex items-center gap-1"><Calendar size={12} /> {event.date}</span>
-                      <span className="flex items-center gap-1"><MapPin size={12} /> {event.venue.split(",")[0]}</span>
-                    </div>
-                  </div>
-                </div>
-              ))}
+      {/* Events Container */}
+      {upcomingEvents.length === 0 && pastEvents.length === 0 ? (
+        <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+          <div className="bg-white rounded-3xl border border-slate-100 shadow-sm p-8 md:p-12 text-center space-y-6">
+            <div className="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto">
+              <Calendar size={32} />
             </div>
+            <div className="space-y-2 max-w-md mx-auto">
+              <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">No Events Currently Scheduled</h3>
+              <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                We are currently scheduling our upcoming school bootcamps, workshops, and student festivals. Please check back soon or contact us to arrange a program at your school campus.
+              </p>
+            </div>
+          </div>
+        </section>
+      ) : (
+        <>
+          {/* Upcoming Events */}
+          <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div className="text-left mb-8 space-y-1">
+              <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Upcoming Events</h3>
+              <p className="text-xs text-slate-400">Register participants online to secure entry passes.</p>
+            </div>
+
+            {upcomingEvents.length === 0 ? (
+              <p className="text-xs text-slate-500 bg-slate-50 border border-slate-100 rounded-3xl p-6 text-center">No upcoming events scheduled currently.</p>
+            ) : (
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                {upcomingEvents.map((event) => (
+                  <div 
+                    key={event.id} 
+                    className="bg-white rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all p-6 flex flex-col justify-between"
+                  >
+                    <div className="space-y-4">
+                      <span className="text-[9px] font-bold text-primary uppercase bg-primary/10 px-2 py-0.5 rounded inline-block">
+                        {event.category}
+                      </span>
+                      <h4 className="text-base font-extrabold text-slate-950 leading-snug">{event.title}</h4>
+                      <p className="text-xs text-slate-500 leading-relaxed">{event.description}</p>
+                      
+                      {/* Meta details */}
+                      <div className="space-y-2 pt-4 border-t border-slate-50 text-[11px] text-slate-500">
+                        <div className="flex items-center gap-2">
+                          <Calendar size={14} className="text-slate-400" />
+                          <span>{event.date}</span>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <Clock size={14} className="text-slate-400" />
+                          <span>{event.time}</span>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <MapPin size={14} className="text-slate-400 shrink-0 mt-0.5" />
+                          <span className="leading-snug">{event.venue}</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <button
+                      onClick={() => handleRegisterClick(event)}
+                      className="w-full mt-6 py-3 bg-slate-900 hover:bg-slate-950 text-white rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-1 focus:outline-none"
+                    >
+                      <span>Register Online</span>
+                      <ArrowRight size={13} />
+                    </button>
+                  </div>
+                ))}
+              </div>
+            )}
+          </section>
+
+          {/* Past Events */}
+          {pastEvents.length > 0 && (
+            <section className="bg-slate-50 py-16 w-full">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="text-left mb-10 space-y-1">
+                  <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Past Gatherings</h3>
+                  <p className="text-xs text-slate-500">Successful programs completed across Southern districts.</p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  {pastEvents.map((event) => (
+                    <div 
+                      key={event.id} 
+                      className="bg-white rounded-3xl border border-slate-100 shadow-sm p-6 flex flex-col sm:flex-row gap-5 items-start"
+                    >
+                      <div className="w-12 h-12 bg-slate-50 rounded-2xl border border-slate-100 text-slate-400 flex items-center justify-center shrink-0">
+                        <Calendar size={20} />
+                      </div>
+                      <div className="space-y-3 flex-grow text-left">
+                        <div className="space-y-1">
+                          <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">{event.category} • Completed</span>
+                          <h4 className="text-sm md:text-base font-bold text-slate-950 leading-snug">{event.title}</h4>
+                          <p className="text-xs text-slate-500 leading-relaxed">{event.description}</p>
+                        </div>
+                        <div className="flex flex-wrap gap-x-4 gap-y-1 pt-2 text-[10px] text-slate-400">
+                          <span className="flex items-center gap-1"><Calendar size={12} /> {event.date}</span>
+                          <span className="flex items-center gap-1"><MapPin size={12} /> {event.venue.split(",")[0]}</span>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
           )}
-        </div>
-      </section>
+        </>
+      )}
 
       {/* Event Register Form Modal */}
       {selectedEvent && (

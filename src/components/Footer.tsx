@@ -81,12 +81,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/gallery" className="hover:text-primary transition-colors flex items-center gap-1.5 group">
-                  <ArrowRight size={10} className="text-slate-700 group-hover:text-primary transition-colors" />
-                  <span>Media Gallery</span>
-                </Link>
-              </li>
-              <li>
                 <Link href="/blog" className="hover:text-primary transition-colors flex items-center gap-1.5 group">
                   <ArrowRight size={10} className="text-slate-700 group-hover:text-primary transition-colors" />
                   <span>Educational Blog</span>
