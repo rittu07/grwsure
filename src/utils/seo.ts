@@ -204,6 +204,7 @@ export function articleSchema(post: {
   summary: string;
   image: string;
   date: string;
+  updated?: string;
   author: string;
   tags: string[];
 }) {
@@ -216,6 +217,7 @@ export function articleSchema(post: {
     abstract: post.summary,
     image: assetUrl(post.image),
     datePublished: isoDate(post.date),
+    dateModified: isoDate(post.updated ?? post.date),
     inLanguage: "en-IN",
     keywords: post.tags.join(", "),
     author:

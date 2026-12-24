@@ -2,6 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import { getBlogPosts, getProgramBySlug, getPrograms } from "@/utils/sanity.client";
 import ProgramDetailsPage from "@/components/ProgramDetailsPage";
+import { programGuides } from "@/data/programGuides";
 import JsonLd from "@/components/JsonLd";
 import RelatedLinks from "@/components/RelatedLinks";
 import { breadcrumbSchema, pageMetadata, programSchema } from "@/utils/seo";
@@ -50,7 +51,7 @@ export default async function Page({ params }: RouteProps) {
           { name: program.title, path: `/programs/${slug}` },
         ])}
       />
-      <ProgramDetailsPage program={program} />
+      <ProgramDetailsPage program={program} guide={programGuides[slug]} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <RelatedLinks
           title="Related Articles"

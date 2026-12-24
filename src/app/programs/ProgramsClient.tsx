@@ -152,6 +152,39 @@ export default function ProgramsClient({ programs }: { programs: Program[] }) {
         </motion.div>
       </section>
 
+      {/* Comparison */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-left space-y-5">
+        <div className="space-y-2">
+          <h2 className="text-2xl font-bold text-slate-900">Compare Programs by Grade and Duration</h2>
+          <p className="text-sm text-slate-600 leading-relaxed max-w-3xl">
+            Start with the skill your students need most. ChatCircle and Story Carpet suit hesitant speakers, Reading Club builds fluency, and Public Speaking gives confident students more structure. Workshops are the quickest way to begin.
+          </p>
+        </div>
+        <div className="overflow-x-auto rounded-2xl border border-slate-100">
+          <table className="w-full min-w-[640px] text-xs md:text-sm">
+            <thead className="bg-slate-50 text-slate-900">
+              <tr>
+                {["Program", "For", "Duration", "Frequency"].map((label) => (
+                  <th key={label} scope="col" className="px-4 py-3 text-left font-bold">{label}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              {programs.map((program) => (
+                <tr key={program.slug} className="border-t border-slate-100">
+                  <th scope="row" className="px-4 py-3 text-left font-semibold">
+                    <Link href={`/programs/${program.slug}`} className="text-primary-dark hover:underline">{program.title}</Link>
+                  </th>
+                  <td className="px-4 py-3">{program.grades}</td>
+                  <td className="px-4 py-3">{program.duration}</td>
+                  <td className="px-4 py-3">{program.frequency}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       {/* Universal CTA */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <CTABanner />

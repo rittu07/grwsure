@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import React, { useState } from "react";
 import { EventItem } from "@/data/events";
 import { Calendar, MapPin, Clock, ArrowRight, CheckCircle2, ShieldCheck, X, Loader2, Send } from "lucide-react";
@@ -96,6 +97,18 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
                 We are currently scheduling our upcoming school bootcamps, workshops, and student festivals. Please check back soon or contact us to arrange a program at your school campus.
               </p>
             </div>
+          </div>
+          <div className="mt-12 space-y-4 text-left">
+            <h2 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Events You Can Host at Your School</h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              You do not have to wait for a public event. These can be arranged on your campus in Kanyakumari district on a date that suits your calendar.
+            </p>
+            <ul className="space-y-3 text-sm text-slate-600 leading-relaxed">
+              <li><Link href="/programs/student-workshops" className="font-bold text-primary-dark hover:underline">Student workshops:</Link> half-day or full-day sessions on leadership, study skills, public speaking or well-being.</li>
+              <li><Link href="/programs/teacher-workshops" className="font-bold text-primary-dark hover:underline">Teacher training days:</Link> six hours of practical, activity-based teaching strategies.</li>
+              <li><Link href="/programs/parent-workshops" className="font-bold text-primary-dark hover:underline">Parent workshops:</Link> three-hour sessions on screen time, study routines and positive parenting.</li>
+              <li><Link href="/programs/inter-school-competition" className="font-bold text-primary-dark hover:underline">Competitions:</Link> storytelling, debate, theatre and writing events for Grades 3 to 12.</li>
+            </ul>
           </div>
         </section>
       ) : (

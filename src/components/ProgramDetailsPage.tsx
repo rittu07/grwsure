@@ -15,15 +15,17 @@ import {
   Minus
 } from "lucide-react";
 import { Program } from "@/data/programs";
+import type { ProgramGuide } from "@/data/programGuides";
 import { openProposalModal } from "@/utils/modal";
 import FAQAccordion from "./FAQAccordion";
 import CTABanner from "./CTABanner";
 
 interface ProgramDetailsPageProps {
   program: Program;
+  guide?: ProgramGuide;
 }
 
-export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps) {
+export default function ProgramDetailsPage({ program, guide }: ProgramDetailsPageProps) {
   const [openModule, setOpenModule] = useState<number | null>(0);
 
   const handleWhatsApp = () => {
@@ -187,12 +189,35 @@ export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps)
         </div>
       </section>
 
+      {/* Why this program, and what a session looks like */}
+      {guide && (
+        <section className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div className="space-y-4">
+            <h2 className="text-xl md:text-2xl font-bold text-slate-900 font-poppins">{guide.whyTitle}</h2>
+            {guide.why.map((paragraph) => (
+              <p key={paragraph} className="text-sm md:text-base text-slate-600 leading-relaxed">{paragraph}</p>
+            ))}
+          </div>
+          <div className="space-y-4">
+            <h2 className="text-xl md:text-2xl font-bold text-slate-900 font-poppins">{guide.planTitle}</h2>
+            <ol className="space-y-3">
+              {guide.plan.map((item) => (
+                <li key={item.step} className="rounded-2xl border border-slate-100 bg-slate-50/50 px-5 py-3 text-xs md:text-sm">
+                  <strong className="block text-slate-900">{item.step}</strong>
+                  <span className="text-slate-600 leading-relaxed">{item.detail}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
       {/* 5. FAQs Specific Section */}
       <section>
         <FAQAccordion 
-          items={program.faqs.map(faq => ({ question: faq.q, answer: faq.a }))} 
+          items={[...program.faqs, ...(guide?.faqs ?? [])].map(faq => ({ question: faq.q, answer: faq.a }))} 
           title={`${program.title} - FAQs`}
-          subtitle="Specific queries regarding target cohorts, study kits, and scheduling details."
+          subtitle="Common questions from schools about this program."
         />
       </section>
 
