@@ -94,8 +94,8 @@ happyminds/
     *   Displays upcoming school bootcamps, teacher development sessions, and workshops.
     *   Schedules, registration states, and interactive links.
 8.  **SEO & Discovery Setup**:
-    *   Fully optimized meta tags (OpenGraph, keywords, site metadataBase).
-    *   Built-in JSON-LD EducationalOrganization schema for Google Rich Snippets in `RootLayout`.
+    *   Every route sets its title, description, canonical and social tags through `pageMetadata()` in `src/utils/seo.ts`.
+    *   JSON-LD for the organization, breadcrumbs, programs and articles, built in the same file.
     *   Dynamic sitemap generation indexing all dynamic program slugs and blog slugs on-the-fly (`sitemap.ts`).
 
 ---
@@ -146,6 +146,8 @@ Ensure you have [Node.js](https://nodejs.org) (v18+ recommended) and npm install
     Create a `.env.local` file in the root folder and add your Web3Forms access key:
     ```env
     NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY=your_web3forms_key_here
+    # Public address of the live site; canonicals, sitemap and social tags use it
+    NEXT_PUBLIC_SITE_URL=https://grwsure.in/happyminds
     ```
 4.  **Run the Development Server**:
     ```bash

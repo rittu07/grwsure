@@ -13,6 +13,201 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "life-skills-education-in-schools",
+    title: "Life Skills Education in Schools: 10 Skills & Activities",
+    category: "Education",
+    author: "HappyMinds Team",
+    date: "December 24, 2026",
+    readTime: "6 min read",
+    excerpt: "The 10 core life skills named by WHO, what CBSE and NEP 2020 say about them, and a simple classroom activity to teach each one.",
+    content: `Life skills education teaches students how to think, communicate and handle emotions, not only what to memorise. The World Health Organization describes life skills as abilities for adaptive and positive behaviour that help people deal with the demands and challenges of everyday life.
+
+For schools, the practical question is how to teach them inside a normal timetable. This guide lists the ten core skills and gives one short activity for each.
+
+### What are the 10 core life skills?
+
+[WHO's guide to life skills education in schools](https://iris.who.int/handle/10665/63552) names ten core skills. They fall into five natural pairs:
+
+* **Decision making and problem solving**
+* **Creative thinking and critical thinking**
+* **Communication and interpersonal relationships**
+* **Self-awareness and empathy**
+* **Coping with emotions and coping with stress**
+
+### Why life skills matter in Indian schools
+
+CBSE has asked its schools to integrate life skills into the curriculum for Classes VI to X, and publishes a [life skills teacher's manual](https://cbseacademic.nic.in/lifeskills/PDF/Teachers_Manual.pdf) to support this.
+
+The [National Education Policy 2020](https://dsel.education.gov.in/sites/default/files/update/Nep_2020.pdf) also moves classrooms towards experiential learning, including hands-on, arts-integrated and storytelling-based teaching. Life skills fit this approach well, because they are learned by doing.
+
+### One classroom activity for each life skill
+
+1. **Decision making:** Give groups a small imaginary budget for a class event. They must agree on how to spend it and explain why.
+2. **Problem solving:** Present a real school problem, such as litter after lunch. Each group proposes one solution and one way to test it.
+3. **Creative thinking:** Hold up an everyday object and ask for ten new uses in three minutes.
+4. **Critical thinking:** Read out a claim from an advertisement. Students list what they would need to know before believing it.
+5. **Communication:** Run Just A Minute (JAM) talks, where each student speaks for one minute on a simple topic.
+6. **Interpersonal relationships:** Pair students who rarely work together and have them interview, then introduce, each other.
+7. **Self-awareness:** Students write three strengths and one skill they want to improve this month.
+8. **Empathy:** Retell a familiar story from another character's point of view.
+9. **Coping with emotions:** Students match situations to feelings, then share one healthy response to each.
+10. **Coping with stress:** Practise slow breathing together, then plan a realistic study timetable before exams.
+
+### How to fit life skills into the school timetable
+
+You do not need a new subject. Most schools can begin with one of these formats:
+
+* **Weekly period:** one 45-minute activity session for each class.
+* **Subject integration:** a five-minute speaking or reflection task inside English or Social Science lessons.
+* **Termly workshop:** a half-day event on a theme such as leadership or exam stress.
+
+Weekly practice usually suits speaking and confidence best, because students need regular, low-pressure turns.
+
+### How can teachers assess life skills?
+
+Avoid marks and written tests. Observe the same two or three behaviours over time instead, such as whether a student volunteers to speak, listens without interrupting, or offers reasons for an opinion. Note what you see at the start and end of each term, and share it with parents in plain language.
+
+### Frequently asked questions
+
+**At what age should life skills education start?** It can begin in the primary grades through stories, games and turn-taking. Older students can move on to debate, leadership and goal setting.
+
+**Is life skills education only for CBSE schools?** No. The same ten skills apply equally to State Board, Matriculation and ICSE classrooms.
+
+### Start with one activity
+
+Choose one skill, try its activity this week, and repeat it with a new topic next week. Consistency matters more than elaborate planning.`,
+    tags: ["Life Skills", "CBSE", "NEP 2020", "Classroom Activities"],
+    image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    slug: "english-speaking-activities-for-students",
+    title: "12 English Speaking Activities for School Students",
+    category: "Communication Skills",
+    author: "HappyMinds Team",
+    date: "December 23, 2026",
+    readTime: "6 min read",
+    excerpt: "Twelve easy English speaking activities for Grades 1 to 10, with timings and tips for shy students and Tamil-speaking classrooms.",
+    content: `Many students can read and write English but hesitate to speak it. The gap is often practice. In a class of forty, one student answers while the others listen, so most children speak very little English in a week.
+
+These twelve activities give every student a turn. Each needs little or no material and fits into a normal school period.
+
+### Speaking activities for Grades 1 to 3
+
+1. **Show and Tell (10 minutes):** Students bring one object and say three sentences about it.
+2. **Picture Talk (10 minutes):** Show a busy picture. Students take turns naming something they can see, then add an action.
+3. **Story Chain (10 minutes):** You begin a story with one sentence. Each child adds the next.
+4. **Puppet Conversations (15 minutes):** Children speak through a puppet, which feels safer than speaking as themselves.
+
+### Speaking activities for Grades 4 to 7
+
+5. **Just A Minute (15 minutes):** One student speaks for sixty seconds on an easy topic such as "my favourite festival".
+6. **Find Someone Who (15 minutes):** Students move around asking questions to find a classmate who, for example, can swim or has a pet.
+7. **Role-Play (20 minutes):** Pairs act out everyday situations: a shop, a railway counter, a visit to the doctor.
+8. **Partner Report (15 minutes):** Students interview a partner, then report what they learned. This builds listening as well as speaking.
+
+### Speaking activities for Grades 8 to 10
+
+9. **Four Corners Debate (20 minutes):** Label the corners from "strongly agree" to "strongly disagree". Students choose a corner and defend it.
+10. **PEEL Speeches (20 minutes):** Students structure a short opinion using Point, Explanation, Example and Link.
+11. **News Desk (20 minutes):** Groups present school news as anchors, reporters and guests.
+12. **Mock Interview (20 minutes):** Pairs practise introducing themselves and answering common interview questions.
+
+### How to help shy students speak in class
+
+* **Start in pairs.** Speaking to one friend is easier than speaking to forty.
+* **Give thinking time.** Allow thirty seconds to plan before anyone speaks.
+* **Offer sentence starters** such as "I think...", "I agree because..." and "In my opinion...".
+* **Let students pass once,** then come back to them later.
+* **Praise the attempt first,** whatever the grammar was like.
+
+### Is it all right to use Tamil in an English speaking class?
+
+Yes, as a bridge. Students can plan an idea in Tamil and then share it in English. Someone who has already worked out what to say can concentrate on how to say it. Reduce the support slowly as confidence grows.
+
+### Should teachers correct mistakes while students are speaking?
+
+Usually not. Interrupting tells students that accuracy matters more than their ideas. Note two or three common errors, then correct them with the whole class afterwards without naming anyone.
+
+### A simple weekly plan
+
+* **Monday:** five-minute pair talk
+* **Wednesday:** one activity from this list
+* **Friday:** three volunteers give a one-minute talk
+
+Keep the routine the same and change only the topic. Students relax when they know what to expect, and relaxed students speak more.`,
+    tags: ["Spoken English", "Speaking Activities", "Communication Skills", "Classroom Activities"],
+    image: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    slug: "how-to-start-a-reading-club-in-school",
+    title: "How to Start a Reading Club in School: 7 Steps",
+    category: "Reading Habits",
+    author: "HappyMinds Team",
+    date: "December 22, 2026",
+    readTime: "5 min read",
+    excerpt: "A step-by-step plan to start a school reading club: choosing books, running a 60-minute session, discussion questions and keeping students interested.",
+    content: `A school reading club needs three things: a regular time, books that students want to read, and a teacher who asks good questions. It does not need a large library or a large budget.
+
+Here is a seven-step plan you can start this term.
+
+### Step 1: Decide the purpose
+
+Choose one main goal, such as reading fluency, vocabulary or simply enjoying books. A clear goal makes it easier to choose books and explain the club to parents.
+
+### Step 2: Form small groups
+
+Keep each discussion group to about eight to twelve students so that everyone speaks. Group by reading level or interest rather than by marks, and let students move between groups.
+
+### Step 3: Fix a weekly time
+
+A weekly 60-minute session works well. If the timetable is full, use a library period or a shorter lunchtime meeting. A predictable slot matters more than a long one.
+
+### Step 4: Choose the right books
+
+* **Mix the formats:** short stories, folk tales, biographies, poems and children's magazines.
+* **Include regional stories.** Familiar places and characters help hesitant readers.
+* **Offer a choice of two or three titles** and let the group vote.
+* **Try the five-finger test.** If a child meets more than about five unknown words on a page, choose an easier book.
+
+### Step 5: Follow a simple session plan
+
+1. **Warm-up (10 minutes):** a word game or a quick recap of last week.
+2. **Reading (20 minutes):** shared, paired or silent reading.
+3. **Discussion (20 minutes):** open questions in a circle.
+4. **Journal (10 minutes):** three new words and one sentence of response.
+
+### Step 6: Ask better discussion questions
+
+Move past "What happened next?" with questions that have no single right answer:
+
+* Which character would you like as a friend, and why?
+* What would you have done differently?
+* Which part surprised you?
+* What do you think the writer wants us to notice?
+* Can you think of a different ending?
+
+### Step 7: Celebrate and share
+
+Let students recommend books at assembly, design covers, perform a favourite scene or hold a book exchange. Reward effort and participation, not only the number of books finished.
+
+### Common mistakes to avoid
+
+* **Turning the club into another test.** Skip marks and long comprehension worksheets.
+* **Choosing only "improving" books.** Comics and joke books count as reading.
+* **Letting confident readers dominate.** Use a talking object so that everyone gets a turn.
+* **Stopping during exams.** A short, relaxed session keeps the habit alive.
+
+### How to measure progress
+
+Compare simple evidence from the beginning and end of the term: books borrowed, new words used in journals, and how willingly each student joins the discussion. A short recording of a child reading aloud, made twice a year with permission from parents, shows fluency clearly.
+
+### Involve parents
+
+Send home one suggestion each month, such as ten minutes of family reading before bed. Parents can listen in any language. What matters is that children see reading as a normal part of the day.`,
+    tags: ["Reading Club", "Reading Habits", "Library Activities", "Teachers"],
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
     slug: "benefits-of-reading-clubs",
     title: "Benefits of Reading Clubs for School Students",
     category: "Reading Habits",

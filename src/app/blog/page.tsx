@@ -1,17 +1,22 @@
 import React from "react";
 import { getBlogPosts } from "@/utils/sanity.client";
 import BlogClient from "./BlogClient";
-import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, pageMetadata } from "@/utils/seo";
 
-export const metadata: Metadata = {
-  title: "HappyMinds IN | Pedagogical Insights & Parenting Resources",
-  description: "Read expert articles on student public speaking, critical reading clubs, positive parenting, and modern active-learning pedagogies.",
-  alternates: {
-    canonical: "/happyminds/blog/",
-  },
-};
+export const metadata = pageMetadata({
+  title: "Blog: Communication, Reading & Parenting",
+  description:
+    "Practical articles for teachers and parents on public speaking, reading habits, life skills, NEP 2020, classroom activities and positive parenting.",
+  path: "/blog",
+});
 
 export default async function Page() {
   const posts = await getBlogPosts();
-  return <BlogClient blogPosts={posts} />;
+  return (
+    <>
+      <JsonLd data={breadcrumbSchema([{ name: "Blog", path: "/blog" }])} />
+      <BlogClient blogPosts={posts} />
+    </>
+  );
 }
