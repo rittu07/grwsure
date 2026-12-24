@@ -3,19 +3,19 @@ import type { Metadata } from "next";
 /**
  * Public address of the site, without a trailing slash. Canonicals, the sitemap,
  * robots.txt, social tags and structured data are all built from this one value.
- * Set NEXT_PUBLIC_SITE_URL if the site is served from another domain or path.
+ * Set NEXT_PUBLIC_SITE_URL if the site moves to another domain or path.
  */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://grwsure.in/happyminds"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.grwsure.com"
 ).replace(/\/+$/, "");
 
 export const SITE_NAME = "HappyMinds IN";
 const ORG_ID = `${SITE_URL}/#organization`;
 
-/** Absolute URL of a page ("/about" -> ".../about/"), matching `trailingSlash`. */
+/** Absolute URL of a page, without a trailing slash, as the site serves it. */
 export function pageUrl(path: string): string {
   const clean = path.replace(/^\/+|\/+$/g, "");
-  return clean ? `${SITE_URL}/${clean}/` : `${SITE_URL}/`;
+  return clean ? `${SITE_URL}/${clean}` : `${SITE_URL}/`;
 }
 
 /** Absolute URL of a file in /public. */

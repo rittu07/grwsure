@@ -147,7 +147,7 @@ Ensure you have [Node.js](https://nodejs.org) (v18+ recommended) and npm install
     ```env
     NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY=your_web3forms_key_here
     # Public address of the live site; canonicals, sitemap and social tags use it
-    NEXT_PUBLIC_SITE_URL=https://grwsure.in/happyminds
+    NEXT_PUBLIC_SITE_URL=https://www.grwsure.com
     ```
 4.  **Run the Development Server**:
     ```bash
