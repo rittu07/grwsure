@@ -6,12 +6,212 @@ export interface BlogPost {
   date: string;
   readTime: string;
   excerpt: string;
+  /** Direct answer shown at the top of the article. */
+  summary: string;
   content: string;
   tags: string[];
   image: string;
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "life-skills-education-in-schools",
+    title: "Life Skills Education in Schools: 10 Skills & Activities",
+    category: "Education",
+    author: "HappyMinds Team",
+    date: "December 24, 2026",
+    readTime: "6 min read",
+    excerpt: "The 10 core life skills named by WHO, what CBSE and NEP 2020 say about them, and a simple classroom activity to teach each one.",
+    summary: "Life skills education teaches students to think, communicate and manage emotions. WHO names ten core skills: decision making, problem solving, creative thinking, critical thinking, communication, interpersonal relationships, self-awareness, empathy, and coping with emotions and with stress. Schools can teach them through one short weekly activity.",
+    content: `Life skills education teaches students how to think, communicate and handle emotions, not only what to memorise. The World Health Organization describes life skills as abilities for adaptive and positive behaviour that help people deal with the demands and challenges of everyday life.
+
+For schools, the practical question is how to teach them inside a normal timetable. This guide lists the ten core skills and gives one short activity for each.
+
+### What are the 10 core life skills?
+
+[WHO's guide to life skills education in schools](https://iris.who.int/handle/10665/63552) names ten core skills. They fall into five natural pairs:
+
+* **Decision making and problem solving**
+* **Creative thinking and critical thinking**
+* **Communication and interpersonal relationships**
+* **Self-awareness and empathy**
+* **Coping with emotions and coping with stress**
+
+### Why life skills matter in Indian schools
+
+CBSE has asked its schools to integrate life skills into the curriculum for Classes VI to X, and publishes a [life skills teacher's manual](https://cbseacademic.nic.in/lifeskills/PDF/Teachers_Manual.pdf) to support this.
+
+The [National Education Policy 2020](https://dsel.education.gov.in/sites/default/files/update/Nep_2020.pdf) also moves classrooms towards experiential learning, including hands-on, arts-integrated and storytelling-based teaching. Life skills fit this approach well, because they are learned by doing.
+
+### One classroom activity for each life skill
+
+1. **Decision making:** Give groups a small imaginary budget for a class event. They must agree on how to spend it and explain why.
+2. **Problem solving:** Present a real school problem, such as litter after lunch. Each group proposes one solution and one way to test it.
+3. **Creative thinking:** Hold up an everyday object and ask for ten new uses in three minutes.
+4. **Critical thinking:** Read out a claim from an advertisement. Students list what they would need to know before believing it.
+5. **Communication:** Run Just A Minute (JAM) talks, where each student speaks for one minute on a simple topic.
+6. **Interpersonal relationships:** Pair students who rarely work together and have them interview, then introduce, each other.
+7. **Self-awareness:** Students write three strengths and one skill they want to improve this month.
+8. **Empathy:** Retell a familiar story from another character's point of view.
+9. **Coping with emotions:** Students match situations to feelings, then share one healthy response to each.
+10. **Coping with stress:** Practise slow breathing together, then plan a realistic study timetable before exams.
+
+### How to fit life skills into the school timetable
+
+You do not need a new subject. Most schools can begin with one of these formats:
+
+* **Weekly period:** one 45-minute activity session for each class.
+* **Subject integration:** a five-minute speaking or reflection task inside English or Social Science lessons.
+* **Termly workshop:** a half-day event on a theme such as leadership or exam stress.
+
+Weekly practice usually suits speaking and confidence best, because students need regular, low-pressure turns.
+
+### How can teachers assess life skills?
+
+Avoid marks and written tests. Observe the same two or three behaviours over time instead, such as whether a student volunteers to speak, listens without interrupting, or offers reasons for an opinion. Note what you see at the start and end of each term, and share it with parents in plain language.
+
+### Frequently asked questions
+
+**At what age should life skills education start?** It can begin in the primary grades through stories, games and turn-taking. Older students can move on to debate, leadership and goal setting.
+
+**Is life skills education only for CBSE schools?** No. The same ten skills apply equally to State Board, Matriculation and ICSE classrooms.
+
+### Start with one activity
+
+Choose one skill, try its activity this week, and repeat it with a new topic next week. Consistency matters more than elaborate planning.`,
+    tags: ["Life Skills", "CBSE", "NEP 2020", "Classroom Activities"],
+    image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    slug: "english-speaking-activities-for-students",
+    title: "12 English Speaking Activities for School Students",
+    category: "Communication Skills",
+    author: "HappyMinds Team",
+    date: "December 23, 2026",
+    readTime: "6 min read",
+    excerpt: "Twelve easy English speaking activities for Grades 1 to 10, with timings and tips for shy students and Tamil-speaking classrooms.",
+    summary: "The best English speaking activities give every student a turn. Use Show and Tell and Story Chain in Grades 1–3, Just A Minute and role-play in Grades 4–7, and Four Corners debates and mock interviews in Grades 8–10. Start in pairs, give thinking time and correct mistakes afterwards.",
+    content: `Many students can read and write English but hesitate to speak it. The gap is often practice. In a class of forty, one student answers while the others listen, so most children speak very little English in a week.
+
+These twelve activities give every student a turn. Each needs little or no material and fits into a normal school period.
+
+### Speaking activities for Grades 1 to 3
+
+1. **Show and Tell (10 minutes):** Students bring one object and say three sentences about it.
+2. **Picture Talk (10 minutes):** Show a busy picture. Students take turns naming something they can see, then add an action.
+3. **Story Chain (10 minutes):** You begin a story with one sentence. Each child adds the next.
+4. **Puppet Conversations (15 minutes):** Children speak through a puppet, which feels safer than speaking as themselves.
+
+### Speaking activities for Grades 4 to 7
+
+5. **Just A Minute (15 minutes):** One student speaks for sixty seconds on an easy topic such as "my favourite festival".
+6. **Find Someone Who (15 minutes):** Students move around asking questions to find a classmate who, for example, can swim or has a pet.
+7. **Role-Play (20 minutes):** Pairs act out everyday situations: a shop, a railway counter, a visit to the doctor.
+8. **Partner Report (15 minutes):** Students interview a partner, then report what they learned. This builds listening as well as speaking.
+
+### Speaking activities for Grades 8 to 10
+
+9. **Four Corners Debate (20 minutes):** Label the corners from "strongly agree" to "strongly disagree". Students choose a corner and defend it.
+10. **PEEL Speeches (20 minutes):** Students structure a short opinion using Point, Explanation, Example and Link.
+11. **News Desk (20 minutes):** Groups present school news as anchors, reporters and guests.
+12. **Mock Interview (20 minutes):** Pairs practise introducing themselves and answering common interview questions.
+
+### How to help shy students speak in class
+
+* **Start in pairs.** Speaking to one friend is easier than speaking to forty.
+* **Give thinking time.** Allow thirty seconds to plan before anyone speaks.
+* **Offer sentence starters** such as "I think...", "I agree because..." and "In my opinion...".
+* **Let students pass once,** then come back to them later.
+* **Praise the attempt first,** whatever the grammar was like.
+
+### Is it all right to use Tamil in an English speaking class?
+
+Yes, as a bridge. Students can plan an idea in Tamil and then share it in English. Someone who has already worked out what to say can concentrate on how to say it. Reduce the support slowly as confidence grows.
+
+### Should teachers correct mistakes while students are speaking?
+
+Usually not. Interrupting tells students that accuracy matters more than their ideas. Note two or three common errors, then correct them with the whole class afterwards without naming anyone.
+
+### A simple weekly plan
+
+* **Monday:** five-minute pair talk
+* **Wednesday:** one activity from this list
+* **Friday:** three volunteers give a one-minute talk
+
+Keep the routine the same and change only the topic. Students relax when they know what to expect, and relaxed students speak more.`,
+    tags: ["Spoken English", "Speaking Activities", "Communication Skills", "Classroom Activities"],
+    image: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    slug: "how-to-start-a-reading-club-in-school",
+    title: "How to Start a Reading Club in School: 7 Steps",
+    category: "Reading Habits",
+    author: "HappyMinds Team",
+    date: "December 22, 2026",
+    readTime: "5 min read",
+    excerpt: "A step-by-step plan to start a school reading club: choosing books, running a 60-minute session, discussion questions and keeping students interested.",
+    summary: "To start a school reading club, choose one goal, form groups of about 8 to 12 students, fix a weekly slot, let students vote on books, and split each 60-minute session into warm-up, reading, discussion and journal writing.",
+    content: `A school reading club needs three things: a regular time, books that students want to read, and a teacher who asks good questions. It does not need a large library or a large budget.
+
+Here is a seven-step plan you can start this term.
+
+### Step 1: Decide the purpose
+
+Choose one main goal, such as reading fluency, vocabulary or simply enjoying books. A clear goal makes it easier to choose books and explain the club to parents.
+
+### Step 2: Form small groups
+
+Keep each discussion group to about eight to twelve students so that everyone speaks. Group by reading level or interest rather than by marks, and let students move between groups.
+
+### Step 3: Fix a weekly time
+
+A weekly 60-minute session works well. If the timetable is full, use a library period or a shorter lunchtime meeting. A predictable slot matters more than a long one.
+
+### Step 4: Choose the right books
+
+* **Mix the formats:** short stories, folk tales, biographies, poems and children's magazines.
+* **Include regional stories.** Familiar places and characters help hesitant readers.
+* **Offer a choice of two or three titles** and let the group vote.
+* **Try the five-finger test.** If a child meets more than about five unknown words on a page, choose an easier book.
+
+### Step 5: Follow a simple session plan
+
+1. **Warm-up (10 minutes):** a word game or a quick recap of last week.
+2. **Reading (20 minutes):** shared, paired or silent reading.
+3. **Discussion (20 minutes):** open questions in a circle.
+4. **Journal (10 minutes):** three new words and one sentence of response.
+
+### Step 6: Ask better discussion questions
+
+Move past "What happened next?" with questions that have no single right answer:
+
+* Which character would you like as a friend, and why?
+* What would you have done differently?
+* Which part surprised you?
+* What do you think the writer wants us to notice?
+* Can you think of a different ending?
+
+### Step 7: Celebrate and share
+
+Let students recommend books at assembly, design covers, perform a favourite scene or hold a book exchange. Reward effort and participation, not only the number of books finished.
+
+### Common mistakes to avoid
+
+* **Turning the club into another test.** Skip marks and long comprehension worksheets.
+* **Choosing only "improving" books.** Comics and joke books count as reading.
+* **Letting confident readers dominate.** Use a talking object so that everyone gets a turn.
+* **Stopping during exams.** A short, relaxed session keeps the habit alive.
+
+### How to measure progress
+
+Compare simple evidence from the beginning and end of the term: books borrowed, new words used in journals, and how willingly each student joins the discussion. A short recording of a child reading aloud, made twice a year with permission from parents, shows fluency clearly.
+
+### Involve parents
+
+Send home one suggestion each month, such as ten minutes of family reading before bed. Parents can listen in any language. What matters is that children see reading as a normal part of the day.`,
+    tags: ["Reading Club", "Reading Habits", "Library Activities", "Teachers"],
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80"
+  },
   {
     slug: "benefits-of-reading-clubs",
     title: "Benefits of Reading Clubs for School Students",
@@ -20,6 +220,7 @@ export const blogPosts: BlogPost[] = [
     date: "June 15, 2026",
     readTime: "5 min read",
     excerpt: "Discover how reading clubs foster a lifelong love for books, build strong vocabularies, and develop advanced critical thinking skills in young minds.",
+    summary: "School reading clubs help students build a lasting reading habit, learn vocabulary in context and think critically about what they read, because they discuss books together instead of reading only for exams.",
     content: `Reading is the foundation of intellectual growth, imagination, and lifelong learning. However, in today’s digital age, where children are surrounded by constant distractions, developing a consistent reading habit has become increasingly challenging. This is where school-based Reading Clubs play a meaningful role.
 
 A Reading Club is not just a scheduled library period where students read quietly. It is an interactive learning space where students explore books, exchange ideas, discuss perspectives, and develop a deeper connection with literature.
@@ -64,6 +265,7 @@ By establishing Reading Clubs, schools provide students with more than reading s
     date: "June 12, 2026",
     readTime: "4 min read",
     excerpt: "Storytelling is more than just entertainment. Learn how structuring and performing stories helps children overcome stage fear and improve verbal communication.",
+    summary: "Storytelling builds confidence by giving children a clear structure to follow, practice with voice and body language, and an audience that values connection more than perfection.",
     content: `Many children freeze when asked to stand in front of a classroom and speak. The fear of public speaking is one of the most common anxieties. However, when we frame public speaking as storytelling, the anxiety begins to dissolve.
 
 Storytelling is an ancient, natural form of communication. When a child learns how to tell a structured story, they are not just performing—they are building deep self-confidence.
@@ -92,15 +294,16 @@ The most important lesson in storytelling is connection. Students learn that the
     date: "June 10, 2026",
     readTime: "6 min read",
     excerpt: "Discover why developing clear communication, active listening, and self-confidence is essential for student success in today's world.",
+    summary: "Communication skills matter because students need to express ideas clearly, listen actively and speak with confidence face to face, not only through screens. These skills grow through regular practice.",
     content: `In today’s rapidly changing world, academic knowledge and technical skills alone are not enough to prepare students for future success. The ability to communicate ideas clearly, express thoughts confidently, listen actively, and collaborate with others has become an essential life skill.
 
-At Happyminds, communication development is not limited to improving speaking ability. It is about helping students build confidence, overcome hesitation, think independently, and express themselves effectively in real-life situations.
+At HappyMinds, communication development is not limited to improving speaking ability. It is about helping students build confidence, overcome hesitation, think independently, and express themselves effectively in real-life situations.
 
 ### 1. Developing Communication Beyond the Digital World
 
 Technology has made communication faster and more convenient, but digital interactions often reduce opportunities for meaningful face-to-face conversations. Students may become comfortable with texting and online communication while finding it challenging to express their ideas confidently in person.
 
-Through activities such as storytelling, discussions, presentations, role plays, and interactive sessions, Happyminds helps students strengthen their verbal and non-verbal communication skills.
+Through activities such as storytelling, discussions, presentations, role plays, and interactive sessions, HappyMinds helps students strengthen their verbal and non-verbal communication skills.
 
 ### 2. Building Confidence Through Expression
 
@@ -114,9 +317,9 @@ Effective communication is not only about speaking; it is also about listening a
 
 Through collaborative activities and group discussions, students learn the importance of teamwork, cooperation, and meaningful conversations.
 
-### How Happyminds Develops Communication Skills
+### How HappyMinds Develops Communication Skills
 
-Happyminds integrates communication learning through experiential methods such as public speaking activities, storytelling, theatre-based learning, peer presentations, debates, and collaborative projects.
+HappyMinds integrates communication learning through experiential methods such as public speaking activities, storytelling, theatre-based learning, peer presentations, debates, and collaborative projects.
 
 By providing regular opportunities to explore, practice, create, and perform, students gradually develop the confidence and skills needed to communicate effectively in academic, personal, and professional environments.
 
@@ -134,11 +337,12 @@ Communication skills are not just a tool for speaking; they are a foundation for
     date: "June 08, 2026",
     readTime: "5 min read",
     excerpt: "Explore how modern teacher development focuses on experiential learning, critical questioning, and continuous professional growth to build active classrooms.",
+    summary: "Effective teacher development focuses on three things: experiential learning, questioning that prompts critical thinking, and a school culture where teachers keep learning together.",
     content: `The role of a teacher is continuously evolving. In today’s learning environment, teachers are not only knowledge providers but also facilitators who inspire curiosity, encourage creativity, and guide students to discover solutions independently.
 
 Traditional teaching methods have an important place in education, but modern classrooms require approaches that actively engage students through collaboration, critical thinking, and practical experiences.
 
-At Happyminds, teacher development focuses on equipping educators with innovative strategies that transform classrooms into spaces of exploration, participation, and meaningful learning.
+At HappyMinds, teacher development focuses on equipping educators with innovative strategies that transform classrooms into spaces of exploration, participation, and meaningful learning.
 
 ### 1. Moving Towards Experiential Learning
 
@@ -173,11 +377,11 @@ Teacher development is an ongoing journey. Creating opportunities for educators 
 
 Through workshops, peer learning, classroom reflections, and collaborative discussions, teachers can continuously improve their practices and adapt to changing educational needs.
 
-### How Happyminds Supports Teacher Development
+### How HappyMinds Supports Teacher Development
 
-Happyminds empowers teachers through practical training programs focused on activity-based learning, communication strategies, classroom engagement techniques, and student-centred teaching approaches.
+HappyMinds empowers teachers through practical training programs focused on activity-based learning, communication strategies, classroom engagement techniques, and student-centred teaching approaches.
 
-By supporting teachers with the right tools and mindset, Happyminds helps create classrooms where students are encouraged to explore, practice, create, and perform.
+By supporting teachers with the right tools and mindset, HappyMinds helps create classrooms where students are encouraged to explore, practice, create, and perform.
 
 ### Conclusion
 
@@ -193,11 +397,12 @@ The future of education depends on teachers who inspire, innovate, and create me
     date: "June 05, 2026",
     readTime: "5 min read",
     excerpt: "Learn how a supportive partnership between parents and schools fosters confidence, resilience, and lifelong growth in children.",
+    summary: "Parents support learning best by creating a positive environment at home, valuing growth beyond marks, and keeping up regular, open communication with the school.",
     content: `Education is a shared journey that involves students, teachers, and parents working together. A supportive partnership between home and school plays an important role in a child’s overall development.
 
 Parent involvement is not only about monitoring academic performance. It is about understanding children, encouraging their interests, building confidence, and creating an environment where they feel motivated to learn and grow.
 
-At Happyminds, we believe that when parents and educators work together, children receive the guidance and encouragement they need to develop academically, emotionally, and socially.
+At HappyMinds, we believe that when parents and educators work together, children receive the guidance and encouragement they need to develop academically, emotionally, and socially.
 
 ### 1. Creating a Positive Learning Environment at Home
 
@@ -237,9 +442,9 @@ Parents can strengthen this partnership by:
 
 When parents and educators work together, students receive consistent guidance and encouragement.
 
-### How Happyminds Encourages Parent Partnership
+### How HappyMinds Encourages Parent Partnership
 
-Through parent orientation programs and meaningful interactions, Happyminds helps parents understand the importance of communication, emotional support, and skill development in a child’s growth.
+Through parent orientation programs and meaningful interactions, HappyMinds helps parents understand the importance of communication, emotional support, and skill development in a child’s growth.
 
 By creating a strong connection between school and home, we can nurture confident, creative, and responsible learners.
 
@@ -257,9 +462,10 @@ Parent involvement is not about controlling a child’s learning journey; it is 
     date: "June 02, 2026",
     readTime: "4 min read",
     excerpt: "Discover how elementary schools can build early leadership capabilities through classroom roles, collaborative team challenges, and peer support.",
+    summary: "Elementary students can develop leadership through rotating classroom roles, collaborative team challenges, and helping their classmates learn.",
     content: `Leadership is not only a skill developed in adulthood; its foundation can be built from an early age. Every child has the potential to lead when they are given opportunities to take responsibility, express ideas, work with others, and make decisions.
 
-At Happyminds, leadership development focuses on helping students discover their abilities through practical experiences, teamwork, and collaborative activities. The goal is not just to create leaders who guide others, but responsible individuals who listen, support, and contribute positively.
+At HappyMinds, leadership development focuses on helping students discover their abilities through practical experiences, teamwork, and collaborative activities. The goal is not just to create leaders who guide others, but responsible individuals who listen, support, and contribute positively.
 
 ### 1. Developing Responsibility Through Classroom Roles
 
@@ -293,9 +499,9 @@ Students learn leadership when they get opportunities to help and support others
 
 When students explain concepts, guide their teammates, or support their peers, they develop confidence while understanding the importance of cooperation and service.
 
-### How Happyminds Develops Leadership Skills
+### How HappyMinds Develops Leadership Skills
 
-Happyminds nurtures leadership through experiential activities, group discussions, presentations, storytelling, theatre-based learning, and real-world projects.
+HappyMinds nurtures leadership through experiential activities, group discussions, presentations, storytelling, theatre-based learning, and real-world projects.
 
 Through the process of Explore → Practice → Create → Perform, students gradually develop confidence, decision-making skills, communication abilities, and the mindset required to become responsible future leaders.
 
@@ -313,11 +519,12 @@ Leadership is not about controlling others; it is about responsibility, teamwork
     date: "May 28, 2026",
     readTime: "5 min read",
     excerpt: "Discover how classrooms can encourage curiosity, experimentation, and original ideas to empower students as lifelong creative thinkers.",
+    summary: "Teachers foster creative thinking by inviting original ideas, making it safe to experiment and make mistakes, and connecting creativity to every subject.",
     content: `Creativity is not limited to drawing, music, or artistic activities. It is the ability to imagine possibilities, explore new ideas, solve problems, and look at situations from different perspectives.
 
 In a world that is constantly changing, creative thinking has become an essential skill for students. Classrooms should encourage curiosity, experimentation, and innovation, allowing students to move beyond memorisation and discover their own ways of learning.
 
-At Happyminds, creative thinking is developed through hands-on activities, discussions, projects, and opportunities for students to express their ideas confidently.
+At HappyMinds, creative thinking is developed through hands-on activities, discussions, projects, and opportunities for students to express their ideas confidently.
 
 ### 1. Encouraging Exploration and Original Ideas
 
@@ -358,9 +565,9 @@ Students can:
 
 This approach helps students understand that creativity is a skill that can be applied everywhere.
 
-### How Happyminds Develops Creative Thinking
+### How HappyMinds Develops Creative Thinking
 
-Happyminds encourages creativity through experiential learning activities, project-based learning, storytelling, theatre, presentations, and innovation-based tasks.
+HappyMinds encourages creativity through experiential learning activities, project-based learning, storytelling, theatre, presentations, and innovation-based tasks.
 
 Through the journey of Explore → Practice → Create → Perform, students learn to think creatively, transform ideas into action, and confidently share their creations with others.
 
@@ -378,11 +585,12 @@ Creative thinking empowers students to become problem-solvers, innovators, and l
     date: "May 25, 2026",
     readTime: "6 min read",
     excerpt: "Explore how theatre-based learning builds confidence, emotional intelligence, voice modulation, and teamwork in school students.",
+    summary: "Theatre in education uses role-play and performance to build confidence, self-expression, empathy, emotional intelligence and teamwork in students.",
     content: `Theatre is not just about performing on a stage; it is a powerful learning experience that helps students develop confidence, creativity, communication, and emotional understanding.
 
 When drama is integrated into education, students actively participate in the learning process by expressing ideas, exploring perspectives, and working together towards a common goal.
 
-At Happyminds, Theatre-Based Learning is used as a tool to help students discover their voice, overcome hesitation, and develop essential life skills through meaningful experiences.
+At HappyMinds, Theatre-Based Learning is used as a tool to help students discover their voice, overcome hesitation, and develop essential life skills through meaningful experiences.
 
 ### 1. Building Confidence and Self-Expression
 
@@ -423,9 +631,9 @@ Through this collaborative process, students learn to:
 
 These experiences strengthen leadership, cooperation, and communication skills.
 
-### How Happyminds Uses Theatre-Based Learning
+### How HappyMinds Uses Theatre-Based Learning
 
-Happyminds integrates theatre as an experiential learning method where students explore literature, storytelling, expression, and performance.
+HappyMinds integrates theatre as an experiential learning method where students explore literature, storytelling, expression, and performance.
 
 Through the process of Explore → Practice → Create → Perform, students transform ideas into performances while developing confidence, creativity, and communication skills.
 
@@ -443,6 +651,7 @@ Theatre in Education is not only about creating performers; it is about nurturin
     date: "May 20, 2026",
     readTime: "5 min read",
     excerpt: "Emotional intelligence (EQ) is as important as IQ. Discover how activity-based learning helps students manage emotions and build relationships.",
+    summary: "Activity-based learning develops emotional intelligence by helping students reflect on their feelings, manage relationships through teamwork, and practise self-regulation.",
     content: `Academic success is only one part of a child's development. Emotional intelligence (EQ)—the ability to recognize, understand, and manage emotions—is equally critical for long-term well-being.
 
 Activity-based learning offers an effective way to develop emotional intelligence in students.
@@ -469,11 +678,12 @@ Structured games with specific rules teach self-discipline and emotional control
     date: "May 15, 2026",
     readTime: "4 min read",
     excerpt: "Discover practical strategies and classroom techniques to help children manage stage fright and speak with confidence.",
+    summary: "Children overcome public speaking anxiety by starting with small speaking steps, preparing mind and body before they speak, and focusing on expression rather than perfection.",
     content: `For many students, standing in front of an audience and expressing their thoughts can feel challenging. Fear of making mistakes, hesitation, and lack of confidence may prevent children from sharing their ideas openly.
 
 However, public speaking is not an inborn talent; it is a skill that can be developed through regular practice, encouragement, and the right learning environment.
 
-At Happyminds, communication development focuses on helping students overcome stage fear, express their ideas confidently, and develop the ability to communicate effectively in real-life situations.
+At HappyMinds, communication development focuses on helping students overcome stage fear, express their ideas confidently, and develop the ability to communicate effectively in real-life situations.
 
 ### Creating Confidence Through Small Steps
 
@@ -507,9 +717,9 @@ Many students fear public speaking because they worry about making mistakes. Enc
 
 Every presentation is an opportunity to learn, improve, and grow. Mistakes become valuable steps in building communication skills.
 
-### How Happyminds Develops Communication Skills
+### How HappyMinds Develops Communication Skills
 
-Happyminds builds public speaking confidence through storytelling, presentations, debates, theatre-based learning, group discussions, and interactive activities.
+HappyMinds builds public speaking confidence through storytelling, presentations, debates, theatre-based learning, group discussions, and interactive activities.
 
 Through the process of Explore → Practice → Create → Perform, students gradually develop confidence, clarity, creativity, and the ability to express themselves effectively.
 
@@ -527,11 +737,12 @@ Public speaking is a skill that grows with practice and encouragement. By creati
     date: "May 10, 2026",
     readTime: "5 min read",
     excerpt: "Explore why modern education must shift from rote memorisation to active critical thinking, independent analysis, and problem-solving.",
+    summary: "Memorisation helps students recall facts, while critical thinking helps them analyse, question and apply what they know. Modern classrooms need to move beyond rote learning towards thinking-based activities.",
     content: `For many years, academic success was often associated with a student’s ability to remember and reproduce information. While knowledge and memory are important foundations of learning, education today must go beyond memorisation.
 
 In a rapidly changing world, students need the ability to question, analyse, create solutions, and apply their knowledge in real-life situations. Critical thinking has become an essential skill that helps students become independent learners and effective problem-solvers.
 
-At Happyminds, learning focuses on helping students move from simply receiving information to actively exploring, understanding, and applying knowledge.
+At HappyMinds, learning focuses on helping students move from simply receiving information to actively exploring, understanding, and applying knowledge.
 
 ### Moving Beyond Rote Learning
 
@@ -572,9 +783,9 @@ Effective approaches include:
 
 When classrooms encourage curiosity and exploration, students develop confidence in their ability to think independently.
 
-### How Happyminds Develops Critical Thinking
+### How HappyMinds Develops Critical Thinking
 
-Happyminds promotes critical thinking through experiential learning activities, discussions, storytelling, projects, presentations, and problem-solving tasks.
+HappyMinds promotes critical thinking through experiential learning activities, discussions, storytelling, projects, presentations, and problem-solving tasks.
 
 Through the learning process of Explore → Practice → Create → Perform, students learn to understand concepts deeply, apply knowledge creatively, and communicate their ideas effectively.
 
@@ -592,11 +803,12 @@ The goal of modern education is not only to help students remember information b
     date: "May 05, 2026",
     readTime: "5 min read",
     excerpt: "Discover practical strategies for parents to set healthy digital boundaries, lead by example, and encourage meaningful offline activities.",
+    summary: "Healthy screen-time rules combine clear boundaries, parents who model good habits, and appealing offline activities, so that children learn a balanced relationship with technology.",
     content: `Smartphones, tablets, and computers have become an important part of everyday life. They provide access to education, communication, entertainment, and information. However, excessive and unbalanced screen use can affect physical health, sleep quality, concentration, and social interaction.
 
 The goal is not to completely remove technology from children's lives, but to help them develop a healthy and balanced relationship with it.
 
-At Happyminds, we believe that children learn best when technology is used purposefully while also making time for creativity, physical activity, social interaction, and real-world experiences.
+At HappyMinds, we believe that children learn best when technology is used purposefully while also making time for creativity, physical activity, social interaction, and real-world experiences.
 
 ### Establishing Healthy Screen Boundaries
 
@@ -651,9 +863,9 @@ Parents can help children develop healthy habits by encouraging them to:
 * Balance online activities with physical and social activities.
 * Become aware of how excessive screen use can affect their daily routine.
 
-### How Happyminds Encourages Balanced Learning
+### How HappyMinds Encourages Balanced Learning
 
-At Happyminds, learning goes beyond screens and digital content. Children are encouraged to explore, interact, create, communicate, and learn through meaningful experiences.
+At HappyMinds, learning goes beyond screens and digital content. Children are encouraged to explore, interact, create, communicate, and learn through meaningful experiences.
 
 Through activities based on the learning process of **Explore → Practice → Create → Perform**, students develop important skills while maintaining a healthy balance between technology, creativity, physical activity, and real-world interaction.
 
@@ -673,11 +885,12 @@ By setting healthy boundaries and encouraging balanced habits, parents and educa
     date: "May 01, 2026",
     readTime: "5 min read",
     excerpt: "Discover how Socratic questioning fosters analytical thinking in STEM and deepens interpretation in the Arts to create active, thinking-based classrooms.",
+    summary: "Socratic questioning works because it asks students to explain and test their thinking. In STEM it strengthens analysis, and in the arts it deepens interpretation.",
     content: `Socratic questioning is a teaching approach that uses thoughtful, open-ended questions to encourage students to think deeply about ideas and concepts. Rather than simply providing answers, teachers guide students to analyse information, question assumptions, explore different perspectives, and arrive at their own conclusions.
 
 This approach can be valuable across different subjects. Whether students are solving a mathematical problem, conducting a scientific investigation, analysing a historical event, or interpreting a piece of art, asking the right questions can make learning more active and meaningful.
 
-At Happyminds, we believe that meaningful learning happens when students are encouraged not only to find answers but also to ask questions, explore possibilities, and understand the reasoning behind their ideas.
+At HappyMinds, we believe that meaningful learning happens when students are encouraged not only to find answers but also to ask questions, explore possibilities, and understand the reasoning behind their ideas.
 
 ### Stimulating Analytical Thinking in STEM
 
@@ -741,9 +954,9 @@ The teacher's role becomes that of a guide who helps students explore their thin
 
 Over time, students can become more confident in asking questions of their own and examining their assumptions.
 
-### How Happyminds Encourages Inquiry and Critical Thinking
+### How HappyMinds Encourages Inquiry and Critical Thinking
 
-At Happyminds, students are encouraged to participate actively in the learning process through discussions, storytelling, activities, projects, problem-solving challenges, and creative exploration.
+At HappyMinds, students are encouraged to participate actively in the learning process through discussions, storytelling, activities, projects, problem-solving challenges, and creative exploration.
 
 By asking questions, exploring possibilities, and reflecting on their experiences, students develop important skills such as critical thinking, communication, creativity, and confidence.
 
@@ -765,11 +978,12 @@ By creating classrooms where meaningful questions are encouraged, educators can 
     date: "April 28, 2026",
     readTime: "6 min read",
     excerpt: "Discover how NEP 2020's focus on experiential learning is shifting Indian classrooms from rote memorisation to active, project-based exploration.",
+    summary: "Experiential learning means learning by doing and then reflecting on it. NEP 2020 encourages this shift from rote learning to activities, projects and broader assessment in Indian classrooms.",
     content: `The National Education Policy (NEP) 2020 presents a progressive vision for education in India. One of its important focuses is moving beyond rote memorisation and encouraging learning that is more practical, engaging, and connected to real-life experiences.
 
 Experiential learning allows students to learn by doing, reflecting, understanding, and applying their knowledge. Instead of simply remembering information, students actively participate in the learning process and develop a deeper understanding of concepts.
 
-At Happyminds, we believe that meaningful learning happens when children are given opportunities to explore, practise, create, and apply what they learn.
+At HappyMinds, we believe that meaningful learning happens when children are given opportunities to explore, practise, create, and apply what they learn.
 
 ### Understanding Experiential Learning
 
@@ -843,9 +1057,9 @@ Students, in turn, take a more active role in their learning. They learn to ask 
 
 This approach can help develop important skills such as critical thinking, creativity, communication, collaboration, and adaptability.
 
-### How Happyminds Supports Experiential Learning
+### How HappyMinds Supports Experiential Learning
 
-At Happyminds, learning goes beyond simply receiving information. Children are encouraged to actively participate through activities, storytelling, discussions, projects, presentations, creative tasks, and problem-solving experiences.
+At HappyMinds, learning goes beyond simply receiving information. Children are encouraged to actively participate through activities, storytelling, discussions, projects, presentations, creative tasks, and problem-solving experiences.
 
 Through the learning process of **Explore → Practice → Create → Perform**, students move from understanding an idea to applying it in meaningful ways.
 
@@ -867,11 +1081,12 @@ By creating more opportunities for hands-on experiences, reflection, collaborati
     date: "April 25, 2026",
     readTime: "4 min read",
     excerpt: "Discover how storytelling, cooperative challenges, and active listening build empathy and respect for diverse viewpoints in children.",
+    summary: "Children build empathy by exploring different perspectives in stories, solving problems in groups, listening actively and learning to respect differences.",
     content: `Empathy is the ability to understand and recognise the feelings, experiences, and perspectives of others. It plays an important role in building positive relationships, encouraging mutual respect, and creating stronger communities.
 
 While some children may naturally show empathy, it is also a skill that can be developed through meaningful experiences, conversations, storytelling, and collaboration.
 
-At Happyminds, we believe that helping children understand different perspectives is an important part of developing confident, compassionate, and socially aware individuals.
+At HappyMinds, we believe that helping children understand different perspectives is an important part of developing confident, compassionate, and socially aware individuals.
 
 ### Understanding Different Perspectives Through Storytelling
 
@@ -929,9 +1144,9 @@ Parents and educators can encourage children to:
 
 When children learn to approach differences with curiosity and respect, they can develop stronger and more meaningful relationships.
 
-### How Happyminds Builds Empathy and Understanding
+### How HappyMinds Builds Empathy and Understanding
 
-At Happyminds, children are encouraged to learn through interaction, reflection, storytelling, collaboration, and meaningful conversations.
+At HappyMinds, children are encouraged to learn through interaction, reflection, storytelling, collaboration, and meaningful conversations.
 
 Through group activities, discussions, storytelling, role-playing, presentations, and problem-solving experiences, students have opportunities to express their ideas while also listening to and understanding others.
 
@@ -953,11 +1168,12 @@ When children learn to see the world from different perspectives, they become be
     date: "April 20, 2026",
     readTime: "5 min read",
     excerpt: "Discover positive classroom management strategies focused on collaborative rule setting, positive reinforcement, and logical consequences.",
+    summary: "Alternatives to punishment include creating class rules together, reinforcing positive behaviour, addressing problems respectfully and using logical consequences that build self-discipline.",
     content: `Traditional discipline methods often rely on punishment to control student behaviour. While punishment may temporarily stop a disruption, it does not always help students understand the reason behind their behaviour or learn how to respond differently in the future.
 
 Modern classroom management focuses on creating a positive learning environment where students understand expectations, take responsibility for their actions, and develop self-discipline.
 
-At Happyminds, we believe that effective learning environments are built on respect, communication, understanding, and opportunities for students to grow from their experiences.
+At HappyMinds, we believe that effective learning environments are built on respect, communication, understanding, and opportunities for students to grow from their experiences.
 
 ### Creating Rules Together
 
@@ -1028,9 +1244,9 @@ Students can develop self-discipline when they are encouraged to:
 
 These skills can help students make better decisions not only in the classroom but also in their everyday lives.
 
-### How Happyminds Encourages Positive Learning Environments
+### How HappyMinds Encourages Positive Learning Environments
 
-At Happyminds, children are encouraged to learn through meaningful interaction, reflection, collaboration, and participation. A positive learning environment allows students to feel respected while also understanding the importance of responsibility and mutual respect.
+At HappyMinds, children are encouraged to learn through meaningful interaction, reflection, collaboration, and participation. A positive learning environment allows students to feel respected while also understanding the importance of responsibility and mutual respect.
 
 Through discussions, activities, storytelling, collaborative projects, and reflection exercises, students can develop communication, emotional awareness, problem-solving, and interpersonal skills.
 
@@ -1052,6 +1268,7 @@ By moving beyond punitive discipline and focusing on collaboration, positive rei
     date: "April 15, 2026",
     readTime: "5 min read",
     excerpt: "Why employers value collaboration, communication, and adaptability, and how schools can prepare students for the future.",
+    summary: "Soft skills such as collaboration, communication and adaptability matter for careers because employers value them alongside knowledge. Schools can develop them through regular practice.",
     content: `Technical skills and academic credentials open doors, but soft skills—such as communication, teamwork, and adaptability—are what help professionals succeed in the workplace.
 
 As industries evolve, the demand for strong interpersonal skills is increasing. Here is how schools can prepare students for career success.
@@ -1080,11 +1297,12 @@ Preparing students with interpersonal skills supports their long-term profession
     date: "April 10, 2026",
     readTime: "4 min read",
     excerpt: "Learn how structured dialogue circles, clear group norms, and active listening prompts foster empathy and confidence among students.",
+    summary: "A safe peer dialogue group needs clear group norms, thoughtful discussion prompts, active listening, mutual respect and a consistent routine.",
     content: `Students need opportunities to share their thoughts, express their ideas, and listen to different perspectives in a supportive environment. Structured peer-to-peer dialogue groups can provide a safe space where students feel heard, respected, and encouraged to communicate openly.
 
 When properly guided, these discussions can help students develop self-confidence, empathy, communication skills, and mutual respect.
 
-At Happyminds, we believe that meaningful learning also happens through conversation, reflection, and shared experiences.
+At HappyMinds, we believe that meaningful learning also happens through conversation, reflection, and shared experiences.
 
 ### Establishing Clear Group Norms
 
@@ -1149,9 +1367,9 @@ The role of the facilitator is to guide the discussion, ensure that group norms 
 
 A well-structured dialogue space allows students to gradually build confidence and become more comfortable expressing their ideas.
 
-### How Happyminds Encourages Meaningful Dialogue
+### How HappyMinds Encourages Meaningful Dialogue
 
-At Happyminds, students are encouraged to learn not only through instruction but also through interaction, reflection, collaboration, and communication.
+At HappyMinds, students are encouraged to learn not only through instruction but also through interaction, reflection, collaboration, and communication.
 
 Through discussions, storytelling, group activities, presentations, and experiential learning, students have opportunities to share their ideas, listen to others, and develop confidence in expressing themselves.
 
@@ -1173,11 +1391,12 @@ By encouraging respectful conversations and meaningful connections, schools can 
     date: "April 05, 2026",
     readTime: "5 min read",
     excerpt: "Discover how lighting, flexible furniture, acoustics, and collaborative layouts transform school environments to support student focus and creativity.",
+    summary: "School space design affects focus through natural light, ventilation, flexible furniture and noise control. Well-planned spaces also support collaboration and creativity.",
     content: `The environment in which students learn plays an important role in their ability to focus, collaborate, and think creatively. While traditional classrooms were often designed with rows of fixed desks facing a teacher, modern learning requires spaces that can adapt to different teaching methods and learning experiences.
 
 A well-designed school environment can support concentration, communication, creativity, and active participation.
 
-At Happyminds, we believe that learning is influenced not only by what students learn, but also by the environment in which they explore, interact, and express their ideas.
+At HappyMinds, we believe that learning is influenced not only by what students learn, but also by the environment in which they explore, interact, and express their ideas.
 
 ### The Importance of Natural Light and Ventilation
 
@@ -1246,9 +1465,9 @@ Creative learning spaces can include:
 
 When students feel comfortable in their environment, they may be more willing to ask questions, share ideas, and explore new possibilities.
 
-### How Happyminds Creates Meaningful Learning Experiences
+### How HappyMinds Creates Meaningful Learning Experiences
 
-At Happyminds, learning focuses on creating opportunities for children to explore, interact, think, and express themselves. Learning experiences go beyond traditional classroom instruction and encourage active participation through discussions, activities, projects, storytelling, presentations, and creative tasks.
+At HappyMinds, learning focuses on creating opportunities for children to explore, interact, think, and express themselves. Learning experiences go beyond traditional classroom instruction and encourage active participation through discussions, activities, projects, storytelling, presentations, and creative tasks.
 
 Through the learning process of **Explore → Practice → Create → Perform**, students are encouraged to understand concepts, apply their knowledge, develop creative ideas, and confidently communicate what they have learned.
 
@@ -1268,11 +1487,12 @@ By designing spaces that encourage exploration, communication, and creativity, s
     date: "April 01, 2026",
     readTime: "4 min read",
     excerpt: "Discover practical positive parenting strategies to praise effort, reframe mistakes as learning opportunities, and build resilience in children.",
+    summary: "Parents nurture a growth mindset by praising effort, treating mistakes as learning opportunities, encouraging challenges and keeping home a supportive place to learn.",
     content: `A growth mindset is the belief that abilities and skills can be developed through effort, practice, learning, and persistence. Developing this mindset can help children become more confident, resilient, and willing to face challenges.
 
 Parents play an important role in shaping how children respond to success, failure, and difficult situations. By changing the way they praise, guide, and support their children, parents can help them develop a positive attitude towards learning and personal growth.
 
-At Happyminds, we believe that every child has the potential to grow when they are encouraged to explore, learn from experiences, and develop confidence in their abilities.
+At HappyMinds, we believe that every child has the potential to grow when they are encouraged to explore, learn from experiences, and develop confidence in their abilities.
 
 ### Praise Effort and the Learning Process
 
@@ -1332,9 +1552,9 @@ Parents can encourage this by:
 
 Children are more likely to develop confidence when they know that their efforts are valued and that mistakes are part of the journey.
 
-### How Happyminds Supports a Growth Mindset
+### How HappyMinds Supports a Growth Mindset
 
-At Happyminds, children are encouraged to move beyond simply finding the right answer. Learning experiences focus on exploration, practice, creativity, communication, and continuous improvement.
+At HappyMinds, children are encouraged to move beyond simply finding the right answer. Learning experiences focus on exploration, practice, creativity, communication, and continuous improvement.
 
 Through the learning process of **Explore → Practice → Create → Perform**, students learn to approach challenges with curiosity and confidence. They are encouraged to experiment, learn from mistakes, improve their skills, and express their ideas.
 
@@ -1346,7 +1566,7 @@ Developing a growth mindset begins with helping children understand that abiliti
 
 By praising the learning process, treating mistakes as opportunities, and encouraging children to take on new challenges, parents can help nurture confident and resilient learners.
 
-Together with Happyminds, parents can create an environment where children feel encouraged to **learn, grow, explore, and believe in their potential**.`,
+Together with HappyMinds, parents can create an environment where children feel encouraged to **learn, grow, explore, and believe in their potential**.`,
     tags: ["Parenting", "Growth Mindset", "Resilience", "Encouragement"],
     image: "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80"
   }

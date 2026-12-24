@@ -52,16 +52,16 @@ export default function ProgramsClient({ programs }: { programs: Program[] }) {
       {/* Header */}
       <motion.section 
         className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
+        initial={{ y: 20 }}
+        animate={{ y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
         <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
           Curriculum Overview
         </span>
-        <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
-          Our Programs
-        </h2>
+        <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
+          School Enrichment & Life Skills Programs
+        </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
           From weekly classroom speaking circles to professional teacher development modules, explore our full spectrum of educational services.
         </p>
@@ -122,9 +122,9 @@ export default function ProgramsClient({ programs }: { programs: Program[] }) {
                   </div>
 
                   {/* Title & Description */}
-                  <h3 className="text-base md:text-lg font-bold text-slate-950 group-hover:text-primary transition-colors">
+                  <h2 className="text-base md:text-lg font-bold text-slate-950 group-hover:text-primary transition-colors">
                     {prog.title}
-                  </h3>
+                  </h2>
                   <p className="text-xs text-slate-500 leading-relaxed">
                     {prog.shortDescription}
                   </p>

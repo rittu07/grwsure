@@ -52,10 +52,11 @@ export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps)
           <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
             {program.grades}
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight font-poppins">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight font-poppins">
             {program.title}
-          </h2>
-          <p className="text-sm md:text-base text-slate-600 leading-relaxed">
+          </h1>
+          <p className="text-base md:text-lg font-semibold text-primary-dark">{program.tagline}</p>
+          <p className="text-sm md:text-base text-slate-600 leading-relaxed whitespace-pre-line">
             {program.longDescription}
           </p>
 
@@ -88,7 +89,7 @@ export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps)
         {/* Sidebar Action card */}
         <div className="lg:col-span-4 bg-slate-50 p-6 rounded-3xl border border-slate-100 space-y-5">
           <div className="space-y-1">
-            <h4 className="font-bold text-slate-900 text-sm md:text-base">Implement in Your Campus</h4>
+            <h2 className="font-bold text-slate-900 text-sm md:text-base">Implement in Your Campus</h2>
             <p className="text-[11px] text-slate-400 leading-relaxed">
               Contact us to receive syllabus books, schedules, and custom school quotes.
             </p>
@@ -116,7 +117,7 @@ export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps)
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-10">
         {/* Features Card */}
         <div className="bg-slate-50/50 p-8 rounded-3xl border border-slate-100 space-y-4">
-          <h3 className="text-lg font-bold text-slate-900">Program Features</h3>
+          <h2 className="text-lg font-bold text-slate-900">Program Features</h2>
           <ul className="space-y-3.5 text-xs md:text-sm text-slate-600">
             {program.features.map((feat, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
@@ -129,7 +130,7 @@ export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps)
 
         {/* Outcomes Card */}
         <div className="bg-slate-50/50 p-8 rounded-3xl border border-slate-100 space-y-4">
-          <h3 className="text-lg font-bold text-slate-900">Learning Outcomes</h3>
+          <h2 className="text-lg font-bold text-slate-900">Learning Outcomes</h2>
           <ul className="space-y-3.5 text-xs md:text-sm text-slate-600">
             {program.outcomes.map((out, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
@@ -144,7 +145,7 @@ export default function ProgramDetailsPage({ program }: ProgramDetailsPageProps)
       {/* 4. Curriculum Modules Accordion */}
       <section className="space-y-6">
         <div className="text-left space-y-1">
-          <h3 className="text-xl md:text-2xl font-bold text-slate-900 font-poppins">Curriculum Blueprint</h3>
+          <h2 className="text-xl md:text-2xl font-bold text-slate-900 font-poppins">Curriculum Blueprint</h2>
           <p className="text-xs text-slate-400">Step-by-step modular progression designed for classroom learning.</p>
         </div>
 

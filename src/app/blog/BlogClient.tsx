@@ -40,9 +40,9 @@ export default function BlogClient({ blogPosts }: { blogPosts: BlogPost[] }) {
         <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
           Pedagogical Insights
         </span>
-        <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
-          HappyMinds Blog
-        </h2>
+        <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
+          Communication, Reading & Parenting Blog
+        </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
           Read articles on student public speaking confidence, reading club techniques, positive parenting, and modern active-learning school designs.
         </p>
@@ -97,7 +97,7 @@ export default function BlogClient({ blogPosts }: { blogPosts: BlogPost[] }) {
               >
                 <Link href={`/blog/${post.slug}`} className="block overflow-hidden aspect-video bg-slate-50 relative">
                   {post.image ? (
-                    <img
+                    <img loading="lazy"
                       src={post.image}
                       alt={post.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -121,9 +121,9 @@ export default function BlogClient({ blogPosts }: { blogPosts: BlogPost[] }) {
                     </div>
 
                     <Link href={`/blog/${post.slug}`}>
-                      <h3 className="text-base font-extrabold text-slate-950 group-hover:text-primary transition-colors leading-snug">
+                      <h2 className="text-base font-extrabold text-slate-950 group-hover:text-primary transition-colors leading-snug">
                         {post.title}
-                      </h3>
+                      </h2>
                     </Link>
                     
                     <p className="text-xs text-slate-500 leading-relaxed line-clamp-3">

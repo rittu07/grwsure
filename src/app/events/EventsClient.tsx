@@ -75,9 +75,9 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
         <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1 rounded-full">
           School Schedules
         </span>
-        <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
+        <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight font-poppins">
           Upcoming & Past Events
-        </h2>
+        </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
           Sign up for upcoming public speaking bootcamps and teacher seminars, or browse pictures from past literacy festivals.
         </p>
@@ -91,7 +91,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
               <Calendar size={32} />
             </div>
             <div className="space-y-2 max-w-md mx-auto">
-              <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">No Events Currently Scheduled</h3>
+              <h2 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">No Events Currently Scheduled</h2>
               <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
                 We are currently scheduling our upcoming school bootcamps, workshops, and student festivals. Please check back soon or contact us to arrange a program at your school campus.
               </p>
@@ -103,7 +103,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
           {/* Upcoming Events */}
           <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div className="text-left mb-8 space-y-1">
-              <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Upcoming Events</h3>
+              <h2 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Upcoming Events</h2>
               <p className="text-xs text-slate-400">Register participants online to secure entry passes.</p>
             </div>
 
@@ -120,7 +120,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
                       <span className="text-[9px] font-bold text-primary uppercase bg-primary/10 px-2 py-0.5 rounded inline-block">
                         {event.category}
                       </span>
-                      <h4 className="text-base font-extrabold text-slate-950 leading-snug">{event.title}</h4>
+                      <h3 className="text-base font-extrabold text-slate-950 leading-snug">{event.title}</h3>
                       <p className="text-xs text-slate-500 leading-relaxed">{event.description}</p>
                       
                       {/* Meta details */}
@@ -158,7 +158,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
             <section className="bg-slate-50 py-16 w-full">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-left mb-10 space-y-1">
-                  <h3 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Past Gatherings</h3>
+                  <h2 className="text-xl md:text-2xl font-bold text-slate-950 font-poppins">Past Gatherings</h2>
                   <p className="text-xs text-slate-500">Successful programs completed across Southern districts.</p>
                 </div>
 
@@ -174,7 +174,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
                       <div className="space-y-3 flex-grow text-left">
                         <div className="space-y-1">
                           <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">{event.category} • Completed</span>
-                          <h4 className="text-sm md:text-base font-bold text-slate-950 leading-snug">{event.title}</h4>
+                          <h3 className="text-sm md:text-base font-bold text-slate-950 leading-snug">{event.title}</h3>
                           <p className="text-xs text-slate-500 leading-relaxed">{event.description}</p>
                         </div>
                         <div className="flex flex-wrap gap-x-4 gap-y-1 pt-2 text-[10px] text-slate-400">
@@ -209,7 +209,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
                 <div className="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto">
                   <CheckCircle2 size={32} />
                 </div>
-                <h4 className="text-xl font-bold text-slate-950">Registration Confirmed!</h4>
+                <h3 className="text-xl font-bold text-slate-950">Registration Confirmed!</h3>
                 <p className="text-xs text-slate-500 leading-relaxed max-w-xs mx-auto">
                   Congratulations! Entry passes for **{selectedEvent.title}** have been sent to your phone and email.
                 </p>
@@ -226,7 +226,7 @@ export default function EventsClient({ events }: { events: EventItem[] }) {
                   <span className="text-[9px] font-bold text-primary uppercase bg-primary/10 px-2 py-0.5 rounded">
                     {selectedEvent.category} Registration
                   </span>
-                  <h3 className="text-lg font-bold text-slate-950 mt-2">Sign Up Participant</h3>
+                  <h2 className="text-lg font-bold text-slate-950 mt-2">Sign Up Participant</h2>
                   <p className="text-[10px] text-slate-400 mt-0.5">{selectedEvent.title}</p>
                 </div>
 

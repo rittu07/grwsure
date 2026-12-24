@@ -5,6 +5,23 @@ import Link from "next/link";
 import { Mail, Phone, MapPin, Send, CheckCircle2, Loader2, ArrowRight } from "lucide-react";
 import { openProposalModal } from "@/utils/modal";
 
+// Listed here rather than imported so the full program data stays out of the client bundle.
+const programLinks = [
+  { name: "ChatCircle Speaking Program", href: "/programs/chatcircle" },
+  { name: "Public Speaking", href: "/programs/public-speaking-academy" },
+  { name: "Story Carpet", href: "/programs/story-carpet" },
+  { name: "Reading Club", href: "/programs/reading-club" },
+  { name: "Creative Writing", href: "/programs/creative-writing-studio" },
+  { name: "Theatre Classroom", href: "/programs/theatre-communication" },
+  { name: "Student Workshops", href: "/programs/student-workshops" },
+  { name: "Teacher Training", href: "/programs/teacher-workshops" },
+  { name: "Parent Workshops", href: "/programs/parent-workshops" },
+  { name: "Inter-School Competitions", href: "/programs/inter-school-competition" },
+  { name: "School Design Consultancy", href: "/programs/school-design-consultancy" },
+  { name: "Our Trainers", href: "/team" },
+  { name: "Testimonials", href: "/testimonials" },
+];
+
 export default function Footer() {
   const [email, setEmail] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -35,7 +52,7 @@ export default function Footer() {
           {/* Column 1: Organization Intro */}
           <div className="space-y-4">
             <div className="flex items-center">
-              <img src="/logo.jpeg" className="h-14 w-auto object-contain rounded-xl bg-white p-1.5" alt="HappyMinds IN" />
+              <img loading="lazy" src="/logo.jpeg" className="h-14 w-auto object-contain rounded-xl bg-white p-1.5" alt="HappyMinds IN" />
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
               An initiative of Grwsure focusing on building communication, critical thinking, creative expression, and student leadership through activity-based learning.
@@ -48,7 +65,7 @@ export default function Footer() {
 
           {/* Column 2: Quick Links */}
           <div>
-            <h4 className="text-white font-bold text-sm tracking-wider uppercase mb-5">Quick Links</h4>
+            <h3 className="text-white font-bold text-sm tracking-wider uppercase mb-5">Quick Links</h3>
             <ul className="space-y-3 text-xs">
               <li>
                 <Link href="/" className="hover:text-primary transition-colors flex items-center gap-1.5 group">
@@ -91,7 +108,7 @@ export default function Footer() {
 
           {/* Column 3: Contact & Address */}
           <div className="space-y-4">
-            <h4 className="text-white font-bold text-sm tracking-wider uppercase mb-5">Contact Details</h4>
+            <h3 className="text-white font-bold text-sm tracking-wider uppercase mb-5">Contact Details</h3>
             <div className="space-y-3.5 text-xs">
               <div className="flex items-start gap-2.5">
                 <MapPin size={16} className="text-primary shrink-0 mt-0.5" />
@@ -104,8 +121,8 @@ export default function Footer() {
               <div className="flex items-center gap-2.5">
                 <Phone size={16} className="text-primary shrink-0" />
                 <div className="flex flex-col text-slate-400">
-                  <span>+91 63801 11799</span>
-                  <span>+91 79029 98534</span>
+                  <a href="tel:+916380111799" className="hover:text-primary transition-colors">+91 63801 11799</a>
+                  <a href="tel:+917902998534" className="hover:text-primary transition-colors">+91 79029 98534</a>
                 </div>
               </div>
               <div className="flex items-center gap-2.5">
@@ -119,7 +136,7 @@ export default function Footer() {
 
           {/* Column 4: Newsletter */}
           <div className="space-y-4">
-            <h4 className="text-white font-bold text-sm tracking-wider uppercase mb-5">Newsletter</h4>
+            <h3 className="text-white font-bold text-sm tracking-wider uppercase mb-5">Newsletter</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
               Stay updated with pedagogical insights, storytelling resources, and program launches in Kanyakumari.
             </p>
@@ -159,8 +176,21 @@ export default function Footer() {
 
         </div>
 
+        {/* Program links */}
+        <nav aria-label="Programs" className="mt-12 pt-8 border-t border-slate-900">
+          <ul className="flex flex-wrap gap-x-5 gap-y-3 text-xs text-slate-400">
+            {programLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="hover:text-primary transition-colors">
+                  {link.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         {/* Bottom Bar */}
-        <div className="mt-16 pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="mt-8 pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
             © {new Date().getFullYear()} HappyMinds IN. All rights reserved.
           </div>
@@ -172,7 +202,7 @@ export default function Footer() {
               Office Map
             </Link>
             <Link href="/locations/kanyakumari" className="hover:text-slate-300">
-              Kanyakumari Local
+              Programs in Kanyakumari
             </Link>
           </div>
         </div>

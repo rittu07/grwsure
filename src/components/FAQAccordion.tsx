@@ -48,9 +48,9 @@ export default function FAQAccordion({
       />
 
       <div className="text-center mb-8">
-        <h3 className="text-2xl md:text-3xl font-extrabold text-slate-900 leading-tight">
+        <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 leading-tight">
           {title}
-        </h3>
+        </h2>
         <p className="text-xs md:text-sm text-slate-500 mt-2">
           {subtitle}
         </p>

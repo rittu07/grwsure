@@ -1,6 +1,12 @@
 export interface Program {
   slug: string;
   title: string;
+  /** Page title and meta description shown in search results. */
+  seoTitle: string;
+  seoDescription: string;
+  /** Plain-language line under the H1 saying what the program is. */
+  tagline: string;
+  relatedPosts: string[];
   shortDescription: string;
   longDescription: string;
   grades: string;
@@ -17,6 +23,10 @@ export const programsData: Program[] = [
   {
     slug: "chatcircle",
     title: "HappyMinds ChatCircle",
+    seoTitle: "ChatCircle: Speaking & Listening Program",
+    seoDescription: "Weekly communication program for Grades 4–8. Speaking circles, JAM sessions, active listening and debate that build spoken English confidence in school.",
+    tagline: "Spoken English and communication skills program for Grades 4–8",
+    relatedPosts: ["creating-safe-spaces-dialogue", "why-communication-skills-matter", "english-speaking-activities-for-students"],
     shortDescription: "An interactive communication program where students develop speaking confidence, active listening, vocabulary, critical thinking, and discussion skills through structured classroom conversations.",
     longDescription: "HappyMinds ChatCircle is our flagship student dialogue initiative designed specifically for students in grades 4 to 8. Through peer-to-peer sharing circles, impromptu speaking games, and critical listening exercises, we strip away the fear of public speaking and replace it with natural, confident self-expression. ChatCircle is not about grammar drills; it is an active lab where students share thoughts, question assumptions, and present ideas with poise.",
     grades: "Grades 4 - 8",
@@ -49,6 +59,10 @@ export const programsData: Program[] = [
   {
     slug: "story-carpet",
     title: "Story Carpet",
+    seoTitle: "Storytelling Program for Schools",
+    seoDescription: "Story Carpet teaches Grades 1–8 storytelling, voice modulation, body language and stage confidence through theatre-based classroom sessions.",
+    tagline: "Storytelling and stage confidence program for Grades 1–8",
+    relatedPosts: ["how-storytelling-builds-confidence", "the-power-of-drama-theatre", "building-empathy-diverse-viewpoints"],
     shortDescription: "A theatre-inspired storytelling program that develops imagination, public speaking, creative thinking, expressive reading, and stage confidence through stories and role-play.",
     longDescription: "Story Carpet is HappyMinds’ signature storytelling and theatre-based learning program designed to develop confident, expressive, and creative communicators. Through stories, voice modulation, body language, role-play, and interactive performance activities, students strengthen their communication skills while building confidence and imagination.\n\nAs part of the HappyMinds curriculum, every student participates in Story Carpet sessions to develop storytelling, presentation, and expressive speaking skills. During the lead-up to school events, annual day celebrations, and competitions, selected students receive advanced performance coaching through intensive workshops conducted by our resource persons. These sessions prepare them to deliver impactful stage performances with confidence and creativity.",
     grades: "Grades 1–8",
@@ -83,6 +97,10 @@ export const programsData: Program[] = [
   {
     slug: "reading-club",
     title: "Reading Club",
+    seoTitle: "Reading Club Program for Schools",
+    seoDescription: "A guided school reading club for Grades 3–8 that builds reading fluency, comprehension, vocabulary and a lasting habit of independent reading.",
+    tagline: "School reading program for fluency, vocabulary and comprehension",
+    relatedPosts: ["how-to-start-a-reading-club-in-school", "benefits-of-reading-clubs", "critical-thinking-vs-memorization"],
     shortDescription: "A guided reading program that strengthens reading fluency, comprehension, vocabulary, and the habit of independent reading through engaging books and discussions.",
     longDescription: "In today’s digital world, developing a consistent reading habit is essential for academic success and lifelong learning. The HappyMinds Reading Club encourages students to become thoughtful, confident, and independent readers through guided reading experiences.\n\nStudents explore age-appropriate fiction, non-fiction, biographies, poems, short stories, and informative texts while learning effective reading strategies such as vocabulary building, comprehension, critical thinking, discussion, and reflective reading. Interactive activities, group discussions, and reading journals help students connect with what they read and express their ideas with confidence.\n\nOur goal is not simply to improve reading ability but to nurture curiosity, a love for books, and lifelong learning habits.",
     grades: "Grades 3–8",
@@ -115,6 +133,10 @@ export const programsData: Program[] = [
   {
     slug: "creative-writing-studio",
     title: "Creative Writing Studio",
+    seoTitle: "Creative Writing Program for Students",
+    seoDescription: "Weekly creative writing classes for Grades 4–8: stories, poetry, journals and speeches, with editing practice and chances to be published.",
+    tagline: "Creative writing classes in school for Grades 4–8",
+    relatedPosts: ["fostering-creative-thinking", "benefits-of-reading-clubs", "how-storytelling-builds-confidence"],
     shortDescription: "Students learn to express their ideas confidently through stories, essays, journals, poetry, speeches, and creative writing challenges.",
     longDescription: "The HappyMinds Creative Writing Studio helps students transform their ideas into meaningful writing through guided practice, creativity, and real-world expression. Students learn to write with clarity, imagination, and confidence while strengthening their language and communication skills.\n\nThrough stories, journals, articles, descriptive writing, poetry, dialogues, speeches, and creative projects, students explore different writing styles and develop their own unique voice. They also learn planning, drafting, editing, proofreading, and peer review as part of the writing process.\n\nSelected student works may be featured in the HappyMinds Student Magazine and other school literary publications, giving young writers an authentic platform to showcase their creativity.",
     grades: "Grades 4–8",
@@ -147,6 +169,10 @@ export const programsData: Program[] = [
   {
     slug: "theatre-communication",
     title: "Theatre Classroom",
+    seoTitle: "Theatre & Drama Program for Schools",
+    seoDescription: "Theatre-based learning for Grades 3–9. Role-play, improvisation and stage work that build communication, teamwork and confidence.",
+    tagline: "Theatre in education program for Grades 3–9",
+    relatedPosts: ["the-power-of-drama-theatre", "overcoming-public-speaking-anxiety", "developing-emotional-intelligence"],
     shortDescription: "Drama, movement, music, and role-play transform learning into an engaging experience while developing communication, teamwork, leadership, and confidence.",
     longDescription: "The HappyMinds Theatre Classroom is a theatre-based learning program that develops communication, confidence, creativity, and collaboration through drama. Students participate in role-play, improvisation, character building, voice training, movement, and stage activities that make learning engaging and meaningful.\n\nRather than training professional actors, the program uses theatre as an educational tool to strengthen self-expression, leadership, teamwork, emotional awareness, and public speaking. Throughout the program, students rehearse and perform scripted or original productions, applying their learning in authentic stage experiences.\n\nSelected students receive advanced coaching for school productions, annual day performances, theatre festivals, and inter-school events.",
     grades: "Grades 3–9",
@@ -178,6 +204,10 @@ export const programsData: Program[] = [
   {
     slug: "public-speaking-academy",
     title: "Public Speaking",
+    seoTitle: "Public Speaking Program for Students",
+    seoDescription: "Public speaking training for Grades 5–10: speech writing, debate, anchoring, voice and body language, with real practice at school events.",
+    tagline: "Public speaking and presentation training for Grades 5–10",
+    relatedPosts: ["overcoming-public-speaking-anxiety", "why-communication-skills-matter", "importance-of-soft-skills-readiness"],
     shortDescription: "Students learn speech delivery, presentation techniques, debates, anchoring, storytelling, and body language to become confident speakers.",
     longDescription: "The HappyMinds Public Speaking program equips students with the confidence and communication skills needed to express their ideas effectively in academic, social, and leadership settings. Through structured activities, interactive presentations, debates, group discussions, speeches, and impromptu speaking exercises, students learn to communicate with clarity, confidence, and purpose.\n\nThe program develops voice projection, pronunciation, body language, audience engagement, presentation skills, and critical thinking while helping students overcome stage fear. Students also gain practical experience by speaking during school assemblies, classroom presentations, competitions, and leadership events.",
     grades: "Grades 5–10",
@@ -210,6 +240,10 @@ export const programsData: Program[] = [
   {
     slug: "student-workshops",
     title: "Student Workshops",
+    seoTitle: "Life Skills & Leadership Workshops",
+    seoDescription: "Half-day and full-day student workshops for Grades 6–12 on leadership, goal setting, study skills, public speaking and emotional well-being.",
+    tagline: "Leadership, soft skills and life skills workshops for Grades 6–12",
+    relatedPosts: ["life-skills-education-in-schools", "leadership-activities-for-students", "importance-of-soft-skills-readiness"],
     shortDescription: "Intensive training bootcamps focused on leadership, goal setting, and digital age emotional well-being.",
     longDescription: "The HappyMinds Student Workshops are interactive, activity-based learning experiences designed to inspire, motivate, and equip students with essential life and leadership skills. Conducted as half-day or full-day sessions, these workshops combine discussions, games, role-plays, team challenges, and reflective activities to create meaningful learning experiences beyond the classroom.\n\nEach workshop focuses on developing communication, leadership, emotional well-being, critical thinking, teamwork, and responsible decision-making, helping students become confident learners and responsible future leaders.",
     grades: "Grades 6–12",
@@ -246,6 +280,10 @@ export const programsData: Program[] = [
   {
     slug: "teacher-workshops",
     title: "Teacher Workshops",
+    seoTitle: "Teacher Training Workshops",
+    seoDescription: "Full-day teacher training on activity-based learning, classroom management, assessment and storytelling, with a participation certificate.",
+    tagline: "Teacher training in activity-based and experiential learning",
+    relatedPosts: ["teacher-development-strategies", "classroom-management-alternatives", "experiential-learning-nep-2020"],
     shortDescription: "Professional development empowering teachers with modern, activity-based pedagogy.",
     longDescription: "The HappyMinds Teacher Workshops are designed to empower educators with innovative teaching strategies, classroom engagement techniques, and student-centered learning practices. Through interactive sessions, teachers explore practical approaches to communication, activity-based learning, classroom management, assessment, and student well-being.\n\nOur workshops encourage educators to create inclusive, engaging, and inspiring classrooms where every student has the opportunity to learn, participate, and succeed.",
     grades: "Educators, Coordinators & School Staff",
@@ -284,6 +322,10 @@ export const programsData: Program[] = [
   {
     slug: "parent-workshops",
     title: "Parent Workshops",
+    seoTitle: "Parenting Workshops for Schools",
+    seoDescription: "Half-day parent workshops on positive parenting, screen time, study routines and raising confident, resilient children. Hosted at your school.",
+    tagline: "Positive parenting and screen-time workshops hosted by schools",
+    relatedPosts: ["screen-time-rules", "positive-parenting-growth-mindset", "parent-involvement-in-education"],
     shortDescription: "Guidance on positive parenting, managing screen time, and supporting student growth.",
     longDescription: "The HappyMinds Parent Workshops help parents become active partners in their child’s learning and overall development. These interactive sessions provide practical guidance on creating a positive home environment that supports communication, emotional well-being, learning, and healthy habits.\n\nOur workshops address the everyday challenges faced by families, including screen time management, positive parenting, study habits, confidence building, emotional resilience, and effective parent-child communication. Through practical strategies and real-life discussions, parents gain the confidence to support their children’s academic and personal growth.",
     grades: "Parents & Guardians",
@@ -320,6 +362,10 @@ export const programsData: Program[] = [
   {
     slug: "school-design-consultancy",
     title: "School Design Consultancy",
+    seoTitle: "School Design Consultancy",
+    seoDescription: "Classroom, library and campus design advice for schools: space audits, flexible layouts, acoustics, lighting and accessibility planning.",
+    tagline: "Classroom, library and learning-space design advice",
+    relatedPosts: ["how-school-space-design-impacts-focus", "fostering-creative-thinking", "experiential-learning-nep-2020"],
     shortDescription: "Creating physically accessible, sustainable, and highly engaging modern learning spaces.",
     longDescription: "The environment is the 'third teacher.' Our School Design Consultancy division advises educational management boards on building spaces that stimulate creativity, focus, and collaboration. From optimizing natural lighting and acoustics to design-planning modern, collaborative libraries, sensory pathways, and interactive corridors, we make sure that school architecture aligns with progressive learning models and meets full physical accessibility standards.",
     grades: "School Promoters & Trustees",
@@ -352,6 +398,10 @@ export const programsData: Program[] = [
   {
     slug: "inter-school-competition",
     title: "Inter-School Competitions",
+    seoTitle: "Inter-School Competitions",
+    seoDescription: "Public speaking, storytelling, theatre, debate and creative writing competitions for Grades 3–12, with certificates for every participant.",
+    tagline: "Public speaking, storytelling and arts contests for Grades 3–12",
+    relatedPosts: ["leadership-activities-for-students", "overcoming-public-speaking-anxiety", "how-storytelling-builds-confidence"],
     shortDescription: "Coordinating dynamic arts, drama, public speaking, and reading festivals that celebrate talent.",
     longDescription: "The HappyMinds Inter-School Competitions provide students with a meaningful platform to showcase their talents, build confidence, and learn through healthy competition. Designed to encourage creativity, collaboration, and personal growth, these events bring together students from different schools in a positive and inspiring environment.\n\nCompetitions are conducted in areas such as public speaking, storytelling, theatre, creative writing, reading, debate, music, and other literary and cultural events, giving students opportunities to demonstrate their skills while learning from their peers. Every event is organised with a focus on participation, encouragement, and excellence, ensuring that each student enjoys a rewarding learning experience.",
     grades: "Grades 3–12",

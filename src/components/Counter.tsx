@@ -9,7 +9,7 @@ interface CounterProps {
 }
 
 export default function Counter({ target, duration = 1500, suffix = "" }: CounterProps) {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(target); // server HTML carries the real figure
   const elementRef = useRef<HTMLSpanElement>(null);
   const [hasStarted, setHasStarted] = useState(false);
 
