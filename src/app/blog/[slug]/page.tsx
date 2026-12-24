@@ -102,6 +102,11 @@ export default async function Page({ params }: RouteProps) {
       )}
 
       {/* Main Content */}
+      <div className="border-l-4 border-primary bg-slate-50 rounded-r-2xl p-5">
+        <p className="text-xs font-bold text-primary-dark uppercase tracking-wider">In short</p>
+        <p className="text-sm md:text-base text-slate-800 leading-relaxed mt-2">{post.summary}</p>
+      </div>
+
       <ArticleBody content={post.content} />
 
       <RelatedLinks

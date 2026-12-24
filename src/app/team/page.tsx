@@ -1,6 +1,7 @@
 import TeamClient from "./TeamClient";
 import JsonLd from "@/components/JsonLd";
-import { breadcrumbSchema, pageMetadata } from "@/utils/seo";
+import { breadcrumbSchema, pageMetadata, teamSchema } from "@/utils/seo";
+import { teamMembers } from "@/data/team";
 
 export const metadata = pageMetadata({
   title: "Our Communication & Language Trainers",
@@ -13,6 +14,7 @@ export default function Page() {
   return (
     <>
       <JsonLd data={breadcrumbSchema([{ name: "Our Team", path: "/team" }])} />
+      <JsonLd data={teamSchema(teamMembers)} />
       <TeamClient />
     </>
   );

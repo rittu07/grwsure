@@ -9,6 +9,22 @@ import { programsData } from "@/data/programs";
 
 const localFAQs = [
   {
+    question: "Which student development programs are available in Kanyakumari district?",
+    answer: "HappyMinds IN offers ChatCircle (Grades 4–8), Story Carpet (Grades 1–8), Reading Club (Grades 3–8), Creative Writing Studio (Grades 4–8), Theatre Classroom (Grades 3–9), Public Speaking (Grades 5–10) and Student Workshops (Grades 6–12), plus teacher and parent workshops."
+  },
+  {
+    question: "How long is each session?",
+    answer: "Weekly sessions last 45 to 90 minutes depending on the program. Student workshops run for a half or full day, parent workshops for 3 hours and teacher workshops for 6 hours."
+  },
+  {
+    question: "How much do the programs cost for a school?",
+    answer: "The cost depends on the number of grades, student strength, chosen modules and length of the partnership. HappyMinds prepares a customised proposal for each school."
+  },
+  {
+    question: "How can a school in Nagercoil or Marthandam book a workshop?",
+    answer: "Call or WhatsApp +91 63801 11799, or send the proposal form on this website with your school name, student strength and preferred programs."
+  },
+  {
     question: "Do you offer in-person classes in Kanyakumari district?",
     answer: "Yes, our trainers are based locally in Kuzhithurai. We conduct direct, face-to-face weekly activity sessions and bootcamps inside school premises across Nagercoil, Kuzhithurai, Marthandam, and Kanyakumari."
   },
@@ -144,7 +160,7 @@ export default function KanyakumariLocation() {
           <FAQAccordion 
             items={localFAQs} 
             title="Kanyakumari Programs - FAQ"
-            subtitle="Local curriculum execution, fees, and travel details."
+            subtitle="Programs, session length, cost, languages and booking for local schools."
           />
         </div>
       </section>

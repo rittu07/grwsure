@@ -108,7 +108,21 @@ export const siteSchema = {
         areaServed: "IN",
         availableLanguage: ["English", "Tamil"],
       },
-      parentOrganization: { "@type": "Organization", name: "Grwsure" },
+      parentOrganization: {
+        "@type": "Organization",
+        name: "Grwsure",
+        founder: { "@type": "Person", name: "Reshmic Christo C D" },
+      },
+      knowsAbout: [
+        "Public speaking for students",
+        "Spoken English",
+        "Storytelling",
+        "Reading clubs",
+        "Theatre in education",
+        "Life skills education",
+        "Teacher training",
+        "Positive parenting",
+      ],
     },
     {
       "@type": "WebSite",
@@ -153,10 +167,41 @@ export function programSchema(program: {
   };
 }
 
+export function programListSchema(programs: { slug: string; title: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "HappyMinds IN programs",
+    itemListElement: programs.map((p, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: p.title,
+      url: pageUrl(`/programs/${p.slug}`),
+    })),
+  };
+}
+
+export function teamSchema(
+  members: { name: string; role: string; specialty: string; image: string }[]
+) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": members.map((m) => ({
+      "@type": "Person",
+      name: m.name,
+      jobTitle: m.role,
+      knowsAbout: m.specialty,
+      image: assetUrl(m.image),
+      worksFor: { "@id": ORG_ID },
+    })),
+  };
+}
+
 export function articleSchema(post: {
   slug: string;
   title: string;
   excerpt: string;
+  summary: string;
   image: string;
   date: string;
   author: string;
@@ -168,6 +213,7 @@ export function articleSchema(post: {
     mainEntityOfPage: pageUrl(`/blog/${post.slug}`),
     headline: post.title,
     description: post.excerpt,
+    abstract: post.summary,
     image: assetUrl(post.image),
     datePublished: isoDate(post.date),
     inLanguage: "en-IN",

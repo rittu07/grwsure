@@ -41,6 +41,15 @@ const staggerContainer: Variants = {
   }
 };
 
+const quickFacts = [
+  { label: "Who it is for", value: "Students in Grades 1–12, teachers and parents" },
+  { label: "Where", value: "Schools in Kuzhithurai, Marthandam, Nagercoil and Kanyakumari" },
+  { label: "Languages", value: "English, with Tamil support for beginners" },
+  { label: "Formats", value: "Weekly classes, half-day and full-day workshops" },
+  { label: "Programs", value: "Speaking, storytelling, reading, writing, theatre and life skills" },
+  { label: "Contact", value: "+91 63801 11799, Court Road, Kuzhithurai" }
+];
+
 const homeFAQs = [
   {
     question: "What is HappyMinds?",
@@ -215,14 +224,22 @@ export default function Home() {
               Our Identity
             </span>
             <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900 leading-tight">
-              Activity-Based Growth Over Classroom Monotony
+              What Is HappyMinds IN?
             </h2>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-              HappyMinds IN is a specialized educational initiative of Grwsure focused on developing communication, creativity, critical thinking, leadership, and emotional intelligence among school students. 
+              HappyMinds IN is a student development initiative by Grwsure, based in Kuzhithurai, Kanyakumari district, Tamil Nadu. It runs activity-based programs inside schools that build communication, reading, creativity, leadership and emotional intelligence in students of Grades 1 to 12, along with workshops for teachers and parents.
             </p>
             <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
               We understand that standard classroom settings leave little room for students to present ideas, deal with social anxiety, or build reading focus. Through structured circles, debates, theatre exercises, and professional workshops, we make learning active and confidence accessible.
             </p>
+            <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 border-t border-slate-100 pt-5 text-xs md:text-sm">
+              {quickFacts.map((fact) => (
+                <div key={fact.label}>
+                  <dt className="font-bold text-slate-900">{fact.label}</dt>
+                  <dd className="text-slate-600 leading-relaxed">{fact.value}</dd>
+                </div>
+              ))}
+            </dl>
             <div className="flex gap-4 pt-3">
               <Link
                 href="/about"

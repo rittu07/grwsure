@@ -2,7 +2,7 @@ import React from "react";
 import { getPrograms } from "@/utils/sanity.client";
 import ProgramsClient from "./ProgramsClient";
 import JsonLd from "@/components/JsonLd";
-import { breadcrumbSchema, pageMetadata } from "@/utils/seo";
+import { breadcrumbSchema, pageMetadata, programListSchema } from "@/utils/seo";
 
 export const metadata = pageMetadata({
   title: "School Enrichment & Life Skills Programs",
@@ -16,6 +16,7 @@ export default async function Page() {
   return (
     <>
       <JsonLd data={breadcrumbSchema([{ name: "Programs", path: "/programs" }])} />
+      <JsonLd data={programListSchema(programs)} />
       <ProgramsClient programs={programs} />
     </>
   );

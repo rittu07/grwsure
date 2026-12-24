@@ -54,6 +54,7 @@ export default function Impact() {
 
       {/* Numerical Stats Panel */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <h2 className="sr-only">HappyMinds Impact in Numbers</h2>
         <div className="bg-slate-50 rounded-3xl p-8 md:p-12 border border-slate-100">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {impactStats.map((stat, idx) => (
