@@ -24,6 +24,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...corePaths.map((path) => ({ url: pageUrl(path) })),
     ...programs.map((p) => ({ url: pageUrl(`/programs/${p.slug}`) })),
-    ...posts.map((p) => ({ url: pageUrl(`/blog/${p.slug}`), lastModified: isoDate(p.date) })),
+    ...posts.map((p) => ({ url: pageUrl(`/blog/${p.slug}`), lastModified: isoDate(p.updated ?? p.date) })),
   ];
 }

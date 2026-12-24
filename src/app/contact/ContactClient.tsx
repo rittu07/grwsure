@@ -3,6 +3,26 @@
 import React, { useState } from "react";
 import { Phone, Mail, MapPin, Send, CheckCircle2, ShieldCheck, Loader2, MessageCircle } from "lucide-react";
 import { submitToWeb3Forms } from "@/utils/forms";
+import FAQAccordion from "@/components/FAQAccordion";
+
+const contactFAQs = [
+  {
+    question: "What should I include when I contact HappyMinds?",
+    answer: "Tell us your school name and location, the grades and approximate number of students, the program or skill you are interested in, and the month you would like to begin."
+  },
+  {
+    question: "What happens after a school sends an enquiry?",
+    answer: "Our team first discusses your goals, timetable and student needs. We then suggest suitable programs and prepare a customised proposal for your school."
+  },
+  {
+    question: "Which areas do you serve?",
+    answer: "Our office is in Kuzhithurai, and we conduct in-person sessions in schools across Kanyakumari district, including Marthandam, Nagercoil and Kanyakumari. Schools elsewhere in Tamil Nadu are welcome to ask about availability."
+  },
+  {
+    question: "Can we visit the office?",
+    answer: "Yes. School administrators can visit us at R.K. Nadar Building, Post Office Junction, Court Road, Kuzhithurai. Please call +91 63801 11799 first to arrange a time."
+  }
+];
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -283,6 +303,15 @@ export default function Contact() {
             referrerPolicy="no-referrer-when-downgrade"
           ></iframe>
         </div>
+      </section>
+
+
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <FAQAccordion
+          items={contactFAQs}
+          title="Before You Get in Touch"
+          subtitle="What to tell us, what happens next and where we work."
+        />
       </section>
 
     </div>

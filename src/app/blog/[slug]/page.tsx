@@ -85,6 +85,9 @@ export default async function Page({ params }: RouteProps) {
         {/* Metas */}
         <div className="flex flex-wrap items-center gap-4 text-xs text-slate-400 pt-2 border-b border-slate-100 pb-4">
           <span className="flex items-center gap-1"><Calendar size={13} /> <time dateTime={isoDate(post.date)}>{post.date}</time></span>
+          {post.updated && (
+            <span>Updated <time dateTime={isoDate(post.updated)}>{post.updated}</time></span>
+          )}
           <span className="flex items-center gap-1"><Clock size={13} /> {post.readTime}</span>
           <span className="flex items-center gap-1"><User size={13} /> Written by {post.author}</span>
         </div>

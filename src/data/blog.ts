@@ -4,6 +4,8 @@ export interface BlogPost {
   category: string;
   author: string;
   date: string;
+  /** Set when the article is substantially revised. */
+  updated?: string;
   readTime: string;
   excerpt: string;
   /** Direct answer shown at the top of the article. */
@@ -263,26 +265,59 @@ By establishing Reading Clubs, schools provide students with more than reading s
     category: "Creativity",
     author: "D. Bijoy David",
     date: "June 12, 2026",
-    readTime: "4 min read",
-    excerpt: "Storytelling is more than just entertainment. Learn how structuring and performing stories helps children overcome stage fear and improve verbal communication.",
+    updated: "December 24, 2026",
+    readTime: "5 min read",
+    excerpt: "How storytelling helps children speak with confidence, with six storytelling activities, a simple story map and tips for shy children at home and school.",
     summary: "Storytelling builds confidence by giving children a clear structure to follow, practice with voice and body language, and an audience that values connection more than perfection.",
-    content: `Many children freeze when asked to stand in front of a classroom and speak. The fear of public speaking is one of the most common anxieties. However, when we frame public speaking as storytelling, the anxiety begins to dissolve.
+    content: `Many children freeze when asked to stand in front of a class and speak. Ask the same child to tell you about something funny that happened at home, and the words often come easily. That is the strength of storytelling.
 
-Storytelling is an ancient, natural form of communication. When a child learns how to tell a structured story, they are not just performing—they are building deep self-confidence.
+When children tell a story, they think about the characters and the listener instead of themselves. Confidence grows quietly while they are busy with the tale.
 
-### The Power of Narrative Structure
-Storytelling teaches children to organize their thoughts. By understanding the classic structure of a story—the setup, the conflict, and the resolution—children learn how to map out a message logically. This gives them a sense of control, reducing performance anxiety.
+### Why does storytelling build confidence?
 
-### Vocal Modulation and Physical Presence
-During storytelling, children practice:
-1. **Pitch and Volume:** Using high or low pitches to denote characters, and projecting so everyone can hear.
-2. **Tempo:** Learning when to speak fast to build excitement and when to pause for suspense.
-3. **Body Language:** Using gestures and facial expressions to bring a story to life.
+**It gives children a structure.** Every story has a beginning, a problem and an ending. A child who knows what comes next feels more in control.
 
-These acting skills help students feel more comfortable in their own bodies, translating to relaxed posture and strong eye contact during standard presentations.
+**It trains voice and body.** Children naturally change their voice for a giant or a mouse. They practise:
 
-### Connection Over Perfection
-The most important lesson in storytelling is connection. Students learn that their goal is to share a story, not deliver a flawless, robotic speech. This focus on sharing rather than judgment helps shy children open up and express themselves.`,
+* **Pitch and volume:** high or low voices for characters, loud enough for everyone to hear
+* **Pace:** speaking faster for excitement and pausing for suspense
+* **Body language:** gestures and expressions that bring the story to life
+
+**It values connection over perfection.** Listeners want to know what happens next. They rarely notice a small mistake, and children soon discover this for themselves.
+
+### A simple story map for children
+
+1. **Who** is the story about?
+2. **Where** does it happen?
+3. **What goes wrong?**
+4. **How** do they try to fix it?
+5. **What changes** at the end?
+
+Younger children can draw each answer. Older students can write one line for each and speak from those notes.
+
+### Six storytelling activities for the classroom
+
+1. **Story Circle:** Each child adds one sentence to a shared story.
+2. **Mystery Bag:** Take out three objects and make up a story that uses them all.
+3. **Change the Ending:** Retell a well-known tale with a new ending.
+4. **Character Chair:** One child answers questions as a character from the story.
+5. **Picture Order:** Mix up four pictures, put them in order and tell the story.
+6. **Grandparent Stories:** Children collect a story from an older relative and share it in class. Regional folk tales work beautifully here.
+
+### How to help a shy child tell stories
+
+* Begin with puppets or a picture book, so that the audience looks at something else.
+* Let the child tell the story with a partner.
+* Allow Tamil and English to mix at first. Fluency can follow confidence.
+* Ask "What happened next?" instead of correcting grammar.
+
+### Storytelling at home
+
+Ten minutes at dinner or bedtime is enough. Ask each person to share one small story from the day. Listen without checking your phone, and let children hear you tell stories too, including the ones where you made a mistake.
+
+### From stories to public speaking
+
+The skills carry over directly. A strong opening, a clear order, a well-timed pause and a good ending are as useful in a class presentation as they are in a folk tale. A child who can hold attention with a story is already a public speaker.`,
     tags: ["Storytelling", "Public Speaking", "Confidence", "Soft Skills"],
     image: "https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80"
   },
@@ -456,13 +491,14 @@ Parent involvement is not about controlling a child’s learning journey; it is 
   },
   {
     slug: "leadership-activities-for-students",
-    title: "Leadership Activities for Elementary Students",
+    title: "12 Leadership Activities for School Students",
     category: "Leadership",
     author: "D. Bijoy David",
     date: "June 02, 2026",
-    readTime: "4 min read",
-    excerpt: "Discover how elementary schools can build early leadership capabilities through classroom roles, collaborative team challenges, and peer support.",
-    summary: "Elementary students can develop leadership through rotating classroom roles, collaborative team challenges, and helping their classmates learn.",
+    updated: "December 24, 2026",
+    readTime: "6 min read",
+    excerpt: "Twelve leadership activities for primary and middle school students, with steps, group sizes and reflection questions teachers can use straight away.",
+    summary: "Good leadership activities give every student a turn at responsibility. Try rotating classroom roles, a newspaper tower, blindfold guide, class projects and peer teaching, then ask students what helped the group. The reflection afterwards is where most of the learning happens.",
     content: `Leadership is not only a skill developed in adulthood; its foundation can be built from an early age. Every child has the potential to lead when they are given opportunities to take responsibility, express ideas, work with others, and make decisions.
 
 At HappyMinds, leadership development focuses on helping students discover their abilities through practical experiences, teamwork, and collaborative activities. The goal is not just to create leaders who guide others, but responsible individuals who listen, support, and contribute positively.
@@ -498,6 +534,40 @@ These experiences develop essential leadership and interpersonal skills.
 Students learn leadership when they get opportunities to help and support others. Peer learning activities encourage empathy, patience, and communication.
 
 When students explain concepts, guide their teammates, or support their peers, they develop confidence while understanding the importance of cooperation and service.
+
+### 12 leadership activities to try
+
+**Quick activities (10 to 15 minutes)**
+
+1. **Leader of the Day:** One student greets the class, leads the line and helps with materials. Rotate daily so that everyone has a turn.
+2. **Blindfold Guide:** In pairs, one student guides a blindfolded partner around safe obstacles using words only. Swap roles.
+3. **Silent Line-Up:** Students arrange themselves by birthday without speaking. Watch who helps others.
+4. **Two-Minute Teacher:** A student explains one idea from the last lesson to a small group.
+
+**Team challenges (20 to 30 minutes)**
+
+5. **Newspaper Tower:** Teams build the tallest free-standing tower from old newspaper and a little tape.
+6. **Rescue Plan:** Give each team a story problem, such as a flooded village, and ten items. They must agree on the five most useful.
+7. **Rotating Roles:** In any group task, name a leader, timekeeper, writer and speaker. Change the roles each week.
+8. **Class Agreement:** Students draft five classroom rules together and explain why each one matters.
+
+**Longer projects (one to four weeks)**
+
+9. **Clean Corner Project:** A team chooses one place in the school to improve, plans the work and reports back.
+10. **Reading Buddies:** Older students read with younger ones once a week.
+11. **Event Team:** Students plan part of an assembly, from the idea to the announcement.
+12. **Student Council Trial:** Candidates present one practical idea for the school, and classmates ask questions before voting.
+
+### Questions to ask after each activity
+
+* Who made it easier for others to take part?
+* What did the group do when people disagreed?
+* What would you do differently next time?
+* When did you lead, and when did you follow?
+
+### How to include quiet students
+
+Leadership is not the same as being loud. Give quiet students roles with real responsibility, such as timekeeper, planner or writer. Let them share in pairs before speaking to the class, and praise listening and fairness as often as confident speaking.
 
 ### How HappyMinds Develops Leadership Skills
 
@@ -649,36 +719,72 @@ Theatre in Education is not only about creating performers; it is about nurturin
     category: "Parenting",
     author: "Reshmic Christo C D",
     date: "May 20, 2026",
-    readTime: "5 min read",
-    excerpt: "Emotional intelligence (EQ) is as important as IQ. Discover how activity-based learning helps students manage emotions and build relationships.",
+    updated: "December 24, 2026",
+    readTime: "6 min read",
+    excerpt: "What emotional intelligence means for children, why it matters at school, and eight simple activities that help students understand and manage feelings.",
     summary: "Activity-based learning develops emotional intelligence by helping students reflect on their feelings, manage relationships through teamwork, and practise self-regulation.",
-    content: `Academic success is only one part of a child's development. Emotional intelligence (EQ)—the ability to recognize, understand, and manage emotions—is equally critical for long-term well-being.
+    content: `Emotional intelligence is the ability to notice, understand and manage your own feelings, and to respond well to the feelings of others. It affects how children make friends, handle disappointment and ask for help.
 
-Activity-based learning offers an effective way to develop emotional intelligence in students.
+Like reading, it can be taught. Children learn it best through experience, which is why activities and games work better than lectures.
 
-### 1. Self-Awareness through Reflection
-Activity-based learning encourages reflection. After completing a group challenge, ask students:
-* *How did you feel when the task became difficult?*
-* *How did you handle frustration?*
-This practice helps children identify and understand their emotional triggers.
+### The main parts of emotional intelligence
 
-### 2. Relationship Management through Teamwork
-Cooperative games require students to navigate social dynamics, resolve conflicts, and communicate respect. By working through challenges together, children learn how to compromise, support peers, and build positive relationships.
+* **Self-awareness:** knowing what you feel and why
+* **Self-regulation:** choosing how to act when a feeling is strong
+* **Empathy:** understanding how someone else may feel
+* **Social skills:** listening, cooperating and solving disagreements
 
-### 3. Developing Self-Regulation
-Structured games with specific rules teach self-discipline and emotional control. Students learn to take turns, accept defeat gracefully, and manage excitement, building essential self-regulation skills.`,
+### Why activity-based learning helps
+
+A group game creates real feelings in a safe setting. Somebody loses, waits for a turn or disagrees with a friend. Those moments give teachers something genuine to talk about.
+
+After a challenge, ask:
+
+* How did you feel when the task became difficult?
+* What did you do with that feeling?
+* What helped the group to continue?
+
+### Eight activities to develop emotional intelligence
+
+1. **Feelings Check-In:** Students point to a face or colour that shows how they feel today. Nobody has to explain.
+2. **Emotion Charades:** One student acts out a feeling while others guess it and name a time they felt the same.
+3. **The Other Side:** Retell a story from the point of view of the "villain".
+4. **Pause Button:** Practise stopping, taking three slow breaths and then choosing what to do.
+5. **Compliment Circle:** Each student says one specific, kind thing about the person beside them.
+6. **Cooperative Build:** Teams build something without speaking, then discuss how they managed.
+7. **Feelings Journal:** Students write or draw one feeling a day and what caused it.
+8. **Repair Role-Play:** Pairs practise saying sorry and putting things right after a disagreement.
+
+### What teachers can say in difficult moments
+
+* **Instead of "Stop crying":** "I can see you are upset. Take a moment, then tell me."
+* **Instead of "Calm down":** "Let us breathe together first."
+* **Instead of "Who started it?":** "What happened, and what does each of you need now?"
+
+### How parents can support emotional intelligence at home
+
+Name feelings in everyday talk, including your own: "I was frustrated because the bus was late." Accept the feeling even when you must stop the behaviour. Children learn far more from how adults handle anger than from what adults say about it.
+
+### When a child needs more support
+
+Activities help most children, but they are not a treatment. If a child seems sad, fearful or angry for a long time, or changes suddenly, speak with the parents and the school counsellor or a doctor.
+
+### Start small
+
+Begin with a two-minute feelings check-in each morning. Once it is routine, add one activity a week.`,
     tags: ["Emotional Intelligence", "EQ", "Social Skills", "Reflection"],
     image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
   },
   {
     slug: "overcoming-public-speaking-anxiety",
-    title: "Overcoming Public Speaking Anxiety: A Guide for Kids",
+    title: "How to Overcome Stage Fear: A Guide for Students",
     category: "Communication Skills",
     author: "D. Bijoy David",
     date: "May 15, 2026",
-    readTime: "4 min read",
-    excerpt: "Discover practical strategies and classroom techniques to help children manage stage fright and speak with confidence.",
-    summary: "Children overcome public speaking anxiety by starting with small speaking steps, preparing mind and body before they speak, and focusing on expression rather than perfection.",
+    updated: "December 24, 2026",
+    readTime: "6 min read",
+    excerpt: "How students can overcome stage fear: a step-by-step practice plan, calming techniques, easy speech topics by grade, and advice for teachers and parents.",
+    summary: "Students overcome stage fear by practising in small steps: speak alone, then to one friend, a small group and finally the class. Prepare the first line well, breathe slowly before starting, and aim to share an idea rather than give a perfect speech.",
     content: `For many students, standing in front of an audience and expressing their thoughts can feel challenging. Fear of making mistakes, hesitation, and lack of confidence may prevent children from sharing their ideas openly.
 
 However, public speaking is not an inborn talent; it is a skill that can be developed through regular practice, encouragement, and the right learning environment.
@@ -716,6 +822,43 @@ These habits help students approach public speaking with greater confidence.
 Many students fear public speaking because they worry about making mistakes. Encouraging them to focus on sharing their ideas rather than achieving perfection helps reduce anxiety.
 
 Every presentation is an opportunity to learn, improve, and grow. Mistakes become valuable steps in building communication skills.
+
+### A five-step practice plan
+
+1. **Speak alone.** Say the talk aloud in front of a mirror or a wall.
+2. **Speak to one person.** Choose a friend or family member who will listen kindly.
+3. **Speak to a small group.** Three to five classmates are enough.
+4. **Speak to the class.** Keep it to one minute at first.
+5. **Speak at an event.** Try an assembly or competition when the class feels comfortable.
+
+Repeat a step until it feels ordinary, then move on. Skipping steps is what usually makes the fear return.
+
+### What to do just before you speak
+
+* Learn your first sentence well, because starting is the hardest part.
+* Breathe in slowly, then breathe out for a little longer. Repeat five times.
+* Put both feet flat on the floor and drop your shoulders.
+* Find one friendly face and begin by speaking to that person.
+
+### What to do if you forget your words
+
+Pause, breathe and look at your notes. A short pause feels long to the speaker but normal to the audience. Repeat your last point or move to the next one. There is no need to apologise.
+
+### Easy speech topics for students
+
+* **Grades 1 to 3:** My family, my favourite animal, a day at the beach, my best friend
+* **Grades 4 to 6:** A festival I love, the best meal I have eaten, a book everyone should read, if I were principal for a day
+* **Grades 7 to 8:** Should homework be shorter? A person I admire, saving water at school, life without mobile phones
+* **Grades 9 to 10:** Does social media help students? What makes a good leader? The job I would like to create, should every student learn a craft?
+
+### How teachers and parents can help
+
+* Never force a frightened child to speak alone in front of everyone.
+* Comment on the idea first and the delivery second.
+* Avoid comparing one child with another.
+* Correct mistakes privately and only a few at a time.
+
+If fear of speaking is severe, lasts for a long time or stops a child from joining everyday activities, talk with the school counsellor or a doctor.
 
 ### How HappyMinds Develops Communication Skills
 
@@ -1262,30 +1405,58 @@ By moving beyond punitive discipline and focusing on collaboration, positive rei
   },
   {
     slug: "importance-of-soft-skills-readiness",
-    title: "The Importance of Soft Skills for Career Readiness",
+    title: "Soft Skills for Students: Why They Matter for Careers",
     category: "Communication Skills",
     author: "Reshmic Christo C D",
     date: "April 15, 2026",
-    readTime: "5 min read",
-    excerpt: "Why employers value collaboration, communication, and adaptability, and how schools can prepare students for the future.",
-    summary: "Soft skills such as collaboration, communication and adaptability matter for careers because employers value them alongside knowledge. Schools can develop them through regular practice.",
-    content: `Technical skills and academic credentials open doors, but soft skills—such as communication, teamwork, and adaptability—are what help professionals succeed in the workplace.
+    updated: "December 24, 2026",
+    readTime: "6 min read",
+    excerpt: "The soft skills students need for college and work, how to build them from Grade 6 to Grade 12, and simple ways to practise at school and at home.",
+    summary: "Soft skills are the personal and social abilities that help people work well with others, such as communication, teamwork, problem solving and adaptability. Students build them through regular practice in projects, presentations, clubs and responsibilities, not through a single lecture.",
+    content: `Marks help a student reach an interview. What happens in the room depends on something else: listening, explaining an idea clearly and staying calm with a difficult question. These abilities are called soft skills, and they can be practised from school.
 
-As industries evolve, the demand for strong interpersonal skills is increasing. Here is how schools can prepare students for career success.
+### What are soft skills?
 
-### Why Soft Skills Matter to Employers
-Employers value individuals who can work effectively in teams, solve problems collaboratively, and adapt to change. Key soft skills include:
-* **Communication:** Presenting ideas clearly and listening actively.
-* **Teamwork:** Cooperating with diverse colleagues to achieve goals.
-* **Problem Solving:** Analyzing challenges and developing solutions.
-* **Adaptability:** Embracing change and learning new skills.
+Soft skills are the personal and social abilities that help people work well with others. The most useful ones for students are:
 
-### Developing Soft Skills in School
-Schools can integrate soft skills training into daily learning by:
-* Assigning collaborative group projects.
-* Providing opportunities for public speaking and presentations.
-* Incorporating problem-solving challenges and reflection exercises.
-Preparing students with interpersonal skills supports their long-term professional success.`,
+* **Communication:** presenting ideas clearly and listening actively
+* **Teamwork:** sharing work fairly and solving disagreements
+* **Problem solving:** breaking a challenge into steps and testing solutions
+* **Adaptability:** staying positive when plans change
+* **Time management:** planning, prioritising and finishing on time
+* **Leadership:** taking responsibility and helping others succeed
+
+### Soft skills and hard skills: what is the difference?
+
+Hard skills are specific, teachable abilities such as accounting, coding or using a machine. Soft skills shape how well you use them. A student who can code also needs to explain the program to a client and work with a team.
+
+### How to build soft skills by grade
+
+* **Grades 6 to 8:** group projects with clear roles, storytelling, class jobs and short presentations
+* **Grades 9 to 10:** debates, event planning, peer teaching and a weekly planner
+* **Grades 11 to 12:** mock interviews, group discussions, volunteering and simple email writing
+
+### Seven ways to practise at school
+
+1. Give every group member a named role, and rotate it.
+2. Add a two-minute explanation to written projects.
+3. Let students run part of an assembly.
+4. Hold a monthly debate on a topic they choose.
+5. Practise introductions and interview questions in pairs.
+6. Ask students to review their own work before you do.
+7. Finish projects with one question: what would you do differently?
+
+### How parents can help
+
+Let teenagers take real responsibility at home. They can plan a small budget, make a phone call to a shop, or organise a family trip. Resist fixing every problem at once, because working through a difficulty is the practice.
+
+### How can students show soft skills to an employer or college?
+
+Collect examples. "I am a good leader" is easy to say. "I organised a book drive with six classmates and we collected books for our library" is easy to believe. Students can keep a short record each term of a challenge, what they did and what changed.
+
+### Begin before the final year
+
+Interview practice in Grade 12 is useful, but confidence takes longer to grow. Students who speak, plan and work in teams throughout school have little left to learn at the last minute.`,
     tags: ["Soft Skills", "Career Readiness", "Teamwork", "Problem Solving"],
     image: "https://images.unsplash.com/photo-1521791136368-1a9b7974162a?auto=format&fit=crop&w=800&q=80"
   },
